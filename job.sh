@@ -42,6 +42,10 @@ elif [ "$MODE" = render ]; then
   if [ -n "$URL" ]; then
     ffmpeg -y -v error -framerate 30 -i $FR/f_%05d.png -c:v libx264 -pix_fmt yuv420p -crf 18 $WWW/test.mp4 && st "TEST DONE $N frame" || st "ERROR test"
   else
-    [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || st "ERROR render $NAME"
+    [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || { st "ERROR render $NAME"; exit 1; }
+    if [ -f vo_url.txt ]; then                                   # finishing di pod: VO + caption + kartu penutup
+      curl -sfL "$(cat vo_url.txt)" -o vo.mp3 && cp words.json words.keep && python3 srt_words.py vo.mp3 vo.srt script.txt > $WWW/srt_words.log 2>&1 \
+        && cp words.keep words.json && python3 finish.py $WWW/master.mp4 $WWW/final.mp4 > $WWW/finish.log 2>&1 && st "FINAL DONE $NAME" || st "ERROR finish $NAME"
+    fi
   fi
 fi

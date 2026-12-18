@@ -1,1 +1,1 @@
-render jam 150
+render lampu
