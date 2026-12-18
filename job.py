@@ -4,7 +4,7 @@ p=bpy.context.preferences.addons['cycles'].preferences
 p.compute_device_type='OPTIX';p.get_devices();p.refresh_devices()
 if not any(d.type=='OPTIX' for d in p.devices):
     p.compute_device_type='CUDA';p.get_devices();p.refresh_devices()
-for d in p.devices:d.use=(d.type in ('CUDA','OPTIX'))
+for d in p.devices:d.use=(d.type==p.compute_device_type)
 g=[d.name for d in p.devices if d.use];print('GPUs:',g)
 if not g:raise SystemExit('NO GPU')
 s=bpy.context.scene;s.render.engine='CYCLES';s.cycles.device='GPU';s.cycles.samples=64;s.cycles.use_denoising=True
