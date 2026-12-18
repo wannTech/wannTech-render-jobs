@@ -13,7 +13,7 @@ if [ ! -x $W/blender/blender ]; then
   curl -sfL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar xJ -C $W && mv $W/blender-4.2.5-linux-x64 $W/blender
 fi
 st "blender ok"
-$W/blender/blender -b -P $W/job.py -a 2>&1 | grep -E "GPUs|NO GPU|Fra:|Error" | while read l; do echo "$l" > $WWW/progress.txt; case "$l" in *GPUs*|*"NO GPU"*|*Error*) st "$l";; esac; done
+$W/blender/blender -b -P $W/job.py -a 2>&1 | grep --line-buffered -E "GPUs|NO GPU|Fra:|Error" | while read l; do echo "$l" > $WWW/progress.txt; case "$l" in *GPUs*|*"NO GPU"*|*Error*) st "$l";; esac; done
 st "render selesai"
 ffmpeg -y -loglevel error -framerate 24 -i $W/frames/f_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 $WWW/result.mp4 && st "DONE result.mp4" || st "ERROR ffmpeg"
 sleep infinity
