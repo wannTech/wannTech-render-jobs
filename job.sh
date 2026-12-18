@@ -31,12 +31,17 @@ elif [ "$MODE" = render ]; then
   fi
   st "blender $(ls /workspace/bl53/blender >/dev/null && echo ok)"
   SCENE=$(grep '^SCENE=' job.env | cut -d= -f2); SPP=$(grep '^SPP=' job.env | cut -d= -f2)
-  LAST=$(python3 -c 'from kitjob import LAST; print(LAST)')
+  LAST=$(python3 -c 'from kitjob import LAST; print(LAST)'); [ -n "$URL" ] && LAST=$URL   # render <nama> <jumlah_frame> = tes pendek
   FR=$J/frames; rm -rf $FR; mkdir -p $FR; S=$(date +%s)
   KIT_DEVICE=GPU KIT_FMT=PNG KIT_PERSIST=1 /workspace/bl53/blender -b --python-exit-code 1 --python $SCENE -- anim 1080 1920 $SPP $FR 1 $LAST 1 > $WWW/render.log 2>&1 &
   P=$!
   while kill -0 $P 2>/dev/null; do echo "$(ls $FR | wc -l)/$LAST frame, $(( $(date +%s)-S ))s" > $WWW/progress.txt; sleep 15; done
   N=$(ls $FR | wc -l); st "render $N/$LAST frame $(( $(date +%s)-S ))s"
   cp $FR/f_00001.png $WWW/sample_first.png 2>/dev/null
-  [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || st "ERROR render $NAME"
+  grep -m1 "GPU device" $WWW/render.log >> $WWW/status.txt
+  if [ -n "$URL" ]; then
+    ffmpeg -y -v error -framerate 30 -i $FR/f_%05d.png -c:v libx264 -pix_fmt yuv420p -crf 18 $WWW/test.mp4 && st "TEST DONE $N frame" || st "ERROR test"
+  else
+    [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || st "ERROR render $NAME"
+  fi
 fi
