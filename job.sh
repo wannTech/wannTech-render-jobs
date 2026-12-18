@@ -2,7 +2,7 @@
 # Dipanggil runner: bash job.sh "<trigger>". Trigger: "prep <nama> <url_mp3>" atau "render <nama>".
 set -o pipefail
 st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }
-read -r MODE NAME URL <<< "$1"
+read -r MODE NAME URL X <<< "$1"
 J=/workspace/jobs/$NAME; mkdir -p $J; cd $J
 if [ "$MODE" = prep ]; then
   curl -sfL "$URL" -o vo.mp3 || { st "ERROR unduh VO"; exit 1; }
@@ -11,7 +11,10 @@ if [ "$MODE" = prep ]; then
   python3 - <<'PY' && cp vo.srt $WWW/vo.srt && st "PREP DONE"
 from faster_whisper import WhisperModel
 m = WhisperModel("medium", device="cuda", compute_type="float16")
-segs, _ = m.transcribe("vo.mp3", language="id", word_timestamps=True, vad_filter=False)
+import subprocess, numpy as np
+pcm = subprocess.run(["ffmpeg","-v","error","-i","vo.mp3","-f","s16le","-ac","1","-ar","16000","-"],capture_output=True).stdout
+audio = np.frombuffer(pcm, np.int16).astype(np.float32)/32768.0
+segs, _ = m.transcribe(audio, language="id", word_timestamps=True, vad_filter=False)
 f = lambda t: "%02d:%02d:%02d,%03d" % (t//3600, t%3600//60, int(t%60), int(round((t-int(t))*1000)) % 1000)
 out = []; i = 0
 for s in segs:
