@@ -3,6 +3,17 @@
 set -o pipefail
 st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }
 read -r MODE NAME URL X <<< "$1"
+# Matikan pod sendiri: tunggu file hasil diunduh (GET .. 200 di log http), maks 20 menit, lalu stop (bukan terminate).
+autostop(){
+  for i in $(seq 1 40); do ok=1
+    for f in "$@"; do grep -q "GET /$f HTTP/1.[01]\" 200" /workspace/http.log 2>/dev/null || ok=0; done
+    [ $ok = 1 ] && { st "AUTOSTOP diunduh, stop 60 dtk lagi"; sleep 60; break; }; sleep 30
+  done
+  st "AUTOSTOP stop pod $RUNPOD_POD_ID"
+  runpodctl stop pod "$RUNPOD_POD_ID" >> $WWW/status.txt 2>&1 || \
+  curl -s -H "Content-Type: application/json" -H "Authorization: Bearer $RUNPOD_API_KEY" https://api.runpod.io/graphql \
+    -d "{\"query\":\"mutation { podStop(input: {podId: \\\"$RUNPOD_POD_ID\\\"}) { id desiredStatus } }\"}" >> $WWW/status.txt 2>&1
+}
 J=/workspace/jobs/$NAME; mkdir -p $J; cd $J
 if [ "$MODE" = prep ]; then
   curl -sfL "$URL" -o vo.mp3 || { st "ERROR unduh VO"; exit 1; }
@@ -41,11 +52,15 @@ elif [ "$MODE" = render ]; then
   grep -m1 "GPU device" $WWW/render.log >> $WWW/status.txt
   if [ -n "$URL" ]; then
     ffmpeg -y -v error -framerate 30 -i $FR/f_%05d.png -c:v libx264 -pix_fmt yuv420p -crf 18 $WWW/test.mp4 && st "TEST DONE $N frame" || st "ERROR test"
+    autostop test.mp4
   else
-    [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || { st "ERROR render $NAME"; exit 1; }
+    [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || { st "ERROR render $NAME"; autostop __tunggu_20_menit__; exit 1; }
     if [ -f vo_url.txt ]; then                                   # finishing di pod: VO + caption + kartu penutup
       curl -sfL "$(cat vo_url.txt)" -o vo.mp3 && cp words.json words.keep && python3 srt_words.py vo.mp3 vo.srt script.txt > $WWW/srt_words.log 2>&1 \
         && cp words.keep words.json && python3 finish.py $WWW/master.mp4 $WWW/final.mp4 > $WWW/finish.log 2>&1 && st "FINAL DONE $NAME" || st "ERROR finish $NAME"
+      autostop final.mp4 master.mp4
+    else
+      autostop master.mp4
     fi
   fi
 fi

@@ -2,7 +2,7 @@
 # Runner v3: tiap 30 detik cek commit terbaru repo (git ls-remote, tanpa cache).
 # Kalau isi file "trigger" berubah -> jalankan job.sh dari commit itu. Hasil disajikan di port 8888 (/workspace/www).
 W=/workspace; WWW=$W/www; mkdir -p $WWW
-cd $WWW && nohup python3 -m http.server 8888 >/dev/null 2>&1 &
+cd $WWW && nohup python3 -m http.server 8888 >$W/http.log 2>&1 &
 st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }
 exec > >(tee -a $WWW/log.txt) 2>&1
 REPO=https://github.com/wannTech/wannTech-render-jobs
