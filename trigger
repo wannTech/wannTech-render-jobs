@@ -1,1 +1,1 @@
-render lampu v2
+render lampu
