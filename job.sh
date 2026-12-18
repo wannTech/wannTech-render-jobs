@@ -1,0 +1,39 @@
+#!/bin/bash
+# Dipanggil runner: bash job.sh "<trigger>". Trigger: "prep <nama> <url_mp3>" atau "render <nama>".
+set -o pipefail
+st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }
+read -r MODE NAME URL <<< "$1"
+J=/workspace/jobs/$NAME; mkdir -p $J; cd $J
+if [ "$MODE" = prep ]; then
+  curl -sfL "$URL" -o vo.mp3 || { st "ERROR unduh VO"; exit 1; }
+  cp vo.mp3 $WWW/vo.mp3
+  pip install -q faster-whisper >/dev/null 2>&1 || pip install -q --break-system-packages faster-whisper >/dev/null 2>&1
+  python3 - <<'PY' && cp vo.srt $WWW/vo.srt && st "PREP DONE"
+from faster_whisper import WhisperModel
+m = WhisperModel("medium", device="cuda", compute_type="float16")
+segs, _ = m.transcribe("vo.mp3", language="id", word_timestamps=True, vad_filter=False)
+f = lambda t: "%02d:%02d:%02d,%03d" % (t//3600, t%3600//60, int(t%60), int(round((t-int(t))*1000)) % 1000)
+out = []; i = 0
+for s in segs:
+    for w in s.words:
+        i += 1; out.append(f"{i}\n{f(w.start)} --> {f(w.end)}\n{w.word.strip()}\n")
+open("vo.srt", "w").write("\n".join(out))
+PY
+elif [ "$MODE" = render ]; then
+  curl -sfL $RAW/jobs/$NAME.tar.gz -o job.tgz && tar -xzf job.tgz || { st "ERROR unduh job"; exit 1; }
+  pip install -q pillow numpy >/dev/null 2>&1 || pip install -q --break-system-packages pillow numpy >/dev/null 2>&1
+  if [ ! -x /workspace/bl53/blender ]; then
+    V=$(curl -fsSL https://download.blender.org/release/Blender5.3/ | grep -o 'blender-5\.3\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1)
+    curl -fsSL https://download.blender.org/release/Blender5.3/$V | tar xJ -C /workspace && mv /workspace/blender-5.3*-linux-x64 /workspace/bl53 || { st "ERROR blender"; exit 1; }
+  fi
+  st "blender $(ls /workspace/bl53/blender >/dev/null && echo ok)"
+  SCENE=$(grep '^SCENE=' job.env | cut -d= -f2); SPP=$(grep '^SPP=' job.env | cut -d= -f2)
+  LAST=$(python3 -c 'from kitjob import LAST; print(LAST)')
+  FR=$J/frames; rm -rf $FR; mkdir -p $FR; S=$(date +%s)
+  KIT_DEVICE=GPU KIT_FMT=PNG KIT_PERSIST=1 /workspace/bl53/blender -b --python-exit-code 1 --python $SCENE -- anim 1080 1920 $SPP $FR 1 $LAST 1 > $WWW/render.log 2>&1 &
+  P=$!
+  while kill -0 $P 2>/dev/null; do echo "$(ls $FR | wc -l)/$LAST frame, $(( $(date +%s)-S ))s" > $WWW/progress.txt; sleep 15; done
+  N=$(ls $FR | wc -l); st "render $N/$LAST frame $(( $(date +%s)-S ))s"
+  cp $FR/f_00001.png $WWW/sample_first.png 2>/dev/null
+  [ "$N" -ge "$LAST" ] && python3 captions.py clean $FR $WWW/master.mp4 && st "RENDER DONE $NAME" || st "ERROR render $NAME"
+fi

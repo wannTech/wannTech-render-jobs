@@ -1,26 +1,23 @@
 #!/bin/bash
-# Loop: tiap 20 detik cek file "trigger" di repo. Kalau isinya berubah -> render job.py.
-W=/workspace; WWW=$W/www; mkdir -p $WWW $W/frames
+# Runner v3: tiap 30 detik cek commit terbaru repo (git ls-remote, tanpa cache).
+# Kalau isi file "trigger" berubah -> jalankan job.sh dari commit itu. Hasil disajikan di port 8888 (/workspace/www).
+W=/workspace; WWW=$W/www; mkdir -p $WWW
 cd $WWW && nohup python3 -m http.server 8888 >/dev/null 2>&1 &
 st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }
 exec > >(tee -a $WWW/log.txt) 2>&1
-REPO=https://raw.githubusercontent.com/wannTech/wannTech-render-jobs/main
+REPO=https://github.com/wannTech/wannTech-render-jobs
 st "start"; nvidia-smi --query-gpu=name,driver_version --format=csv,noheader >> $WWW/status.txt
-ls -l /usr/lib/x86_64-linux-gnu/libcuda* /usr/lib64/libcuda* 2>&1 | head >> $WWW/status.txt
-apt-get update -qq && apt-get install -y -qq ffmpeg libxi6 libxkbcommon0 libsm6 libxrender1 libgl1 libegl1 >/dev/null; st "deps ok"
-if [ ! -x $W/blender/blender ]; then curl -sfL https://download.blender.org/release/Blender4.2/blender-4.2.5-linux-x64.tar.xz | tar xJ -C $W && mv $W/blender-4.2.5-linux-x64 $W/blender; fi
-st "blender ok"
-curl -sfL $REPO/diag.py -o $W/diag.py && $W/blender/blender -b -P $W/diag.py 2>&1 | grep -E "DIAG|CUDA|OptiX|cuda" | head -20 >> $WWW/status.txt
+apt-get update -qq && apt-get install -y -qq ffmpeg git libxi6 libxkbcommon0 libsm6 libxrender1 libgl1 libegl1 >/dev/null; st "deps ok"
 LAST=""
 while true; do
-  T=$(curl -sfL "$REPO/trigger?$(date +%s)" || echo "")
-  if [ -n "$T" ] && [ "$T" != "$LAST" ]; then
-    LAST="$T"; st "JOB $T"; rm -rf $W/frames/* $WWW/result.mp4 $WWW/progress.txt
-    curl -sfL "$REPO/job.py?$(date +%s)" -o $W/job.py || { st "ERROR job.py"; continue; }
-    S=$(date +%s)
-    $W/blender/blender -b -P $W/job.py -a 2>&1 | grep --line-buffered -E "GPUs|NO GPU|Fra:|Error|DIAG" | while read l; do echo "$l" > $WWW/progress.txt; case "$l" in *GPUs*|*"NO GPU"*|*Error*) st "$l";; esac; done
-    st "render selesai $(( $(date +%s)-S ))s"
-    ffmpeg -y -loglevel error -framerate 24 -i $W/frames/f_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 20 $WWW/result.mp4 && st "DONE $T" || st "ERROR ffmpeg $T"
+  SHA=$(git ls-remote $REPO HEAD 2>/dev/null | cut -f1)
+  if [ -n "$SHA" ]; then
+    RAW=https://raw.githubusercontent.com/wannTech/wannTech-render-jobs/$SHA
+    T=$(curl -sfL $RAW/trigger || echo "")
+    if [ -n "$T" ] && [ "$T" != "$LAST" ]; then
+      LAST="$T"; st "JOB $T ($SHA)"
+      curl -sfL $RAW/job.sh -o $W/job.sh && (cd $W && RAW=$RAW WWW=$WWW bash $W/job.sh "$T"; st "EXIT $? $T")
+    fi
   fi
-  sleep 20
+  sleep 30
 done
