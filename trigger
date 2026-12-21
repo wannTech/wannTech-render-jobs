@@ -1,1 +1,1 @@
-sh assets
+sh itch
