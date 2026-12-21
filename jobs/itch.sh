@@ -14,9 +14,17 @@ for G in universal-base-characters; do
   grep -o 'data-upload_id="[0-9]*"' itchdl_$G.html | sort -u | grep -o '[0-9]*' > ids_$G.txt
   grep -o 'class="name" title="[^"]*"' itchdl_$G.html >> itch_$G.log
   while read ID; do
-    J2=$(curl -s -A "$UA" -c $CJ -b $CJ -X POST --data-urlencode "csrf_token=$TOK" "$P/file/$ID?source=game_download&key=$KEY"); echo "$ID $J2" >> itch_$G.log
-    U=$(echo "$J2" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("url",""))' 2>/dev/null)
-    [ -n "$U" ] && curl -sL -A "$UA" "$U" -o ${G}_$ID.zip
+    KD=$(python3 -c 'import sys,urllib.parse; print(urllib.parse.unquote(sys.argv[1]))' "$KEY")
+    for V in 1 2 3; do
+      case $V in
+        1) J2=$(curl -s -A "$UA" -c $CJ -b $CJ -X POST --data-urlencode "csrf_token=$TOK" -G --data-urlencode "key=$KD" --data-urlencode "source=game_download" "$P/file/$ID") ;;
+        2) J2=$(curl -s -A "$UA" -c $CJ -b $CJ --data-urlencode "csrf_token=$TOK" --data-urlencode "key=$KD" "$P/file/$ID?source=game_download") ;;
+        3) J2=$(curl -s -A "$UA" -c $CJ -b $CJ -H "Referer: $DL" -H "X-Requested-With: XMLHttpRequest" --data-urlencode "csrf_token=$TOK" "$P/file/$ID?source=game_download&key=$KEY&after_download_lightbox=true") ;;
+      esac
+      echo "$ID v$V $J2" >> itch_$G.log
+      U=$(echo "$J2" | python3 -c 'import sys,json; print(json.load(sys.stdin).get("url",""))' 2>/dev/null)
+      if [ -n "$U" ]; then curl -sL -A "$UA" "$U" -o ${G}_$ID.zip; break; fi
+    done
   done < ids_$G.txt
 done
 for z in universal-base-characters_*.zip; do echo "== $z $(du -h "$z" | cut -f1)"; unzip -l "$z" | awk '{print $4}' | head -200; done > list_ubc.txt
