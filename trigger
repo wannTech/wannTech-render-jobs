@@ -1,1 +1,1 @@
-sh toy
+idle
