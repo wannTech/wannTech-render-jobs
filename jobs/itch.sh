@@ -15,8 +15,10 @@ for G in universal-base-characters; do
   grep -o 'class="name" title="[^"]*"' itchdl_$G.html >> itch_$G.log
   while read ID; do
     KD=$(python3 -c 'import sys,urllib.parse; print(urllib.parse.unquote(sys.argv[1]))' "$KEY")
-    for V in 1 2 3; do
+    for V in 4 5 1 2 3; do
       case $V in
+        4) J2=$(curl -s -A "$UA" -c $CJ -b $CJ -H "Referer: $DL" -H "X-Requested-With: XMLHttpRequest" --data-urlencode "csrf_token=$TOK" "$P/file/$ID?source=game_download") ;;
+        5) J2=$(curl -s -A "$UA" -c $CJ -b $CJ -H "Referer: $DL" -H "X-Requested-With: XMLHttpRequest" --data-urlencode "csrf_token=$TOK" "$P/file/$ID?source=game_download&after_download_lightbox=true&as_props=1") ;;
         1) J2=$(curl -s -A "$UA" -c $CJ -b $CJ -X POST --data-urlencode "csrf_token=$TOK" -G --data-urlencode "key=$KD" --data-urlencode "source=game_download" "$P/file/$ID") ;;
         2) J2=$(curl -s -A "$UA" -c $CJ -b $CJ --data-urlencode "csrf_token=$TOK" --data-urlencode "key=$KD" "$P/file/$ID?source=game_download") ;;
         3) J2=$(curl -s -A "$UA" -c $CJ -b $CJ -H "Referer: $DL" -H "X-Requested-With: XMLHttpRequest" --data-urlencode "csrf_token=$TOK" "$P/file/$ID?source=game_download&key=$KEY&after_download_lightbox=true") ;;
