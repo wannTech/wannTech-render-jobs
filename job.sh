@@ -33,6 +33,8 @@ for s in segs:
         i += 1; out.append(f"{i}\n{f(w.start)} --> {f(w.end)}\n{w.word.strip()}\n")
 open("vo.srt", "w").write("\n".join(out))
 PY
+elif [ "$MODE" = sh ]; then                                     # sh <nama>: jalankan jobs/<nama>.sh (unduh aset dll.), hasil di $WWW
+  curl -sfL $RAW/jobs/$NAME.sh -o /workspace/$NAME.sh && WWW=$WWW RAW=$RAW bash /workspace/$NAME.sh
 elif [ "$MODE" = stills ]; then                                 # stills <nama> <t1,t2,...>: cek tampilan di GPU, lembar kontak di /sheet.jpg
   curl -sfL $RAW/jobs/$NAME.tar.gz -o job.tgz && tar -xzf job.tgz || { st "ERROR unduh job"; exit 1; }
   pip install -q pillow numpy >/dev/null 2>&1 || pip install -q --break-system-packages pillow numpy >/dev/null 2>&1

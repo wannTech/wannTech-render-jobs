@@ -1,1 +1,1 @@
-idle
+sh assets
