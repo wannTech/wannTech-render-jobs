@@ -1,1 +1,1 @@
-idle
+sh naga_tes
