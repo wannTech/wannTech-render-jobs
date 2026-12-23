@@ -1,5 +1,80 @@
 {
-  "sudah": ["toren air", "rice cooker", "pesawat", "bunker", "kapal", "perahu", "garam dapur", "penangkal petir", "kulkas gurun yakhchal", "jam dinding", "lampu", "sumur bor", "kereta maglev", "mie instan", "buah naga"],
-  "ditolak": ["kaca"],
-  "cadangan": []
+ "sudah": [
+  "toren air",
+  "rice cooker",
+  "pesawat",
+  "bunker",
+  "kapal",
+  "perahu",
+  "garam dapur",
+  "penangkal petir",
+  "kulkas gurun yakhchal",
+  "jam dinding",
+  "lampu",
+  "sumur bor",
+  "kereta maglev",
+  "mie instan",
+  "buah naga"
+ ],
+ "ditolak": [
+  "kaca"
+ ],
+ "cadangan": [
+  {
+   "topik": "kapal selam",
+   "link": "https://www.youtube.com/shorts/ivTaLyzzUC0",
+   "view": 21000,
+   "umur_hari": 21,
+   "catatan": "cek jangan terlalu mirip video kapal"
+  },
+  {
+   "topik": "mobil formula 1",
+   "link": "https://www.youtube.com/shorts/tiIMfM0gCAI",
+   "view": 14000,
+   "umur_hari": 30,
+   "catatan": ""
+  },
+  {
+   "topik": "bendungan",
+   "link": "https://www.youtube.com/shorts/BTftIAVMx_A",
+   "view": 7400,
+   "umur_hari": 30,
+   "catatan": "ada 2 video lain yang baru naik"
+  },
+  {
+   "topik": "jembatan batu lengkung",
+   "link": "https://www.youtube.com/shorts/vMlJnjtua-A",
+   "view": 1100,
+   "umur_hari": 1,
+   "catatan": ""
+  },
+  {
+   "topik": "air naik bukit tanpa pompa",
+   "link": "https://www.youtube.com/shorts/lH2_XgZsy8g",
+   "view": 1200,
+   "umur_hari": 2,
+   "catatan": ""
+  },
+  {
+   "topik": "supercharger mobil",
+   "link": "https://www.youtube.com/shorts/bwk-obbNxlQ",
+   "view": 1400,
+   "umur_hari": 1,
+   "catatan": ""
+  },
+  {
+   "topik": "jam tangan tanpa baterai",
+   "link": "https://www.tiktok.com/@ngomtek/video/7720538493667101972",
+   "view": null,
+   "umur_hari": null,
+   "catatan": ""
+  },
+  {
+   "topik": "gerbang tol",
+   "link": "https://www.tiktok.com/@pzytoon/video/7720884765255126278",
+   "view": null,
+   "umur_hari": null,
+   "catatan": ""
+  }
+ ]
 }

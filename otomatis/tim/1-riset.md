@@ -1,0 +1,35 @@
+# Tim riset
+**Nerima:** `topik.json`, `evaluasi.md`
+**Nyerahin:** `antrian/<slug>/riset.md`
+
+Kumpulkan minimal 20 kandidat dari SEMUA sumber ini (browser cloud, tanpa login; WebSearch kalau halaman nggak kebuka):
+- TikTok: `tiktok.com/tag/<kata>`: carakerja, animasi, kokbisa, faktaunik, 3danimation, howitworks. View/like dibaca di halaman videonya.
+- Instagram: `instagram.com/explore/tags/<kata>/` (view kelihatan di grid).
+- Facebook: `facebook.com/hashtag/<kata>` (tanpa login cuma beberapa post; pakai seadanya + WebSearch).
+- YouTube: hasil pencarian + tab Shorts, Indonesia dan Inggris (view + umur video kelihatan).
+- Google Trends Indonesia, berita, dan musim/kejadian minggu ini. Pertanyaan orang di kolom komentar kalau kebaca.
+Tag umum banyak berisi topik kerjaan/karier: buang yang bukan cara kerja/cara bikin benda.
+Catat per kandidat: judul, link, platform, view, umur (hari). JANGAN ngarang angka; yang nggak kelihatan tulis null.
+
+Coret dulu kalau: ada di `topik.json` (`sudah`/`ditolak`) atau intinya sama; berbahaya (senjata, narkoba, dll.); fakta nggak bisa dicek dari 2 sumber; nggak bisa digambar 3D.
+Nilai 100 poin:
+| Nilai | Poin | Cara lihat |
+|---|---|---|
+| Momentum | 30 | view per hari; video 30 hari terakhir lebih berat dari video lama |
+| Terbukti di banyak tempat | 20 | rame di 2+ platform atau 2+ akun berbeda |
+| Dekat sama orang Indonesia | 15 | benda dipakai/dilihat sehari-hari |
+| Kuat di 3D | 20 | ada bagian dalam yang bisa dibelah, ada momen dramatis |
+| Bikin penasaran | 15 | hook "Kalau kamu..., kamu udah punya..." langsung kena |
+Bonus/potongan maks 10 dari data performa video sendiri kalau tersedia.
+Ambil nilai tertinggi, minimal 65. Kalau nggak ada, pakai `cadangan`. Simpan 5 besar ke `cadangan`.
+Yang diambil dari video orang cuma TOPIKNYA. Naskah, gambar, urutan cerita, dan karakter bikin sendiri.
+Tulis `antrian/<slug>/riset.md`: 5 besar + nilai + link + alasan pemenang, dan tabel klaim-sumber.
+
+Baca `evaluasi.md` dulu: naikkan nilai topik yang polanya terbukti rame di channel sendiri.
+
+## Catatan uji coba 23 Des 2026
+- YouTube paling bisa diandalkan. Kata kunci yang jalan: `"you just built" engineering explained #shorts`. Kata "animasi 3d" / "cara kerja" malah ngasih tutorial bikin video. Buang semua video tutorial/monetisasi.
+- Cari juga per benda: `how <benda> works #shorts`, `cara kerja <benda> #shorts`.
+- Hemat: setelah buka halaman, baca pakai snapshot `find: "views ·"`.
+- Instagram kadang terbuka, kadang minta login. Kalau minta login, lewati dan catat; jangan maksa.
+- TikTok: halaman tag kebaca tapi tanpa view. Buka halaman videonya buat lihat angka.
