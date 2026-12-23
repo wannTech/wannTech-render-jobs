@@ -1,1 +1,1 @@
-sh naga_full4
+idle
