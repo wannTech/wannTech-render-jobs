@@ -21,18 +21,34 @@
  ],
  "cadangan": [
   {
+   "topik": "jam tangan tanpa baterai (automatic)",
+   "nilai": 80,
+   "bukti": "TikTok Indonesia 4.787 like, 669 simpan, 302 share, umur 4 hari, akun 4.864 follower",
+   "link": "https://www.tiktok.com/@ngomtek/video/7720538493667101972",
+   "catatan": "sudah pernah bikin jam dinding: fokus ke bandul pemutar, jangan ulang bagian gir"
+  },
+  {
+   "topik": "rumah tahan gempa",
+   "nilai": 77,
+   "bukti": "FB: proses bangun rumah 32 ribu reaksi, 620 dan 2,4 ribu (komentar/share), umur 3 hari (video 10 menit, bukan short). Google Trends ID: selat sunda 1K+ setelah gempa M5,1 22 Des 2026",
+   "link": "https://www.facebook.com/reel/1925084048848256/",
+   "catatan": "jangan menakut-nakuti; fakta dari BMKG/PUPR"
+  },
+  {
    "topik": "kapal selam",
    "link": "https://www.youtube.com/shorts/ivTaLyzzUC0",
    "view": 21000,
    "umur_hari": 21,
-   "catatan": "cek jangan terlalu mirip video kapal"
+   "catatan": "cek jangan terlalu mirip video kapal",
+   "nilai": 72
   },
   {
    "topik": "mobil formula 1",
    "link": "https://www.youtube.com/shorts/tiIMfM0gCAI",
    "view": 14000,
    "umur_hari": 30,
-   "catatan": ""
+   "catatan": "",
+   "nilai": 66
   },
   {
    "topik": "bendungan",
@@ -61,20 +77,12 @@
    "view": 1400,
    "umur_hari": 1,
    "catatan": ""
-  },
-  {
-   "topik": "jam tangan tanpa baterai",
-   "link": "https://www.tiktok.com/@ngomtek/video/7720538493667101972",
-   "view": null,
-   "umur_hari": null,
-   "catatan": ""
-  },
+  }
+ ],
+ "lemah": [
   {
    "topik": "gerbang tol",
-   "link": "https://www.tiktok.com/@pzytoon/video/7720884765255126278",
-   "view": null,
-   "umur_hari": null,
-   "catatan": ""
+   "bukti": "TikTok 128 like, 3 hari"
   }
  ]
 }

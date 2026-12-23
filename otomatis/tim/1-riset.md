@@ -33,3 +33,9 @@ Baca `evaluasi.md` dulu: naikkan nilai topik yang polanya terbukti rame di chann
 - Hemat: setelah buka halaman, baca pakai snapshot `find: "views ·"`.
 - Instagram kadang terbuka, kadang minta login. Kalau minta login, lewati dan catat; jangan maksa.
 - TikTok: halaman tag kebaca tapi tanpa view. Buka halaman videonya buat lihat angka.
+- WAJIB tiap hari buka semua: YouTube, TikTok, Facebook, Google Trends, WebSearch; Instagram kalau kebuka. Di riset.md tulis status tiap sumber: kebaca / gagal.
+- TikTok: view nggak tampil tanpa login. Pakai like, simpan, share, umur, lalu bandingkan dengan jumlah follower akunnya. Like jauh di atas biasanya = kuat.
+- Facebook tanpa login: 1 post teratas per tag. Buka banyak tag: howitworks, carakerja, construction, engineering, teknologi, faktaunik, kokbisa. Reaksi = angka patokan.
+- Google Trends: `trends.google.com/trending?geo=ID&hours=168`. Isinya kebanyakan bola dan artis; ambil yang bisa jadi "cara kerja" (gempa, banjir, mudik, kereta, listrik), lalu cari beritanya buat tahu sebabnya.
+- Topik bencana: cara kerja dan cara aman saja, jangan menakut-nakuti atau menunggangi korban.
+- Nilai topik yang buktinya cuma 1 platform maksimal 10 di "terbukti di banyak tempat".
