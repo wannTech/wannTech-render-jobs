@@ -1,0 +1,12 @@
+{
+  "suara": {"model": "gemini-3.1-flash-tts-preview", "voice": "Charon", "gaya": "Bacakan dengan suara santai dan ramah, seperti cerita ke teman, tempo sedang dan tidak buru-buru:"},
+  "render": {
+    "budget_usd_per_video": 1.0,
+    "harga_maks_per_jam": 0.33,
+    "jam_sampel": 0.5,
+    "jam_penuh": 2.5,
+    "proses_paralel": 4,
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "gpu": ["NVIDIA RTX A5000", "NVIDIA GeForce RTX 3090", "NVIDIA GeForce RTX 3090 Ti"]
+  }
+}

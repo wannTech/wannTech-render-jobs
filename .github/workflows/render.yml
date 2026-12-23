@@ -1,0 +1,32 @@
+name: Tim render
+on:
+  push:
+    branches: [otomatis]
+    paths: ['otomatis/antrian/*/render.json']
+permissions: {contents: write}
+defaults: {run: {shell: bash}}
+concurrency: {group: otomatis-render}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: bash otomatis/pilih.sh render.json
+      - name: Render di RunPod
+        env: {RUNPOD_API_KEY: '${{ secrets.RUNPOD_API_KEY }}'}
+        run: python3 otomatis/render.py jalan "$JOB" "$GITHUB_SHA"
+      - name: Pastikan pod mati
+        if: always() && env.JOB != ''
+        env: {RUNPOD_API_KEY: '${{ secrets.RUNPOD_API_KEY }}'}
+        run: test -z "$RUNPOD_API_KEY" || python3 otomatis/render.py bersih "$JOB"
+      - name: Simpan video
+        if: success() && hashFiles('hasil/*.mp4') != ''
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          T="video-$(basename "$JOB")"
+          gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --target otomatis --title "$(basename "$JOB")" --notes "Hasil otomatis wann.jelasin"
+          gh release upload "$T" hasil/*.mp4 --clobber
+      - if: always() && env.JOB != ''
+        run: bash otomatis/simpan.sh render "$JOB" '${{ job.status }}'
