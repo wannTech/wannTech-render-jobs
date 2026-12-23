@@ -1,1 +1,1 @@
-sh naga_tes
+sh naga_full4
