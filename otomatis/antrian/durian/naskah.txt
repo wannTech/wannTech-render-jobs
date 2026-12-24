@@ -1,0 +1,24 @@
+S01|Kalau kamu lempar biji durian ke belakang rumah, kamu udah punya pohon durian.
+S02|Tapi pohon dari biji itu lama. Kamu harus nunggu sampai sepuluh tahun.
+S03|Dan pas berbuah, rasanya belum tentu seenak durian yang kamu makan.
+S04|Jadi, kamu cari pohon durian yang buahnya udah pasti enak.
+S05|Kamu potong ujung rantingnya, terus kamu tempel ke bibit kecil kamu.
+S06|Lama-lama, dua-duanya nyatu jadi satu pohon. Cara ini namanya sambung pucuk.
+S07|Sekarang, nunggunya cukup sekitar empat tahun.
+S08|Tapi pas musim hujan, airnya ngegenang, dan akarnya jadi busuk.
+S09|Jadi, kamu tanam pohonnya di atas gundukan tanah, biar airnya turun.
+S10|Pohonnya tumbuh gede, terus bunganya keluar.
+S11|Tapi bunga nggak bisa langsung jadi buah. Dia butuh serbuk sari dari pohon lain.
+S12|Masalahnya, serbuk sari durian baru keluar pas malem.
+S13|Untungnya, ada yang bangun jam segitu. Kelelawar.
+S14|Dia dateng buat minum madu, terus serbuk sarinya nempel di badannya.
+S15|Pas dia pindah ke pohon lain, serbuk sarinya ikut kebawa.
+S16|Bunganya pun berubah jadi buah.
+S17|Kalau kelelawarnya nggak dateng, kamu bisa bantu pakai kuas.
+S18|Sekarang, kamu tinggal nunggu buahnya mateng, terus jatuh sendiri.
+S19|Tapi jangan nunggu di bawah pohonnya, karena...
+S20|Bruk!
+S21|Untung kamu pakai helm.
+S22|Pas dibuka, dagingnya tebel, dan rasanya manis.
+S23|Selamat, kamu udah bikin kebun durian.
+S24|Menurut kamu, durian paling enak dari daerah mana? Tulis di komentar.
