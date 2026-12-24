@@ -163,8 +163,9 @@ def rumput(cx, n, x0, x1, y0, y1, bebas=()):
     for i in range(n):
         x = random.uniform(x0, x1); y = random.uniform(y0, y1)
         if any((x - a) ** 2 + (y - b) ** 2 < c * c for a, b, c in bebas): continue
-        nat(random.choice(('Grass_Common_Short', 'Grass_Common_Short', 'Grass_Wispy_Short', 'Clover_1', 'Clover_2', 'Flower_3_Group', 'Flower_4_Group')), (cx + x, y, 0), random.uniform(0, 6.28), random.uniform(.22, .40))
-rumput(0, 420, -5.6, 5.6, -2.8, 7.4, ((0, 0, .72), (2.6, .5, .6)))
+        dkt = y < .3; bg_ = not dkt and random.random() < .14
+        nat(random.choice(('Flower_3_Group', 'Flower_4_Group')) if bg_ else random.choice(('Grass_Common_Short', 'Grass_Common_Short', 'Clover_1', 'Clover_2')), (cx + x, y, 0), random.uniform(0, 6.28), random.uniform(.13, .19) if bg_ or dkt else random.uniform(.20, .32))
+rumput(0, 380, -5.6, 5.6, -2.8, 7.4, ((0, 0, .72), (2.6, .5, .6)))
 ember('ENV_ember', (-3.4, 3.2, 0), M_kuasG, .13, .22)
 
 # pohon hero: cabang kiri (bunga) & cabang kanan (buah jatuh); pohon B: cabang kiri (bunga)
@@ -331,7 +332,7 @@ for i, (x, y, s) in enumerate(((-3.0, 5, .9), (2.9, 6, 1.0), (.2, 9, 1.2), (5.5,
 for i, (x, y) in enumerate(((-2.0, 2.6), (2.1, 3.0))): nat('Bush_Common', (XA + x, y, 0), i, .6)
 for i in range(120):
     x, y = random.uniform(-3.2, 3.2), random.uniform(.15, 4.5)
-    if x * x + y * y > 1.0: nat(random.choice(('Grass_Common_Short', 'Clover_1', 'Flower_3_Group')), (XA + x, y, 0), random.uniform(0, 6), random.uniform(.25, .4))
+    if x * x + y * y > 1.0: nat(random.choice(('Grass_Common_Short', 'Grass_Common_Short', 'Clover_1', 'Clover_2', 'Flower_3_Group')), (XA + x, y, 0), random.uniform(0, 6), random.uniform(.16, .26))
 ME_M = pohon_mesh('pohon_muda', 2.0, 5, (), 26); T8b = S['S09']
 def akar(par, m, z0, seed=2):
     random.seed(seed); out = []
