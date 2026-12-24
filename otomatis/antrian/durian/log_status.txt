@@ -1,0 +1,4 @@
+05:34:04 mulai sampel durian
+NVIDIA RTX A4000
+05:38:05 siap
+05:40:32 SELESAI sampel
