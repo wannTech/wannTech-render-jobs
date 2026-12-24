@@ -7,6 +7,6 @@
     "jam_penuh": 2.5,
     "proses_paralel": 4,
     "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
-    "gpu": ["NVIDIA RTX A5000", "NVIDIA GeForce RTX 3090", "NVIDIA GeForce RTX 3090 Ti"]
+    "gpu": ["NVIDIA RTX A5000", "NVIDIA GeForce RTX 3090", "NVIDIA GeForce RTX 3090 Ti", "NVIDIA GeForce RTX 4080 SUPER", "NVIDIA GeForce RTX 4080", "NVIDIA RTX 4000 Ada Generation", "NVIDIA RTX A4500", "NVIDIA RTX A4000"]
   }
 }
