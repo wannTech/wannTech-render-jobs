@@ -1,4 +1,6 @@
-05:41:49 mulai sampel durian
+05:47:31 mulai penuh durian
 NVIDIA RTX A4500
-05:45:35 siap
-05:46:24 SELESAI sampel
+05:51:40 siap
+07:35:58 render beres 2550 frame
+FINAL 2550 frame, harusnya 2550
+07:38:08 SELESAI penuh
