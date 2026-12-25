@@ -1,4 +1,4 @@
-07:44:17 mulai sampel lele
-NVIDIA GeForce RTX 3090 Ti
-07:48:15 siap
-07:49:58 SELESAI sampel
+07:56:01 mulai sampel lele
+NVIDIA GeForce RTX 3090
+08:00:05 siap
+08:02:28 SELESAI sampel
