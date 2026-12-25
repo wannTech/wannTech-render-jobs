@@ -1,4 +1,6 @@
-07:56:01 mulai sampel lele
-NVIDIA GeForce RTX 3090
-08:00:05 siap
-08:02:28 SELESAI sampel
+08:04:27 mulai penuh lele
+NVIDIA GeForce RTX 4080 SUPER
+08:08:24 siap
+08:48:52 render beres 2523 frame
+FINAL 2523 frame, harusnya 2523
+08:50:43 SELESAI penuh
