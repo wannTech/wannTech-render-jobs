@@ -1,4 +1,4 @@
-08:53:28 mulai sampel walet
-NVIDIA RTX A5000
-08:57:27 siap
-09:01:07 SELESAI sampel
+09:02:13 mulai penuh walet
+NVIDIA GeForce RTX 3090
+09:06:12 siap
+11:38:07 GAGAL cuma 2518/2661 frame
