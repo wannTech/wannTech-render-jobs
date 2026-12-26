@@ -1,0 +1,25 @@
+{
+ "teks": "Kalau kamu lempar lele ke ember, kamu udah punya ternak lele.\nTapi lelenya makin gede, embernya makin sempit.\nJadi, kamu bikin kolam dari terpal. Murah, dan muat banyak.\nIkan lain mungkin udah nyerah. Tapi lele masih santai.\nSekarang lelenya sehat. Tapi pas kamu hitung lagi...\nLho, kok berkurang?\nBukan dicuri orang. Ternyata, yang gede makan yang kecil.\nIya, lele bisa makan temennya sendiri. Namanya kanibal.\nSelamat, kamu udah bikin ternak lele.\nPecel lele, kamu tim sambel mentah apa sambel goreng? Tulis di komentar.",
+ "pilihan": [
+  {
+   "nama": "suara-1-achird",
+   "voice": "Achird",
+   "gaya": "Anak muda Indonesia lagi cerita hal seru ke teman dekatnya. Santai, hangat, sedikit jahil, sambil senyum. Nada naik turun jelas: khawatir saat ada masalah, lega saat ketemu solusi, kaget saat ada kejutan. Tempo santai dengan jeda antar kalimat. Jangan datar, jangan seperti pembaca berita."
+  },
+  {
+   "nama": "suara-2-puck",
+   "voice": "Puck",
+   "gaya": "Anak muda Indonesia lagi cerita hal seru ke teman dekatnya. Santai, hangat, sedikit jahil, sambil senyum. Nada naik turun jelas: khawatir saat ada masalah, lega saat ketemu solusi, kaget saat ada kejutan. Tempo santai dengan jeda antar kalimat. Jangan datar, jangan seperti pembaca berita."
+  },
+  {
+   "nama": "suara-3-sadachbia",
+   "voice": "Sadachbia",
+   "gaya": "Anak muda Indonesia lagi cerita hal seru ke teman dekatnya. Santai, hangat, sedikit jahil, sambil senyum. Nada naik turun jelas: khawatir saat ada masalah, lega saat ketemu solusi, kaget saat ada kejutan. Tempo santai dengan jeda antar kalimat. Jangan datar, jangan seperti pembaca berita."
+  },
+  {
+   "nama": "suara-4-zubenelgenubi",
+   "voice": "Zubenelgenubi",
+   "gaya": "Anak muda Indonesia lagi cerita hal seru ke teman dekatnya. Santai, hangat, sedikit jahil, sambil senyum. Nada naik turun jelas: khawatir saat ada masalah, lega saat ketemu solusi, kaget saat ada kejutan. Tempo santai dengan jeda antar kalimat. Jangan datar, jangan seperti pembaca berita."
+  }
+ ]
+}

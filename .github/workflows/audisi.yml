@@ -1,0 +1,20 @@
+name: Audisi suara
+on:
+  push:
+    branches: [otomatis]
+    paths: ['otomatis/audisi/daftar.json']
+permissions: {contents: write}
+defaults: {run: {shell: bash}}
+concurrency: {group: otomatis-suara}
+jobs:
+  audisi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - env: {GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}'}
+        run: python3 otomatis/suara.py audisi otomatis/audisi
+      - if: always()
+        run: bash otomatis/simpan.sh audisi otomatis/audisi '${{ job.status }}'

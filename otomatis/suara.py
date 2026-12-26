@@ -6,6 +6,20 @@
 import base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request, wave
 HERE = os.path.dirname(os.path.abspath(__file__)); CFG = json.load(open(HERE + '/config.json', encoding='utf8'))['suara']
 BASE = os.environ.get('GEMINI_BASE', 'https://generativelanguage.googleapis.com/v1beta')
+def audisi(d):
+    """daftar.json {"teks", "pilihan": [{"nama","voice","gaya"}]} -> <nama>.mp3, dipakai cuma kalau Wann mau milih suara"""
+    A = json.load(open(d + '/daftar.json', encoding='utf8')); jadi = 0; key = os.environ['GEMINI_API_KEY'].strip()
+    for p in A['pilihan']:
+        if not re.fullmatch(r'[a-z0-9-]{2,40}', p['nama']): sys.exit('GAGAL: nama')
+        body = {'contents': [{'parts': [{'text': A['teks'], 'speech_metadata': {'style': p['gaya']}}]}], 'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'voice': p['voice']}}}}
+        try:
+            d_ = json.load(urllib.request.urlopen(urllib.request.Request(f"{BASE}/models/{CFG['model']}:generateContent", json.dumps(body).encode(), {'Content-Type': 'application/json', 'x-goog-api-key': key}), timeout=300))
+            b = base64.b64decode(next(q['inlineData'] for q in d_['candidates'][0]['content']['parts'] if 'inlineData' in q)['data']); open(d + '/vo_raw.wav', 'wb').write(b); rapi(d)
+            subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', d + '/vo_proc.wav', '-b:a', '192k', f"{d}/{p['nama']}.mp3"], check=True); jadi += 1; print('jadi', p['nama'])
+        except urllib.error.HTTPError as e: print('percobaan', p['nama'], 'HTTP', e.code, e.read()[:300].decode('utf8', 'replace'))
+        except Exception as e: print('percobaan', p['nama'], type(e).__name__)
+        time.sleep(22)
+    if not jadi: sys.exit('GAGAL: nggak ada suara jadi')
 def tts(job):
     key = os.environ.get('GEMINI_API_KEY', '').strip()
     if not key: sys.exit('GAGAL: secret GEMINI_API_KEY belum diisi')
@@ -42,4 +56,4 @@ def cek(job):
     if cocok < .85 or lebih > max(6, .08 * n): sys.exit('GAGAL: suara nggak sesuai naskah')
     if tempo > 2.6: sys.exit('GAGAL: narasi kecepetan, potong kalimat')
     if not 45 <= w['dur'] <= 110: sys.exit('GAGAL: durasi harus 45-110 detik')
-if __name__ == '__main__': {'tts': tts, 'rapi': rapi, 'cek': cek}[sys.argv[1]](sys.argv[2].rstrip('/'))
+if __name__ == '__main__': {'audisi': audisi, 'tts': tts, 'rapi': rapi, 'cek': cek}[sys.argv[1]](sys.argv[2].rstrip('/'))
