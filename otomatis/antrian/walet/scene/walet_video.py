@@ -354,7 +354,7 @@ mv(CG, 'location', [(S['S27'], (-.22, .22, 1.0)), (T_TAB, (-.22, .22, 1.04)), (T
 mv(KN, 'location', [(T('S27', 'ini') - .1, (-.22, .22, 1.75)), (T_TAB + .12, (-.22, .22, 1.20))]); spans(KN, [(T('S27', 'ini') - .1, T_TAB + .12)])
 T_SUP = T('S29', 'sup'); BS = bowl('SUP', .20, None, (.1, .52, .625)); inst('SUP_n', NM, (0, .07, .125), 1.05, (R(10), 0, .3), BS); spans(BS, [(S['S29'], DUR + 1)]); mv(BS, 'location', [(S['S29'], (.1, .66, .625)), (T_SUP, (.1, .66, .625)), (T('S29', 'depan') + .1, (.1, .40, .625))])
 random.seed(4)
-for i in range(14):
+for i in range(0):
     u_ = sphere('UAP2', (0, 0, 0), .022, M_uap, seg=12); u_.visible_shadow = False; t0 = S['S29'] + i * .42; x = .1 + (1 if i % 2 else -1) * random.uniform(.09, .15); mv(u_, 'location', [(t0, (x, .42, .76)), (t0 + 1.1, (x + (.10 if x > .1 else -.10), .44, .92))], 'LINEAR'); key(u_, 'scale', 0, Z, ip='CONSTANT'); key(u_, 'scale', t0, (.4,) * 3, ip='SINE'); key(u_, 'scale', t0 + .55, (1.3,) * 3, ip='SINE'); key(u_, 'scale', t0 + 1.1, Z, ip='CONSTANT')
 _fnt = bpy.data.fonts.load(HERE + '/Baloo2.ttf')
 def papan(name, body, x, m, t0, rz):
