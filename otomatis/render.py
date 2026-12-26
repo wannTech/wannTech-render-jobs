@@ -60,7 +60,16 @@ def jalan(job, sha):
                 'cmd': ['bash', '-c', f'curl -sfL --retry 5 {raw} -o /tmp/pod.sh && bash /tmp/pod.sh; sleep infinity']})
             if s == 201 and d.get('id'):
                 pid = d['id']; harga = d.get('cost') or 0
-                if 0 < harga <= hmaks: print('pod', pid, g, f'${harga}/jam'); break
+                if 0 < harga <= hmaks:
+                    print('pod', pid, g, f'${harga}/jam', flush=True)
+                    while time.time() - t0 < 300 and ambil(pid, 'status.txt') is None: time.sleep(10)
+                    if ambil(pid, 'status.txt') is not None: break
+                    print('pod nggak hidup 5 menit, ganti mesin', flush=True)         # mesin rusak: hapus, catat biayanya, coba lagi
+                    if not hapus(pid): break
+                    pid = None; usd = harga * (time.time() - t0) / 3600; led.append({'waktu': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'mode': 'mesin rusak', 'usd': round(usd, 3)}); json.dump(led, open(L, 'w'), indent=1)
+                    jam = min(jam, (C['budget_usd_per_video'] - sum(x['usd'] for x in led)) / hmaks); maks = jam * hmaks; k = -1 if len(led) < 12 else 10 ** 6
+                    if jam < .3: err = 'sisa budget nggak cukup'; break
+                    continue
                 print('lewat', g, 'harga', harga); hapus(pid); pid = None; continue
             if k < len(daftar): print(g, 'HTTP', s, d.get('detail', '')[:300])
             if s != 400 and s != 403: err = f'RunPod HTTP {s}'; break
