@@ -431,21 +431,25 @@ def render_main():
     if ENGINE == 'EEVEE':                                                   # EEVEE (raster + screen-space ray tracing): cepat & murah di GPU
         sc.render.engine = 'BLENDER_EEVEE'; ee = sc.eevee
         ee.taa_render_samples = SPP
-        for k, v in (('use_raytracing', True), ('use_shadows', True), ('shadow_ray_count', 2), ('shadow_step_count', 8),
+        for k, v in (('use_raytracing', True), ('use_shadows', True), ('shadow_ray_count', 1), ('shadow_step_count', 6),
                      ('use_volumetric_shadows', True), ('volumetric_tile_size', '4'), ('fast_gi_method', 'GLOBAL_ILLUMINATION'),
                      ('use_fast_gi', True), ('use_shadow_jitter_viewport', False)):
             try: setattr(ee, k, v)
             except Exception as ex: print('eevee opt', k, ex)
         try:
-            ro = ee.ray_tracing_options; ro.resolution_scale = '1'; ro.use_denoise = True; ro.trace_max_roughness = 0.6
+            ro = ee.ray_tracing_options; ro.resolution_scale = '2'; ro.use_denoise = True; ro.trace_max_roughness = 0.6
         except Exception as ex: print('eevee rt', ex)
         for m in bpy.data.materials:                                        # bayangan tembus (gobo daun, kaca)
             for k, v in (('use_transparent_shadow', True), ('use_raytrace_refraction', False)):
                 try: setattr(m, k, v)
                 except Exception: pass
+        for o in bpy.data.objects:                                        # bayangan lampu ruangan cukup 8 mm (bawaan 1 mm, berat banget kalau lampunya banyak)
+            if o.type == 'LIGHT' and o.data.type != 'SUN':
+                try: o.data.shadow_maximum_resolution = 0.008; o.data.use_shadow_jitter = False
+                except Exception as ex: print('lamp opt', ex)
         for o in bpy.data.objects:
             if o.type == 'LIGHT' and o.data.type == 'SUN':
-                try: o.data.shadow_maximum_resolution = 0.002; o.data.use_shadow_jitter = True; o.data.shadow_jitter_overblur = 10
+                try: o.data.shadow_maximum_resolution = 0.004; o.data.use_shadow_jitter = True; o.data.shadow_jitter_overblur = 10
                 except Exception as ex: print('sun opt', ex)
         sc.render.use_motion_blur = os.environ.get('KIT_MBLUR', '1') == '1'; sc.render.motion_blur_shutter = 0.35
         if os.environ.get('KIT_GLARE', '1') == '1':

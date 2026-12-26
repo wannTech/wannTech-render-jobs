@@ -522,9 +522,9 @@ rim2 = pt('LGT_rim2', (-.2, -.6, 2.45), 34, dk, (1, .90, .76), typ='AREA', size=
 pt('LGT_eko', tuple(ECO + Vector((0, -.5, .2))), 22, [(0, 0), (S['S12'], 1), (S['S14'], 0)], (.35, .65, 1.0), .2); pt('LGT_srg', (HX - .5, .15, H - .55), 7, [(0, 0), (S['S17'], 1), (T_DAN, 0), (S['S20'], 1), (S['S22'], 0), (S['S23'], 1), (T_BRSH, 0)], (1, .86, .66), .15)
 STR = empty('BINTANG', (0, 0, 0))
 # ================================================================ kamera
-FOC = []; CUTS = []
+FOC = []; CUTS = []; YS = []
 def SH(t0, t1, c, g, c2=None, g2=None, fs=None):
-    c2 = c2 or c; g2 = g2 or g; t0 = max(t0, 0); cam_key(t0, (c, g), 'SINE', 'EASE_IN_OUT'); cam_key(t1 - F1, (c2, g2), 'CONSTANT'); FOC.append((t0, (Vector(g) - Vector(c)).length, fs)); CUTS.append(t0)
+    c2 = c2 or c; g2 = g2 or g; t0 = max(t0, 0); cam_key(t0, (c, g), 'SINE', 'EASE_IN_OUT'); cam_key(t1 - F1, (c2, g2), 'CONSTANT'); FOC.append((t0, (Vector(g) - Vector(c)).length, fs)); CUTS.append(t0); YS.append(min(c[1], c2[1]))
 cam_d.lens = 32; cam_d.clip_start = .03; W_ = T
 SH(0, T_MAT - .06, (-.15, -3.4, 1.25), (.42, 1.3, .88), (.05, -3.1, 1.2), (.52, 1.3, .86), 8)
 SH(T_MAT - .06, T_PNY - .02, (-.50, -1.15, 1.25), (.10, 1.2, 1.22), (-.44, -1.0, 1.25), (.10, 1.2, 1.22), 5.6)
@@ -587,6 +587,19 @@ SH(S['S29'], W_('S29', 'ada') - .06, (-.18, -1.55, 1.25), (.1, .8, .95), (-.10, 
 SH(W_('S29', 'ada') - .06, S['S30'], (.12, -.62, 1.15), (.1, .62, .86), (.12, -.52, 1.14), (.1, .62, .87), 4)
 SH(S['S30'], DUR + .1, (.10, -1.95, 1.18), (.1, .8, 1.02), (.10, -1.65, 1.18), (.1, .8, 1.02), 5.6)
 dof_keys(FOC); open(os.path.join(HERE, 'cuts.txt'), 'w').write('\n'.join(f'{c:.3f}' for c in CUTS)); print('cut', len(CUTS), 'per menit', round(len(CUTS) / DUR * 60, 1))
-def lokasi(t): pass
+LUARSET = [o for o in bpy.data.objects if o.name.startswith(('LR_', 'NAT_')) or o.name.startswith(('W_torso.', 'W_arm'))and False]
+BAWAH = [o for o in bpy.data.objects if o.name.startswith('LT_')]
+_pas = {}; LAMPU = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.data.type in ('POINT', 'AREA', 'SPOT') and o.name.startswith('LGT_') and o.name != 'LGT_fill']
+def lokasi(t):
+    # benda & lampu yang nggak kelihatan kamera dimatiin per shot (hemat waktu render)
+    t += 1e-4; i = max(k for k, c in enumerate(CUTS) if c <= t or k == 0); y = YS[i]
+    luar = y < -4.5 or T_LB <= t < T_S4b or S['S03'] <= t < S['S04'] or S['S05'] <= t < S['S07'] or S['S25'] <= t < S['S26']
+    for o in LAMPU:
+        h = o.data.energy < .01 or (o.name.startswith('LGT_lt') and y >= -2.0) or (luar and y < -1 and o.name in ('LGT_rim', 'LGT_rim2', 'LGT_srg', 'LGT_eko') and not (T_PNY - .03 <= t < S['S02'] or S['S28'] <= t < S['S29']))
+        if o.hide_render != h: o.hide_render = h
+    for n, L, on in (('l', LUARSET, luar), ('b', BAWAH, y < -2.0)):
+        if _pas.get(n) != on:
+            _pas[n] = on
+            for o in L: o.hide_render = not on
 sc.view_settings.exposure = float(os.environ.get('WJ_EXP', '0.05'))
 if __name__ == '__main__': render_main()
