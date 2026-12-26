@@ -10,7 +10,10 @@ if m == 'naskah':
     if not 170 <= n <= 235: E.append(f'jumlah kata {n}, harus 170-235')
     if re.search(r'\d|[%&/$]', A): E.append('angka/simbol harus ditulis pakai huruf')
     if not T[0].startswith('Kalau kamu'): E.append('hook harus mulai "Kalau kamu"')
-    if not re.search(r'Selamat, kamu udah bikin .*Habis ini mau kita bongkar apa\?$', ' '.join(T[-2:])): E.append('penutup nggak sesuai')
+    akhir = ' '.join(T[-3:]); q = re.findall(r'[^.?!]*\?', akhir)
+    if not akhir.endswith('Tulis di komentar.') or not q: E.append('penutup harus pertanyaan pemancing + "Tulis di komentar."')
+    elif len(q[-1].split()) > 14: E.append('pertanyaan pemancing kepanjangan, maks 14 kata')
+    if 'mau kita bongkar apa' in akhir: E.append('jangan pakai penutup lama')
     if sum(t.startswith('Tapi') for t in T) < 4: E.append('putaran "Tapi" kurang dari 4')
     W += [f'{l[:3]} panjang ({len(t.split())} kata)' for l, t in zip(L, T) if len(t.split()) > 17]
     print(n, 'kata, perkiraan', round(n / 2.45), 'detik')
@@ -18,7 +21,7 @@ else:
     S = J + '/scene'; env = dict(l.strip().split('=', 1) for l in open(S + '/job.env') if '=' in l)
     for f in (env.get('SCENE', '?'), 'kitjob.py', 'finish.py', 'cuts.txt', 'labels.txt', 'Baloo2.ttf'):
         if not os.path.exists(f'{S}/{f}'): E.append('nggak ada ' + f)
-    for f in ('words.json', 'script.txt', 'contoh_naga.py'):
+    for f in ('words.json', 'script.txt', 'contoh.py'):
         if os.path.exists(f'{S}/{f}'): E.append(f'hapus {f} dari scene/')
     if not os.path.exists(J + '/words.json') or not os.path.exists(J + '/vo_proc.mp3'): E.append('suara belum jadi')
     if not E:

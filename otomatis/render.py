@@ -44,7 +44,7 @@ def jalan(job, sha):
     detik = [str(float(x)) for x in R.get('detik', [])]
     if mode == 'sampel' and not 1 <= len(detik) <= 24: sys.exit('GAGAL: sampel butuh 1-24 titik detik')
     L = job + '/biaya.json'; led = json.load(open(L)) if os.path.exists(L) else []; jam = min(C['jam_' + mode], float(R.get('jam', 99)))
-    bud = min(1.5, float(R.get('budget', C['budget_usd_per_video']))); habis = sum(x['usd'] for x in led); hmaks = min(.40, float(R.get('harga', C['harga_maks_per_jam']))); maks = jam * hmaks
+    bud = min(C['budget_usd_per_video'], float(R.get('budget', C['budget_usd_per_video']))); habis = sum(x['usd'] for x in led); hmaks = min(.40, float(R.get('harga', C['harga_maks_per_jam']))); maks = jam * hmaks
     if habis + maks > bud + 1e-9: sys.exit(f"GAGAL: budget. Kepakai ${habis:.2f}, render ini bisa sampai ${maks:.2f}")
     raw = f'https://raw.githubusercontent.com/{REPO}/{sha}/otomatis/pod.sh'; pid = None; t0 = time.time(); harga = 0; err = 'GPU murah lagi kosong semua'
     try:

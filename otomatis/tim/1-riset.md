@@ -15,11 +15,12 @@ Coret dulu kalau: ada di `topik.json` (`sudah`/`ditolak`) atau intinya sama; ber
 Nilai 100 poin:
 | Nilai | Poin | Cara lihat |
 |---|---|---|
-| Momentum | 30 | view per hari; video 30 hari terakhir lebih berat dari video lama |
-| Terbukti di banyak tempat | 20 | rame di 2+ platform atau 2+ akun berbeda |
+| Momentum | 25 | view per hari; video 30 hari terakhir lebih berat dari video lama |
+| Terbukti di banyak tempat | 15 | rame di 2+ platform atau 2+ akun berbeda |
 | Dekat sama orang Indonesia | 15 | benda dipakai/dilihat sehari-hari |
 | Kuat di 3D | 20 | ada bagian dalam yang bisa dibelah, ada momen dramatis |
-| Bikin penasaran | 15 | hook "Kalau kamu..., kamu udah punya..." langsung kena |
+| Bikin penasaran | 10 | hook "Kalau kamu..., kamu udah punya..." langsung kena |
+| Mancing komentar | 15 | orang punya pengalaman, selera, atau kebanggaan daerah soal ini. Tulis pertanyaan pemancingnya; susah dibikin = 0 |
 Bonus/potongan maks 10 dari data performa video sendiri kalau tersedia.
 Ambil nilai tertinggi, minimal 65. Kalau nggak ada, pakai `cadangan`. Simpan 5 besar ke `cadangan`.
 Yang diambil dari video orang cuma TOPIKNYA. Naskah, gambar, urutan cerita, dan karakter bikin sendiri.

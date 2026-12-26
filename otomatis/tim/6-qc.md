@@ -5,4 +5,6 @@
 Tolak kalau: muka/badan rusak, objek tembus atau melayang, tulisan salah, lokasi nggak kebaca, klaim tanpa sumber, gambar nggak cocok sama kalimat.
 Maks 1 putaran perbaikan. Masih jelek = STOP, jangan render penuh, laporkan alasannya.
 `"tahap"` di `mode.json`: `cek_wann` = kirim sampel ke Wann dan tunggu oke; `otomatis` = lanjut sendiri.
+Sekarang `otomatis` (diputuskan Wann 26 Des 2026): Wann cuma nerima video jadi, jadi QC harus galak. Ragu = TOLAK.
+Sebelum render penuh, hitung biaya dari `biaya.json`: kalau sisa budget nggak cukup, ringankan adegan dulu.
 Lolos: `render.json` = `{"mode":"penuh"}` lalu push. Setelah jadi, periksa `cek.jpg`.

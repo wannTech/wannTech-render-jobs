@@ -11,14 +11,16 @@ def tts(job):
     rows = [l.strip().split('|', 1) for l in open(job + '/script.txt', encoding='utf8') if l.strip()]
     if any(len(r) != 2 or not re.fullmatch(r'S\d+', r[0]) for r in rows): sys.exit('GAGAL: format script.txt harus "S01|kalimat"')
     if re.search(r'\d', ' '.join(r[1] for r in rows)): sys.exit('GAGAL: angka di naskah harus ditulis pakai huruf')
-    body = {'contents': [{'parts': [{'text': CFG['gaya'] + '\n\n' + '\n'.join(r[1] for r in rows)}]}],
-            'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': CFG['voice']}}}}}
+    body = {'contents': [{'parts': [{'text': '\n'.join(r[1] for r in rows), 'speech_metadata': {'style': CFG['gaya']}}]}],
+            'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'voiceConfig': {'voice': CFG['voice']}}}}
     for n in range(3):
         try:
             rq = urllib.request.Request(f"{BASE}/models/{CFG['model']}:generateContent", json.dumps(body).encode(), {'Content-Type': 'application/json', 'x-goog-api-key': key})
             d = json.load(urllib.request.urlopen(rq, timeout=300))
             part = next(p['inlineData'] for p in d['candidates'][0]['content']['parts'] if 'inlineData' in p)
             m = re.search(r'rate=(\d+)', part.get('mimeType', '')); pcm = base64.b64decode(part['data'])
+            if pcm[:4] == b'RIFF':                                # Gemini 3.8 ngirim WAV utuh, model lama PCM mentah
+                open(job + '/vo_raw.wav', 'wb').write(pcm); print('suara jadi (wav)', len(pcm), 'byte'); return
             with wave.open(job + '/vo_raw.wav', 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(int(m.group(1)) if m else 24000); w.writeframes(pcm)
             print('suara jadi', round(len(pcm) / 2 / (int(m.group(1)) if m else 24000), 1), 'detik'); return
         except urllib.error.HTTPError as e:

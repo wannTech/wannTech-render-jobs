@@ -2,7 +2,7 @@
 **Nerima:** `script.txt`, `words.json`
 **Nyerahin:** `scene/` + `sheet.jpg`
 
-Isi `antrian/<slug>/scene/`: scene .py, job.env, cuts.txt, labels.txt, dan file kit. Contoh terbaru: `jobs/naga.tar.gz`. Jangan taruh words.json di folder scene.
+Isi `antrian/<slug>/scene/`: scene .py, job.env, cuts.txt, labels.txt, dan file kit. Contoh terbaru: `antrian/walet/scene/`. Jangan taruh words.json di folder scene.
 Aturan visual: skill 1C + `kit/wann_toy/README.md`. Jalankan `scene_check.py`.
 Sampel: `render.json` = `{"mode":"sampel","detik":[1,5,9]}` (maks 24) lalu push. Hasil `sheet.jpg`.
 

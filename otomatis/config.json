@@ -1,5 +1,5 @@
 {
-  "suara": {"model": "gemini-3.1-flash-tts-preview", "voice": "Charon", "gaya": "Bacakan dengan suara santai dan ramah, seperti cerita ke teman, tempo sedang dan tidak buru-buru:"},
+  "suara": {"model": "gemini-3.8-flash-tts", "voice": "Charon", "gaya": "Bahasa Indonesia santai, seperti cerita hal seru ke teman. Hangat, ramah, sedikit jahil, jelas di setiap kata. Ekspresif, nada naik turun sesuai cerita. Tempo sedang, tidak buru-buru, jeda pendek di akhir kalimat. Bukan seperti iklan atau pembaca berita."},
   "render": {
     "budget_usd_per_video": 1.0,
     "harga_maks_per_jam": 0.33,
