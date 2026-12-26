@@ -506,7 +506,8 @@ exec(compile(open(HERE + '/mouth_kit.py', encoding='utf8').read(), 'mouth_kit.py
 exec(compile(open(HERE + '/stage_kit.py', encoding='utf8').read(), 'stage_kit.py', 'exec'))
 def night(o): o.data.energy
 STAGE.update({'ruang': dict(STAGE['siang'], se=1.5, az=30, el=40, bg=.50, fe=20), 'remang': dict(STAGE['siang'], sc_=(.75, .82, 1.0), se=.55, az=34, el=38, bg=.24, fe=12, fc=(1, .85, .66)), 'panas': dict(STAGE['terik'], sc_=(1, .66, .34), se=2.4, az=28, el=36, bg=.42, fe=26, fc=(1, .72, .45)),
- 'adem': dict(STAGE['siang'], sc_=(.72, .90, 1.0), se=1.25, az=30, el=40, bg=.42, fe=22, fc=(.75, .92, 1)), 'gelap': dict(STAGE['malam'], se=.22, bg=.09, fe=6, fc=(.45, .60, 1.0), az=30, el=40), 'senter': dict(STAGE['siang'], sc_=(.80, .84, 1.0), se=.8, az=34, el=34, bg=.28, fe=26, fc=(1, .88, .70)), 'hangat': dict(STAGE['emas'], se=1.5, az=32, el=36, bg=.42, fe=32, fc=(1, .86, .68))})
+ 'adem': dict(STAGE['siang'], sc_=(.72, .90, 1.0), se=1.25, az=30, el=40, bg=.42, fe=22, fc=(.75, .92, 1)), 'gelap': dict(STAGE['malam'], se=.55, bg=.30, fe=30, fc=(.55, .68, 1.0), az=30, el=40), 'senter': dict(STAGE['siang'], sc_=(.80, .84, 1.0), se=.8, az=34, el=34, bg=.28, fe=26, fc=(1, .88, .70)), 'hangat': dict(STAGE['emas'], se=1.5, az=32, el=36, bg=.42, fe=32, fc=(1, .86, .68))})
+for n_ in ('ruang', 'remang', 'panas', 'adem', 'gelap', 'senter', 'hangat'): STAGE[n_]['gr'] = (.16, .17, .22) if n_ == 'gelap' else (.40, .36, .30)
 for t, n in ((0, 'remang'), (T_LMP, 'gelap'), (T_PNY - .02, 'adem'), (S['S02'], 'remang'), (S['S03'], 'ruang'), (T_LB, 'emas'), (S['S04'], 'senja'), (T_S4b, 'hangat'), (S['S05'], 'senja'), (S['S06'], 'panas'), (S['S07'], 'ruang'), (S['S08'], 'adem'), (S['S09'], 'remang'), (T_GLP + .05, 'gelap'), (S['S14'], 'senter'), (S['S16'], 'hangat'), (S['S17'], 'senter'), (S['S18'], 'hangat'),
               (S['S19'], 'senter'), (S['S21'], 'hangat'), (S['S22'], 'ruang'), (S['S23'], 'hangat'), (S['S24'], 'senter'), (S['S25'], 'senja'), (S['S26'], 'hangat'), (S['S28'], 'emas'), (S['S29'], 'hangat')): stage(t, n)
 stage(S['S05'], 'senja', se=2.4, bg=.8, fe=40); stage(T_PNY - .02, 'adem', se=1.6, bg=.6)
@@ -515,10 +516,10 @@ _st.sort(key=lambda x: x[0]); _u = {}
 for x in _st: _u[round(x[0], 3)] = x
 _st[:] = list(_u.values()); apply_stage()
 # lampu rim & isi interior yang ikut suasana
-dk = [(0, 1), (T_LMP, .10), (T_PNY - .02, .7), (S['S02'], .7), (T_LB, 0), (T_S4b, 1), (S['S05'], 0), (S['S06'], 1), (T_GLP + .05, .05), (S['S14'], .9), (S['S25'], 0), (S['S26'], 1)]
+dk = [(0, 1), (T_LMP, .35), (T_PNY - .02, .7), (S['S02'], .7), (T_LB, 0), (T_S4b, 1), (S['S05'], 0), (S['S06'], 1), (T_GLP + .05, .30), (S['S14'], .9), (S['S25'], 0), (S['S26'], 1)]
 rim = pt('LGT_rim', (.5, 3.2, 2.15), 62, dk, (1, .82, .58), typ='AREA', size=2.4); rim.rotation_euler = Vector((-.1, -1, -.62)).to_track_quat('-Z', 'Y').to_euler()
 rim2 = pt('LGT_rim2', (-.2, -.6, 2.45), 34, dk, (1, .90, .76), typ='AREA', size=2.6); rim2.rotation_euler = Vector((0, .8, -.75)).to_track_quat('-Z', 'Y').to_euler()
-pt('LGT_eko', tuple(ECO + Vector((0, -.5, .2))), 9, [(0, 0), (S['S12'], 1), (S['S14'], 0)], (.35, .65, 1.0), .2); pt('LGT_srg', (HX - .5, .15, H - .55), 7, [(0, 0), (S['S17'], 1), (T_DAN, 0), (S['S20'], 1), (S['S22'], 0), (S['S23'], 1), (T_BRSH, 0)], (1, .86, .66), .15)
+pt('LGT_eko', tuple(ECO + Vector((0, -.5, .2))), 22, [(0, 0), (S['S12'], 1), (S['S14'], 0)], (.35, .65, 1.0), .2); pt('LGT_srg', (HX - .5, .15, H - .55), 7, [(0, 0), (S['S17'], 1), (T_DAN, 0), (S['S20'], 1), (S['S22'], 0), (S['S23'], 1), (T_BRSH, 0)], (1, .86, .66), .15)
 STR = empty('BINTANG', (0, 0, 0))
 # ================================================================ kamera
 FOC = []; CUTS = []
