@@ -1,4 +1,7 @@
-11:56:20 mulai penuh walet
-NVIDIA GeForce RTX 3090
-12:00:35 siap
-12:36:24 SEBAGIAN 2347/2661
+12:39:09 mulai penuh walet
+NVIDIA RTX A4500
+12:43:11 siap
+12:45:39 nerusin cicilan 2347/2661 frame
+12:52:13 render beres 2661 frame
+FINAL 2661 frame, harusnya 2661
+12:53:57 SELESAI penuh
