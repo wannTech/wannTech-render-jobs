@@ -1,0 +1,5 @@
+dur 73.9 words 185 interpolated 14 snapped 47 pauses>=0.10: 59 min word dur 0.1
+diff: [['makanannya', 'makanan yang'], ['nyerah', 'menyerah'], ['lho', 'loh'], ['temennya', 'temannya'], ['dua sampai tiga', ' '], ['siap panen', 'siapa nen'], ['lelenya', 'lele nya'], ['digoreng', 'di goreng'], ['ternak', 'ternek'], ['sambel', 'sambal'], ['sambel', 'sambal']]
+words that span a pause >= 0.12 s (should be none): [('banyak', 10.56), ('banyak', 10.56), ('kanibal', 47.64)]
+sentences: [('S01', 0.0, 3.49), ('S02', 3.95, 6.49), ('S03', 6.99, 11.36), ('S04', 11.74, 13.1), ('S05', 13.38, 16.38), ('S06', 16.62, 18.51), ('S07', 19.18, 22.93), ('S08', 23.06, 25.55), ('S09', 25.85, 28.86), ('S10', 29.23, 32.42), ('S11', 32.66, 36.44), ('S12', 36.89, 39.73), ('S13', 40.02, 41.2), ('S14', 41.53, 44.61), ('S15', 44.98, 48.6), ('S16', 48.77, 52.97), ('S17', 53.17, 54.66), ('S18', 55.29, 57.92), ('S19', 57.92, 60.17), ('S20', 60.56, 61.83), ('S21', 62.27, 66.76), ('S22', 67.15, 69.37), ('S23', 70.13, 73.84)]
+cocok 92%, kata lebih 2, durasi 73.9 dtk, tempo 2.50 kata/dtk
