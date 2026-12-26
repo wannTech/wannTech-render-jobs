@@ -23,8 +23,10 @@ jobs:
         run: |
           pip install -q faster-whisper numpy
           git init -q /tmp/kit && git -C /tmp/kit fetch -q --depth 1 https://github.com/davidalfasunarna/3d-engineering-video-claude-skills 8978568bee82b51a956087b24992b36214931e2e && git -C /tmp/kit checkout -q FETCH_HEAD
+          sed -i 's/^segs, _ = m.transcribe(f,/import subprocess, numpy as np\npcm = np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f,"-f","s16le","-ac","1","-ar","16000","-"],capture_output=True,check=True).stdout, np.int16).astype(np.float32) \/ 32768.0\nsegs, _ = m.transcribe(pcm,/' /tmp/kit/kit/audio/asr.py
+          grep -q "m.transcribe(pcm," /tmp/kit/kit/audio/asr.py
+          python3 otomatis/suara.py rapi "$JOB"
           cd "$JOB"
-          python3 /tmp/kit/kit/audio/vo_prep.py 999 vo_raw.wav
           ASR_MODEL=medium python3 /tmp/kit/kit/audio/asr.py vo_proc.wav asr_proc.json id script.txt
           python3 /tmp/kit/kit/audio/align.py id | tee log_suara.txt
           ffmpeg -v error -y -i vo_proc.wav -b:a 192k vo_proc.mp3

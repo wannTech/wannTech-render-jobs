@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """suara.py - tim suara.
   python3 suara.py tts <folder_job>     naskah -> vo_raw.wav (butuh GEMINI_API_KEY)
+  python3 suara.py rapi <folder_job>    vo_raw.wav -> vo_proc.wav: volume -14 LUFS, jeda dan tempo TIDAK diubah
   python3 suara.py cek <folder_job>     tolak suara yang melenceng dari naskah (setelah asr.py)"""
-import base64, json, os, re, sys, time, urllib.error, urllib.request, wave
+import base64, json, os, re, subprocess, sys, time, urllib.error, urllib.request, wave
 HERE = os.path.dirname(os.path.abspath(__file__)); CFG = json.load(open(HERE + '/config.json', encoding='utf8'))['suara']
 BASE = os.environ.get('GEMINI_BASE', 'https://generativelanguage.googleapis.com/v1beta')
 def tts(job):
@@ -29,10 +30,16 @@ def tts(job):
         except (KeyError, IndexError, StopIteration, TimeoutError, urllib.error.URLError) as e: print('percobaan', n + 1, type(e).__name__)
         time.sleep(0 if 'GEMINI_BASE' in os.environ else 40)
     sys.exit('GAGAL: suara nggak jadi')
+def rapi(job):
+    def lufs(f): return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr)[-1])
+    r, o = job + '/vo_raw.wav', job + '/vo_proc.wav'; g = -13.0 - lufs(r)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', r, '-af', f'aresample=48000,volume={g:.2f}dB,alimiter=limit=0.84:attack=5:release=50:level=false', '-ar', '48000', '-ac', '1', '-c:a', 'pcm_s16le', o], check=True)
+    print(f'volume {lufs(o):.1f} LUFS, jeda asli')
 def cek(job):
     a = json.load(open(job + '/asr_proc.json')); w = json.load(open(job + '/words.json')); n = len(a['script'])
     cocok = sum(t is not None for t in a['times']) / n; lebih = len(a['asr']) - n; tempo = n / w['dur']
     print(f"cocok {cocok:.0%}, kata lebih {lebih}, durasi {w['dur']} dtk, tempo {tempo:.2f} kata/dtk")
     if cocok < .85 or lebih > max(6, .08 * n): sys.exit('GAGAL: suara nggak sesuai naskah')
+    if tempo > 2.6: sys.exit('GAGAL: narasi kecepetan, potong kalimat')
     if not 45 <= w['dur'] <= 110: sys.exit('GAGAL: durasi harus 45-110 detik')
-if __name__ == '__main__': {'tts': tts, 'cek': cek}[sys.argv[1]](sys.argv[2].rstrip('/'))
+if __name__ == '__main__': {'tts': tts, 'rapi': rapi, 'cek': cek}[sys.argv[1]](sys.argv[2].rstrip('/'))
