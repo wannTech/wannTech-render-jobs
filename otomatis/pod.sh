@@ -28,12 +28,24 @@ if [ "$WJ_MODE" = sampel ]; then
   exit
 fi
 LAST=$(python3 kitjob.py | cut -d' ' -f2); mkdir -p frames; PS=""; S=$(date +%s)
+# cicilan: frame dari render sebelumnya yang kehabisan waktu (dipakai cuma kalau adegannya persis sama)
+SIDIK=$(cd $J/scene && find . -type f ! -name '*.pyc' | LC_ALL=C sort | xargs md5sum | md5sum | cut -c1-12)
+if [ -f cicil.txt ] && [ "$(head -1 cicil.txt)" = "$SIDIK" ]; then
+  mkdir -p cic && curl -sfL --retry 5 https://github.com/wannTech/wannTech-render-jobs/releases/download/video-$WJ_SLUG/$WJ_SLUG-cicil.mp4 -o cic.mp4 && ffmpeg -v error -y -i cic.mp4 -pix_fmt rgb24 cic/%05d.png \
+    && [ "$(ls cic | wc -l)" = "$(tail -n +2 cicil.txt | wc -l)" ] && { i=0; tail -n +2 cicil.txt | while read -r f; do i=$((i+1)); mv cic/$(printf %05d $i).png frames/$f; done; }
+  st "nerusin cicilan $(ls frames | wc -l)/$LAST frame"
+fi
 sisa(){ echo $(( WJ_BATAS - 720 - $(date +%s) )); }   # 12 menit terakhir buat finishing + unduh
 for k in $(seq 1 $WJ_K); do timeout $(sisa) $B anim 1080 1920 $SPP $J/frames $k $LAST $WJ_K > $WWW/render$k.log 2>&1 & PS="$PS $!"; done
 ( while true; do echo "$(ls frames | wc -l)/$LAST frame, $(( $(date +%s)-S )) dtk" > $WWW/progress.txt; sleep 15; done ) & P=$!
 wait $PS; find frames -size -20k -delete
 [ "$(ls frames | wc -l)" -lt "$LAST" ] && [ $(sisa) -gt 60 ] && timeout $(sisa) $B anim 1080 1920 $SPP $J/frames 1 $LAST 1 >> $WWW/render1.log 2>&1
-kill $P; N=$(ls frames | wc -l); [ "$N" -ge "$LAST" ] || gagal "cuma $N/$LAST frame"
+kill $P; N=$(ls frames | wc -l); if [ "$N" -lt "$LAST" ]; then
+  [ "$N" -ge 30 ] || gagal "cuma $N/$LAST frame"
+  { echo "$SIDIK"; ls frames; } > $WWW/cicil.txt; mkdir -p urut; i=0; for f in $(ls frames); do i=$((i+1)); ln -sf $J/frames/$f urut/$(printf %05d $i).png; done
+  ffmpeg -v error -y -framerate 30 -i urut/%05d.png -c:v libx264rgb -crf 8 -preset veryfast $WWW/cicil.mp4 && st "SEBAGIAN $N/$LAST" || gagal "cuma $N/$LAST frame"
+  exit
+fi
 st "render beres $N frame"
 ffmpeg -y -v error -framerate 30 -i frames/f_%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset medium -crf 15 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart master.mp4 \
  && python3 finish.py master.mp4 final.mp4 >> $WWW/status.txt 2>&1 && mkdir -p cek && ffmpeg -v error -y -i final.mp4 -vf fps=1/4 cek/c_%03d.jpg && lembar "cek/c_*.jpg" cek.jpg \

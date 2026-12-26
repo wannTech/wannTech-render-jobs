@@ -43,21 +43,26 @@ def jalan(job, sha):
     if not re.fullmatch(r'[a-z0-9-]{2,40}', slug) or mode not in ('sampel', 'penuh') or not re.fullmatch(r'[0-9a-f]{40}', sha): sys.exit('GAGAL: isi render.json/slug salah')
     detik = [str(float(x)) for x in R.get('detik', [])]
     if mode == 'sampel' and not 1 <= len(detik) <= 24: sys.exit('GAGAL: sampel butuh 1-24 titik detik')
-    L = job + '/biaya.json'; led = json.load(open(L)) if os.path.exists(L) else []; jam = C['jam_' + mode]
-    habis = sum(x['usd'] for x in led); maks = jam * C['harga_maks_per_jam']
+    L = job + '/biaya.json'; led = json.load(open(L)) if os.path.exists(L) else []; jam = min(C['jam_' + mode], float(R.get('jam', 99)))
+    habis = sum(x['usd'] for x in led); hmaks = min(.40, float(R.get('harga', C['harga_maks_per_jam']))); maks = jam * hmaks
     if habis + maks > C['budget_usd_per_video'] + 1e-9: sys.exit(f"GAGAL: budget. Kepakai ${habis:.2f}, render ini bisa sampai ${maks:.2f}")
     raw = f'https://raw.githubusercontent.com/{REPO}/{sha}/otomatis/pod.sh'; pid = None; t0 = time.time(); harga = 0; err = 'GPU murah lagi kosong semua'
     try:
-        for g in C['gpu']:
+        antri = time.time() + 60 * min(60, float(R.get('antri_menit', 45))); daftar = [str(g) for g in R.get('gpu', []) if re.fullmatch(r'NVIDIA [\w .]{3,40}', str(g))] + C['gpu']; k = -1
+        while True:                                              # GPU kosong semua: tunggu semenit, coba lagi (belum ada pod = belum ada biaya)
+            k += 1; g = daftar[k % len(daftar)]
+            if k and k % len(daftar) == 0:
+                if time.time() > antri: break
+                print('GPU kosong semua, coba lagi 60 dtk', flush=True); time.sleep(60)
             stop = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=jam)).strftime('%Y-%m-%dT%H:%M:%SZ'); t0 = time.time()
             s, d = api('POST', '/v2/pods', {'name': nama(job), 'cloud': 'COMMUNITY', 'image': C['image'], 'gpu': {'id': g, 'count': 1}, 'disk': 40, 'ports': ['8888/http'], 'stopAt': stop, 'restarts': {'policy': 'NEVER'},
                 'env': {'WJ_SLUG': slug, 'WJ_SHA': sha, 'WJ_MODE': mode, 'WJ_DETIK': ' '.join(detik), 'WJ_K': str(C['proses_paralel']), 'WJ_BATAS': str(int(t0 + jam * 3600))},
                 'cmd': ['bash', '-c', f'curl -sfL --retry 5 {raw} -o /tmp/pod.sh && bash /tmp/pod.sh; sleep infinity']})
             if s == 201 and d.get('id'):
                 pid = d['id']; harga = d.get('cost') or 0
-                if 0 < harga <= C['harga_maks_per_jam']: print('pod', pid, g, f'${harga}/jam'); break
+                if 0 < harga <= hmaks: print('pod', pid, g, f'${harga}/jam'); break
                 print('lewat', g, 'harga', harga); hapus(pid); pid = None; continue
-            print(g, 'HTTP', s, d.get('detail', '')[:300])
+            if k < len(daftar): print(g, 'HTTP', s, d.get('detail', '')[:300])
             if s != 400 and s != 403: err = f'RunPod HTTP {s}'; break
         if not pid: sys.exit('GAGAL: ' + err)
         batas = t0 + jam * 3600 - 60; last = ''; hidup = False; akhir = None
@@ -68,9 +73,14 @@ def jalan(job, sha):
                 continue
             hidup = True; p = (ambil(pid, 'progress.txt') or '').strip(); now = st.strip().splitlines()[-1] + ' | ' + p
             if now != last: print(now, flush=True); last = now
-            m = re.search(r'^\S+ (SELESAI|GAGAL)', st, re.M)
+            m = re.search(r'^\S+ (SELESAI|GAGAL|SEBAGIAN)', st, re.M)
             if m: akhir = m.group(1); break
         for f in ('status.txt', 'render1.log'): ambil(pid, f, f'{job}/log_{f}')
+        if akhir == 'SEBAGIAN':                                    # waktu habis, frame disimpan: push render.json lagi buat nerusin
+            os.makedirs('hasil', exist_ok=True)
+            for f, o in (('cicil.mp4', f'hasil/{slug}-cicil.mp4'), ('cicil.txt', job + '/cicil.txt')):
+                if not any(ambil(pid, f, o) for _ in range(4)): sys.exit('GAGAL: unduh ' + f)
+            print('::warning::BARU SEBAGIAN, push render.json penuh lagi buat nerusin'); return
         if akhir != 'SELESAI': sys.exit('GAGAL: ' + ('waktu habis' if not akhir else 'render di pod error, lihat log'))
         os.makedirs('hasil', exist_ok=True)
         for f, o in ([('sheet.jpg', job + '/sheet.jpg')] if mode == 'sampel' else [('final.mp4', f'hasil/{slug}.mp4'), ('master.mp4', f'hasil/{slug}-polos.mp4'), ('cek.jpg', job + '/cek.jpg')]):
