@@ -1,1 +1,1 @@
-sh walet_tes
+idle
