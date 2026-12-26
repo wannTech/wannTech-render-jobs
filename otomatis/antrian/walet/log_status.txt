@@ -1,4 +1,4 @@
-09:02:13 mulai penuh walet
+11:56:20 mulai penuh walet
 NVIDIA GeForce RTX 3090
-09:06:12 siap
-11:38:07 GAGAL cuma 2518/2661 frame
+12:00:35 siap
+12:36:24 SEBAGIAN 2347/2661
