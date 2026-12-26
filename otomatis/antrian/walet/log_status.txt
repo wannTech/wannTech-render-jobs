@@ -1,0 +1,4 @@
+08:34:01 mulai sampel walet
+NVIDIA RTX A5000
+08:38:27 siap
+08:42:03 SELESAI sampel
