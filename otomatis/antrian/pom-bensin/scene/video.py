@@ -235,7 +235,7 @@ M_btk = new_mat('bintik', (.75, 1.0, .72), .3, emit=1.6)
 fl = flow('AL_al', [(0, -.055, .10), (0, -.055, .32), (-.17, -.085, .40), (-.17, -.085, .54), (0, -.055, .62), (0, -.055, .84)], S['S11'], S['S12'], 1.1, .11, .012, M_btk)
 for o in fl: o.parent = DA
 # pipa dari tangki ke dispenser + aliran
-PIP = [(DX, -.05, TZ - TR + .16), (DX, -.05, -.45), (DX, -.03, -.22), (DX, .30, -.10), (DX, DY, .12)]; p1 = tube('PIPA', PIP, .075, M_pvc); p2 = tube('PIPA_b', [(x, y - .032, z) for x, y, z in PIP[:3]], .048, M_fuel); extend(p1, T_PIP, T_PIP + .55); extend(p2, T_PMP + .05, T_PMP + .5)
+PIP = [(DX, -.05, TZ - TR + .16), (DX, -.05, -.45), (DX, -.03, -.22), (DX, .30, -.22), (DX, DY, -.20), (DX, DY, .05)]; p1 = tube('PIPA', PIP, .075, M_pvc); p2 = tube('PIPA_b', [(x, y - .032, z) for x, y, z in PIP[:3]], .048, M_fuel); extend(p1, T_PIP, T_PIP + .55); extend(p2, T_PMP + .05, T_PMP + .5)
 flow('ALR', [(DX, -.135, TZ - TR + .18), (DX, -.135, -.18)], T_PMP + .4, S['S10'], 2.2, .30, .028, M_btk); flow('ALR2', [(DX, -.135, TZ - TR + .18), (DX, -.135, -.18)], S['S26'], S['S27'], 2.2, .30, .028, M_btk)
 ft_ = cyl('PIPA_k', (DX, -.05, TZ - TR + .10), .11, .08, M_mrh, seg=20); popin(ft_, T_PIP)
 # selang & nozel di dispenser A (gantung)
