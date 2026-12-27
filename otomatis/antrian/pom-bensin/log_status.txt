@@ -1,0 +1,4 @@
+13:56:45 mulai sampel pom-bensin
+NVIDIA RTX 4000 Ada Generation
+14:00:55 siap
+14:04:07 SELESAI sampel
