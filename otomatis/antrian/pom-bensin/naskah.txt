@@ -1,0 +1,27 @@
+S01|Kalau kamu jual bensin botolan di pinggir jalan, kamu udah punya pom bensin.
+S02|Tapi baru sejam, botolnya udah ludes.
+S03|Jadi, kamu ganti pakai tangki segede truk.
+S04|Tapi bensin gampang nguap, dan uapnya gampang kebakar.
+S05|Ditaruh di atas tanah? Ngeri.
+S06|Jadi, kamu gali tanah, terus tangkinya dikubur. Namanya tangki pendam.
+S07|Artinya, pas kamu ngisi bensin, nggak jauh dari kaki kamu, ada puluhan ribu liter.
+S08|Tapi bensinnya di bawah, motornya di atas.
+S09|Jadi, kamu pasang pipa sama pompa.
+S10|Tapi pembeli curiga. Ini takarannya pas nggak, Bang?
+S11|Jadi, bensinnya dilewatin alat ukur dulu. Alatnya muter, angka di layar ikut jalan.
+S12|Makanya petugas selalu bilang, dimulai dari nol, ya!
+S13|Biar kamu nggak bayarin bensin orang sebelumnya.
+S14|Alat ini juga dites rutin. Namanya tera ulang.
+S15|Dari dua puluh liter, melesetnya maksimal setengah gelas.
+S16|Tapi ada satu masalah lagi. Tangki motor itu gelap, isinya nggak kelihatan.
+S17|Bensinnya naik, naik, luber!
+S18|Netes ke mesin panas, bisa kebakar.
+S19|Jadi, coba lihat ujung corongnya. Ada lubang sekecil ini.
+S20|Selama bensin ngalir, lubang itu nyedot udara.
+S21|Begitu ketutup bensin, udaranya mampet.
+S22|Cetek! Berhenti sendiri. Namanya nozel otomatis.
+S23|Dan hebatnya, itu tanpa sensor listrik sama sekali.
+S24|Di Texas, ada pom bensin yang pompanya seratus dua puluh.
+S25|Tapi buat kita, yang penting nggak dorong motor sampai rumah.
+S26|Selamat, kamu udah bikin pom bensin.
+S27|Kamu tim isi sepuluh ribu, atau tim full tank? Tulis di komentar.
