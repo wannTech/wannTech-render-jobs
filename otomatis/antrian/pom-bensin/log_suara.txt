@@ -1,0 +1,5 @@
+dur 92.51 words 223 interpolated 21 snapped 64 pauses>=0.10: 71 min word dur 0.04
+diff: [['kalau', 'kalo'], ['pom bensin', 'pembensin'], ['pakai', 'pake'], ['truk', 'truck'], ['ditaruh', 'ditaroh'], ['nggak', 'gak'], ['curiga', 'curi nggak'], ['dites rutin', 'ditek serutin'], ['tera ulang', 'terraulang'], ['dua puluh', ''], ['netes', 'naik tes'], ['nyedot', 'nyudot'], ['nozel', 'nozzle'], ['seratus dua puluh', ''], ['sepuluh', '']]
+words that span a pause >= 0.12 s (should be none): []
+sentences: [('S01', 0.0, 3.94), ('S02', 4.29, 6.35), ('S03', 6.82, 9.45), ('S04', 10.13, 12.87), ('S05', 13.34, 14.89), ('S06', 15.45, 20.23), ('S07', 20.71, 26.14), ('S08', 26.72, 29.19), ('S09', 29.54, 31.8), ('S10', 32.39, 35.02), ('S11', 35.63, 41.2), ('S12', 41.55, 44.43), ('S13', 44.87, 46.64), ('S14', 47.39, 50.39), ('S15', 50.83, 54.13), ('S16', 54.63, 58.62), ('S17', 59.06, 61.06), ('S18', 61.53, 63.21), ('S19', 63.8, 67.82), ('S20', 68.34, 70.64), ('S21', 70.97, 72.98), ('S22', 73.09, 76.86), ('S23', 77.18, 79.95), ('S24', 80.87, 83.75), ('S25', 84.04, 86.3), ('S26', 86.88, 88.62), ('S27', 89.02, 92.42)]
+cocok 91%, kata lebih -3, durasi 92.51 dtk, tempo 2.41 kata/dtk
