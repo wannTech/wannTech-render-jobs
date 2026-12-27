@@ -1,4 +1,6 @@
-13:56:45 mulai sampel pom-bensin
-NVIDIA RTX 4000 Ada Generation
-14:00:55 siap
-14:04:07 SELESAI sampel
+14:23:14 mulai penuh pom-bensin
+NVIDIA GeForce RTX 3090 Ti
+14:36:20 siap
+15:32:35 render beres 2850 frame
+FINAL 2850 frame, harusnya 2850
+15:33:40 SELESAI penuh
