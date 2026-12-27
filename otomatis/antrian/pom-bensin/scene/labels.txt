@@ -1,0 +1,3 @@
+S06 pendam|Tangki pendam
+S14 ulang|Tera ulang
+S22 otomatis|Nozel otomatis
