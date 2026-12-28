@@ -16,6 +16,10 @@ if m == 'naskah':
     if 'mau kita bongkar apa' in akhir: E.append('jangan pakai penutup lama')
     if sum(t.startswith('Tapi') for t in T) < 4: E.append('putaran "Tapi" kurang dari 4')
     W += [f'{l[:3]} panjang ({len(t.split())} kata)' for l, t in zip(L, T) if len(t.split()) > 17]
+    try: D = [x.strip() for x in open(J + '/judul.txt', encoding='utf8') if x.strip()]
+    except FileNotFoundError: D = []
+    if len(D) != 2: E.append('judul.txt harus tepat 2 baris')
+    elif not 3 <= len(' '.join(D).split()) <= 6 or not D[1].endswith('?'): E.append('judul cover harus 3-6 kata dan diakhiri tanda tanya')
     print(n, 'kata, perkiraan', round(n / 2.45), 'detik')
 else:
     S = J + '/scene'; env = dict(l.strip().split('=', 1) for l in open(S + '/job.env') if '=' in l)

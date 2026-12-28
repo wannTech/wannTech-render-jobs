@@ -8,3 +8,10 @@ Maks 1 putaran perbaikan. Masih jelek = STOP, jangan render penuh, laporkan alas
 Sekarang `otomatis` (diputuskan Wann 26 Des 2026): Wann cuma nerima video jadi, jadi QC harus galak. Ragu = TOLAK.
 Sebelum render penuh, hitung biaya dari `biaya.json`: kalau sisa budget nggak cukup, ringankan adegan dulu.
 Lolos: `render.json` = `{"mode":"penuh"}` lalu push. Setelah jadi, periksa `cek.jpg`.
+
+## Cek akhir (wajib dicatat di `qc.md`, bagian "Video final")
+- `cek.jpg`: awal, tiap pergantian adegan, dan kartu penutup.
+- Video: 1080x1920, 30 fps, jumlah frame sesuai log, ada suara.
+- `cover.jpg`: 1080x1920, judul sama persis dengan `judul.txt`, kebaca di ukuran kecil, nggak nutupin muka, nggak ada caption yang kebawa, dan jawabannya ada di video.
+- Naskah: ada tokoh yang bereaksi, ada misteri yang ditahan, penutup nyambung ke awal.
+Cover jelek = bikin ulang cover saja, nggak perlu render ulang.

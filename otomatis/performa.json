@@ -1,0 +1,15 @@
+{
+ "cara_isi": "satu baris per video; angka yang nggak kelihatan = null; view = daftar catatan {tanggal, platform, view, komentar, share, umur_hari, sumber}",
+ "video": [
+  {
+   "slug": "pom-bensin",
+   "selesai": "2026-12-27",
+   "tayang": null,
+   "judul_cover": null,
+   "pola": "coba-gagal",
+   "pertanyaan": "pilih kubu",
+   "uji": null,
+   "view": []
+  }
+ ]
+}
