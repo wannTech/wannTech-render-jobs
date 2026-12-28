@@ -67,7 +67,7 @@ M_lmp = new_mat('bohlam', (1, .85, .55), .4, emit=3.0); kin(bsdf_of(M_btn).input
 # ================================================================ titik waktu & gempa
 T_ATP = T('S01', 'atap') - .22; T_RTK = T('S02', 'retak') - .06; T_MRG = T('S02', 'miring') - .05; T_AMB = T('S02', 'ambruk') - .06; T_TBL = T('S04', 'dua') - .08; T_DRG = T('S07', 'gede') - .10; T_GRK = T('S10', 'jadi') - .05; T_LPS = T('S11', 'lepas') - .15; T_SLP = T('S12', 'selipin') - .10; T_ANK = T('S12', 'namanya') - .06
 T_NTK = T('S13', 'nyentak') - .12; T_ANG = S['S14'] + .25; T_TRH = T('S14', 'taruh') - .10; T_TRN = T('S14', 'rumah') - .05; T_SDL = T('S15', 'sandal') - .08; T_GPA = T('S16', 'tanahnya') - .08; T_CUM = T('S17', 'cuma') - .06; T_ISO = T('S18', 'namanya') - .06; T_TIA = T('S19', 'tiangnya') - .06; T_GSR = T('S20', 'cuma') - .06; T_AK2 = T('S21', 'angkurnya') - .45; T_BUA = T('S22', 'buat') - .06
-Q = [(S['S02'] + .25, S['S03'] - .15, .050), (T('S07', 'makin', 2) - .05, S['S08'] + .55, .050), (T_GRK, S['S11'] - .05, .050), (T_NTK, S['S14'] - .05, .060), (T_GPA, S['S19'] - .02, .10)]
+Q = [(S['S02'] + .25, S['S03'] - .15, .050), (T('S07', 'makin', 2) - .05, S['S08'] + .55, .050), (T_GRK, S['S11'] - .05, .050), (T_NTK, S['S14'] - .05, .060), (T_GPA, T_ISO - .02, .10)]
 def gq(t):
     for a, b, A in Q:
         if a <= t <= b: e = min(1, (t - a) / .12, (b - t) / .20); u = t - a; return A * e * (math.sin(2 * math.pi * 2.7 * u) + .42 * math.sin(2 * math.pi * 4.9 * u + 1.0))
@@ -121,7 +121,6 @@ random.seed(31); _k = [((-.12 + c * .26 - .12, -.12 + c * .26 + .12, -.12 + q * 
 lathe('LR_psr', [(.75, -.01), (.62, .08), (.38, .27), (.16, .42), (.001, .47)], tex_mat('pasir', (.88, .72, .48), (.76, .60, .38), .95, 6, .4), None, (2.95, -1.35, 0), 40); sk_ = sekop('LR_skp'); sk_.location = (2.75, -1.45, 1.28); sk_.rotation_euler = (R(8), R(-9), 0)
 for i, (x, y, z, a) in enumerate(((3.25, -.35, .09, 8), (3.22, -.34, .25, -6))): rbox('LR_smn', (.50, .34, .16), (x, y, z), M_pav, None, .06).rotation_euler = (0, 0, R(a))
 for i in range(46): x, y = random.uniform(-3.6, 3.6), random.uniform(-3.6, -.9); sphere('LR_krk', (x, y, .004), random.uniform(.012, .035), M_pav, sz=.5, seg=8)
-for i in range(16): nat(random.choice(('Grass_Common_Short', 'Clover_1')), (random.choice((-1, 1)) * random.uniform(1.7, 3.6), random.uniform(-3.4, -1.7), 0), random.uniform(0, 6), random.uniform(.18, .28))
 TG = empty('LR_tiang', (2.45, .55, 0)); cyl('LR_t1', (0, 0, 0), .045, 2.3, M_hit, seg=14, parent=TG); rbox('LR_t2', (.34, .10, .07), (-.14, 0, 2.3), M_hit, TG, .02); sphere('LR_t3', (-.24, 0, 2.21), .085, M_lmp, parent=TG, seg=18)
 pt('LGT_jln', (2.2, .45, 2.05), 55, [(0, 0), (S['S16'], 1), (S['S19'], 0)], (1, .74, .42), .1)
 for o in list(bpy.data.objects):
@@ -232,7 +231,7 @@ for n_, y in (('f', yf), ('b', yb)): batang('RK_a' + n_, (-WL, y, zt_), (WL, y, 
 for x in (-WL, WL): batang('RK_as', (x, yf, zt_), (x, yb, zt_), CW_, tw('atas')); batang('RK_ss', (x, yf, zb), (x, yb, zb), CW_, tw('bawah'))
 for i, (rw, t0) in enumerate(((5, T_SLP + .25), (10, T_U2 + .35))):                                                                        # angkur
     for s_ in (-1, 1):
-        for dy in (-.03, .03): a = tube('ANK', [(s_ * (WL - .04), YF + .06 + dy, rw * RH + .004), (s_ * 1.02, YF + .06 + dy, rw * RH + .004), (s_ * 1.02, YF + .06 + dy, rw * RH + .05)], .020, M_ank, HC, 3); extend(a, t0, t0 + .35)
+        for dy in (.0, .055): a = tube('ANK', [(s_ * (WL - .04), YF + .06 + dy, rw * RH + .004), (s_ * 1.02, YF + .06 + dy, rw * RH + .004), (s_ * 1.02, YF + .06 + dy, rw * RH + .05)], .016, M_ank, HC, 3); extend(a, t0, t0 + .35)
 # ---------------- isi rumah
 HI = empty('ISI', (0, 0, 0), HC); spans(HI, [(p, q) for p, q in HID]); LM = empty('LEMARI', (1.02, 2.62, .035), HI); rbox('IS_l', (.66, .36, 1.22), (0, 0, .61), M_fin, LM, .02); [rbox('IS_p', (.29, .02, 1.08), (s_ * .155, -.185, .62), M_kay, LM, .01) for s_ in (-1, 1)]; [sphere('IS_g', (s_ * .035, -.205, .62), .018, M_kun, seg=10, parent=LM) for s_ in (-1, 1)]
 MJ = empty('MEJA', (.42, 1.85, .035), HI); rbox('IS_m', (.80, .50, .04), (0, 0, .52), M_kay, MJ, .012); [rbox('IS_k', (.05, .05, .50), (sx * .34, sy * .19, .25), M_kay, MJ, .01) for sx in (-1, 1) for sy in (-1, 1)]
@@ -243,7 +242,7 @@ LG = empty('LAMPU', (-.05, 1.85, WH - .03), HI); tube('IS_kb', [(0, 0, 0), (0, 0
 RK_ = rbox('IS_kr', (1.7, 1.0, .012), (-.35, 1.65, .043), M_hj, HI, .004); BT = empty('BANTAL', (-.95, 2.35, .035), HI); rbox('IS_ks', (.80, .75, .14), (0, 0, .07), M_pth, BT, .05); rbox('IS_bt', (.36, .24, .10), (-.15, .15, .19), M_bir, BT, .045)
 tq = [t for t in TS if Q[3][0] - .1 <= t <= Q[3][1] + .1]; bake(LG, 'rotation_euler', [0] + tq + [Q5[0]] + [Q5[0] + i * .1 for i in range(1, int((Q5[1] - Q5[0]) / .1))], [(0, 0, 0)] + [(0, 9 * gq(t - .1), 0) for t in tq] + [(0, 0, 0)] + [(0, R(11) * math.sin(2 * math.pi * .55 * i * .1 - .9), 0) for i in range(1, int((Q5[1] - Q5[0]) / .1))])
 bake(LM, 'rotation_euler', [0] + tq + [S['S14']], [(0, 0, 0)] + [(0, 1.3 * gq(t - .05), 0) for t in tq] + [(0, 0, 0)]); bake(FG, 'rotation_euler', [0] + tq + [S['S14']], [(0, 0, 0)] + [(0, 5 * gq(t - .12), 0) for t in tq] + [(0, 0, 0)]); bake(MJ, 'location', [0] + tq + [S['S14']], [(.42, 1.85, .035)] + [(.42 - 1.2 * gq(t), 1.85, .035 + abs(gq(t)) * .4) for t in tq] + [(.42, 1.85, .035)])
-pt('LGT_dlm', (-.05, 1.55, 1.30), 26, [(0, 0), (S['S13'], 1), (S['S14'], 0), (T_CUM, 1), (S['S18'], 0)], (1, .84, .60), .12)
+pt('LGT_wn', (-1.7, -1.1, 1.7), 42, [(0, 0), (T_ISO, 1), (S['S19'], 0)], (1, .80, .56), .3); pt('LGT_dlm', (-.15, 1.20, 1.36), 40, [(0, 0), (S['S13'], 1), (S['S14'], 0), (T_CUM, 1), (S['S18'], 0)], (1, .84, .60), .12)
 # ================================================================ bantalan karet
 LYR = [(0, .02, .20, M_bja)]; z_ = .02
 for i in range(5):
@@ -270,7 +269,7 @@ for i, s_ in enumerate((-1, 1)): q = sandal('SDG', SG, M_pth, M_mrh, 1.35, s_); 
 popin(SG, T_SDL, S['S16'], .22)
 # ================================================================ Nias (lokasi lain)
 OX = 400; N0 = set(bpy.data.objects); NG = empty('NIA_g', (OX, 0, 0)); tn = [0.0] + [T('S20', 'gempa') - .1 + f * F1 for f in range(0, int((S['S21'] - T('S20', 'gempa')) * FPS))] + [END]
-def gn(t): a, b = T('S20', 'gempa') - .08, S['S21'] - .35; return 0 if not a < t < b else .055 * min(1, (t - a) / .15, (b - t) / .3) * (math.sin(2 * math.pi * 2.7 * (t - a)) + .4 * math.sin(2 * math.pi * 4.9 * (t - a) + 1))
+def gn(t): a, b = T('S20', 'gempa') - .08, T('S20', 'sepuluh') - .08; return 0 if not a < t < b else .055 * min(1, (t - a) / .15, (b - t) / .3) * (math.sin(2 * math.pi * 2.7 * (t - a)) + .4 * math.sin(2 * math.pi * 4.9 * (t - a) + 1))
 bake(NG, 'location', tn, [(OX + gn(t), 0, 0) for t in tn]); box('NIA_t', -60, 60, -20, 80, -.3, 0, M_grs, parent=NG); box('NIA_j', -5.5, 5.5, -9, 1.0, -.29, .012, M_pav, parent=NG)
 M_kyn = tex_mat('kayu_nias', (.42, .24, .13), (.28, .15, .08), .7, 7, .25, 'wave'); M_rmb = tex_mat('rumbia', (.56, .42, .22), (.40, .28, .13), .95, 9, .5, 'wave'); M_btu = tex_mat('batu', (.66, .64, .60), (.48, .46, .43), .9, 8, .3)
 NH = empty('NIA_h', (OX, 0, 0)); SLD = .10
@@ -414,7 +413,7 @@ SH(S['S12'], T_SLP, (.8, -3.0, 1.55), (.65, .9, .78), (.85, -2.7, 1.5), (.75, .9
 SH(S['S13'], T_NTK, (-.05, -2.6, 1.15), (-.05, 1.9, .92), (-.05, -2.4, 1.15), (-.05, 1.9, .92)); a = T('S13', 'seisi') - .06; SH(T_NTK, a, (.0, -2.3, 1.05), (.0, 1.9, .88), (.05, -2.1, 1.05), (.0, 1.9, .88)); SH(a, S['S14'], (-.15, -.55, .95), (.0, 1.9, .78), (-.12, -.40, .95), (.0, 1.9, .76), 11)
 SH(S['S14'], T_TRH - .15, (-.7, -5.2, 1.0), (-.10, 1.0, 1.10), (-.6, -5.6, 1.0), (-.10, 1.0, 1.30)); SH(T_TRH - .15, T_TRN + .5, (-2.0, -2.9, .55), (-.75, 1.1, .55), (-1.8, -2.7, .50), (-.75, 1.1, .50), 11); SH(T_TRN + .5, S['S15'], (-.40, -2.7, 1.12), (-.42, .4, .98), (-.38, -2.6, 1.12), (-.42, .4, .98), 5.6)
 SH(S['S15'], T_RMH, (.12, -2.75, 1.16), (.02, .0, 1.03), (.12, -2.6, 1.16), (.02, .0, 1.03), 5.6); a = T('S15', 'dikasih') - .06; SH(T_RMH, a, (.18, -2.05, 1.18), (.16, -.4, 1.10), (.18, -1.95, 1.18), (.16, -.4, 1.10), 4); SH(a, S['S16'], (-1.10, -.55, .50), (-1.18, .95, .215), (-1.12, -.40, .48), (-1.18, .95, .21), 5.6)
-SH(S['S16'], T_GPA, (1.0, -6.3, 1.5), (.15, 1.0, 1.12), (.8, -5.9, 1.45), (.15, 1.0, 1.12)); a = T('S16', 'ke', 2) - .04; SH(T_GPA, a, (.30, -5.6, .8), (.25, .8, .98), (.30, -5.4, .8), (.25, .8, .98)); SH(a, S['S17'], (2.05, -1.95, 1.1), (2.18, .5, 1.0), (2.05, -1.8, 1.1), (2.18, .5, 1.0), 5.6)
+SH(S['S16'], T_GPA, (1.0, -6.3, 1.5), (.15, 1.0, 1.12), (.8, -5.9, 1.45), (.15, 1.0, 1.12)); a = T('S16', 'ke', 2) - .04; SH(T_GPA, a, (.42, -5.7, .8), (.38, .8, .98), (.42, -5.5, .8), (.38, .8, .98)); SH(a, S['S17'], (2.05, -1.95, 1.1), (2.18, .5, 1.0), (2.05, -1.8, 1.1), (2.18, .5, 1.0), 5.6)
 SH(S['S17'], T_CUM, (-.4, -4.9, .7), (.0, 1.0, .95), (-.35, -4.7, .7), (.0, 1.0, .95)); SH(T_CUM, S['S18'], (-.15, -1.7, 1.15), (-.10, 1.8, .98), (-.15, -1.4, 1.12), (-.10, 1.8, .96))
 SH(S['S18'], T_JD, (-1.55, -.10, .42), (-1.40, 1.02, .235), (-1.52, .02, .40), (-1.40, 1.02, .23), 8); SH(T_JD, T_ISO, (-.75, -2.4, .55), (-.60, 1.0, .52), (-.70, -2.7, .60), (-.55, 1.0, .60), 11); SH(T_ISO, S['S19'], (-.90, -1.55, .88), (-.92, .6, .68), (-.90, -1.4, .86), (-.94, .6, .66), 5.6)
 SH(S['S19'], T_TIA, (OX - .9, -8.0, 1.7), (OX - .05, 1.5, 1.95), (OX - .7, -7.4, 1.7), (OX - .05, 1.5, 1.95)); SH(T_TIA, S['S20'], (OX + .92, -2.35, .95), (OX + 1.0, .7, .62), (OX + .95, -2.1, .9), (OX + 1.02, .7, .60), 5.6)
@@ -424,7 +423,7 @@ SH(S['S22'], T_BW - .05, (.25, -3.9, 1.2), (.20, .4, 1.0), (.15, -3.6, 1.2), (.0
 SH(S['S23'], S['S24'], (.30, -5.4, 1.35), (.0, .8, 1.06), (.22, -5.8, 1.42), (.0, .8, 1.08)); SH(S['S24'], DUR + .1, (.0, -3.45, 1.18), (.02, .0, 1.0), (.0, -3.2, 1.18), (.02, .0, 1.0), 5.6)
 dof_keys(FOC); open(os.path.join(HERE, 'cuts.txt'), 'w').write('\n'.join(f'{c:.3f}' for c in CUTS)); print('cut', len(CUTS), 'per menit', round(len(CUTS) / DUR * 60, 1), 'urut', CUTS == sorted(CUTS), 'terpendek', round(min(b - a for a, b in zip(CUTS, CUTS[1:])), 2))
 UTAMA = [o for o in bpy.data.objects if o.name.startswith(('LR_', 'NAT_', 'A_', 'B_', 'C_', 'RK_', 'BS', 'AT_', 'PT_', 'JD_', 'KR_', 'LT', 'ANK'))]; _pas = {}
-LAMPU = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.name.startswith(('LGT_jln', 'LGT_dlm'))]
+LAMPU = [o for o in bpy.data.objects if o.type == 'LIGHT' and o.name.startswith(('LGT_jln', 'LGT_dlm', 'LGT_wn'))]
 def lokasi(t):
     t += 1e-4; nx = S['S19'] <= t < S['S21']
     if _pas.get('t') != nx:
