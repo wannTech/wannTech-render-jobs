@@ -1,0 +1,24 @@
+S01|Kalau kamu tumpuk bata, terus dikasih atap, kamu udah punya rumah.
+S02|Tapi pas ada gempa, dindingnya retak, miring, ambruk!
+S03|Untung kamu lagi di luar, nyiram kembang.
+S04|Jadi, kamu bangun lagi, temboknya dua kali lebih tebel.
+S05|Pak RT lewat. Nah, ini baru kokoh!
+S06|Di pojokan, kamu numpuk karet tebel. Buat apa? Nanti dulu.
+S07|Tapi makin berat rumahnya, makin gede juga dorongan gempanya.
+S08|Retak lagi. Pak RT pura-pura nelepon.
+S09|Jadi, batanya kamu kurung pakai rangka beton, atas, bawah, kiri, kanan.
+S10|Besinya nyambung semua, jadi rumahnya gerak barengan, nggak copot sendiri-sendiri.
+S11|Tapi dindingnya masih bisa lepas dari tiang.
+S12|Jadi, kamu selipin besi dari tiang ke sela-sela bata. Namanya angkur.
+S13|Tapi pas tanahnya nyentak, seisi rumah masih kebanting.
+S14|Nah, karet tadi, kamu taruh di bawah rumah.
+S15|Pak RT geleng-geleng. Rumah kok dikasih sandal?
+S16|Malamnya, gempa gede dateng. Tanahnya nyentak ke kiri, ke kanan!
+S17|Rumah kamu? Cuma goyang pelan.
+S18|Karetnya melar ke samping, jadi sentakannya nggak semua naik ke rumah. Namanya isolasi dasar.
+S19|Rumah adat Nias juga punya cara mirip. Tiangnya cuma numpang di atas batu.
+S20|Pas gempa gede tahun dua ribu lima, ada yang cuma geser sekitar sepuluh senti.
+S21|Tapi buat rumah biasa, yang wajib itu rangka sama angkurnya dulu.
+S22|Paginya, Pak RT dateng bawa sandal karet. Buat rumah saya, cukup nggak?
+S23|Selamat, kamu udah bikin rumah tahan gempa.
+S24|Di kota kamu, pernah kerasa gempa nggak? Tulis di komentar.
