@@ -1,4 +1,6 @@
-16:22:21 mulai sampel rumah-gempa
-NVIDIA RTX A4500
-16:26:42 siap
-16:27:52 SELESAI sampel
+16:31:01 mulai penuh rumah-gempa
+NVIDIA GeForce RTX 3090 Ti
+16:35:01 siap
+17:46:51 render beres 3054 frame
+FINAL 3054 frame, harusnya 3054
+17:48:28 SELESAI penuh
