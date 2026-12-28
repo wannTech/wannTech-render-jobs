@@ -1,0 +1,4 @@
+S12 angkur|Angkur
+S18 isolasi|Isolasi dasar
+S19 nias|Rumah adat Nias
+S20 tahun|Gempa Nias 2005
