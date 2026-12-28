@@ -475,6 +475,7 @@ def render_main():
     print(f'scene built: {len(bpy.data.objects)} objects, {LAST} frames, device={cy.device}', flush=True)
 
     t_all = time.time()
+    _mb = sc.render.use_motion_blur
     if MODE == 'still':
         os.makedirs(OUT, exist_ok=True)
         for ts in REST:
@@ -489,7 +490,7 @@ def render_main():
         for f in range(f0, f1 + 1, step):
             path = os.path.join(OUT, f'f_{f:05d}.{EXT}')
             if os.path.exists(path) and os.path.getsize(path) > 1000: continue
-            tf = time.time(); sc.frame_set(f); lokasi((f - 1) / FPS); sc.render.filepath = path
+            tf = time.time(); sc.frame_set(f); lokasi((f - 1) / FPS); sc.render.filepath = path; sc.render.use_motion_blur = _mb and all(abs(f - fr(c)) > .5 for c in globals().get('CUTS', []))   # tanpa blur tepat di potongan
             bpy.ops.render.render(write_still=True); n += 1
             if n % 10 == 1: print(f'FRAME {f} {time.time() - tf:.2f}s', flush=True)
         print(f'ANIM {f0}-{f1} step {step}: {n} frames in {time.time() - t_all:.1f}s', flush=True)
@@ -497,7 +498,7 @@ def render_main():
         os.makedirs(OUT, exist_ok=True); fl = [int(v) for v in open(REST[0]).read().split()]; n = 0
         k0 = int(REST[1]) if len(REST) > 1 else 0; kn = int(REST[2]) if len(REST) > 2 else 1
         for f in fl[k0::kn]:
-            path = os.path.join(OUT, f'f_{f:05d}.{EXT}'); tf = time.time(); sc.frame_set(f); lokasi((f - 1) / FPS); sc.render.filepath = path
+            path = os.path.join(OUT, f'f_{f:05d}.{EXT}'); tf = time.time(); sc.frame_set(f); lokasi((f - 1) / FPS); sc.render.filepath = path; sc.render.use_motion_blur = _mb and all(abs(f - fr(c)) > .5 for c in globals().get('CUTS', []))   # tanpa blur tepat di potongan
             bpy.ops.render.render(write_still=True); n += 1
             if n % 10 == 1: print(f'FRAME {f} {time.time() - tf:.2f}s', flush=True)
         print(f'LIST: {n} frames in {time.time() - t_all:.1f}s', flush=True)

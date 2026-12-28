@@ -10,6 +10,7 @@ Sebelum render penuh, hitung biaya dari `biaya.json`: kalau sisa budget nggak cu
 Lolos: `render.json` = `{"mode":"penuh"}` lalu push. Setelah jadi, periksa `cek.jpg`.
 
 ## Cek akhir (wajib dicatat di `qc.md`, bagian "Video final")
+- Frame tepat di tiap potongan kamera: nggak boleh buram.
 - `cek.jpg`: awal, tiap pergantian adegan, dan kartu penutup.
 - Video: 1080x1920, 30 fps, jumlah frame sesuai log, ada suara.
 - `cover.jpg`: 1080x1920, judul sama persis dengan `judul.txt`, kebaca di ukuran kecil, nggak nutupin muka, nggak ada caption yang kebawa, dan jawabannya ada di video.

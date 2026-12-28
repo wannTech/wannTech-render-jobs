@@ -10,6 +10,16 @@
    "pertanyaan": "pilih kubu",
    "uji": null,
    "view": []
+  },
+  {
+   "slug": "rumah-gempa",
+   "selesai": "2026-12-29",
+   "tayang": null,
+   "judul_cover": "Rumah kok sengaja dibikin goyang?",
+   "pola": "coba-gagal + tokoh pembanding (Pak RT)",
+   "pertanyaan": "pengalaman",
+   "uji": "judul cover pertanyaan aneh + candaan sandal yang balik di penutup",
+   "view": []
   }
  ]
 }
