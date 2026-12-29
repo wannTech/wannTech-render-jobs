@@ -1,3 +1,6 @@
-08:51:14 mulai penuh toilet-pesawat
-NVIDIA GeForce RTX 3090
-08:55:37 siap
+11:13:10 mulai penuh toilet-pesawat
+NVIDIA RTX A4000
+11:17:15 siap
+12:27:01 render beres 2463 frame
+FINAL 2463 frame, harusnya 2463
+12:35:18 SELESAI penuh
