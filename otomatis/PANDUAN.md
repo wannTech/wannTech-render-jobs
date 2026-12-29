@@ -26,5 +26,7 @@ Kalau satu tim gagal 2x: STOP dan lapor ke Wann tim mana, kenapa, dan butuh apa.
 
 ## Aturan keras
 - Satu commit hanya mengubah satu script.txt atau satu render.json, dan itu commit terakhir di push.
+- `status_render.json` success belum tentu videonya jadi. Baca baris terakhir `log_status.txt`: SELESAI = jadi, SEBAGIAN = waktu habis, GAGAL mesin lambat = push render.json lagi. Cek jumlah framenya sebelum ngulang.
+- Render ulang harus muat di sisa budget: isi `"jam"` di render.json paling besar (1,00 - total biaya.json) / 0,33.
 - Budget $1 per video dijaga `render.py`. Jangan ubah batas, jangan hapus `biaya.json`.
 - Jangan pernah minta, cetak, atau commit API key.

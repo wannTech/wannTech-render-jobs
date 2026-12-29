@@ -1,5 +1,7 @@
 #!/bin/bash
 # Jalan di dalam pod RunPod. Hasil + status disajikan di port 8888; pod dihapus oleh render.py.
+# mesin rusak: kartu grafis nggak boleh dibuka = render jalan di CPU (100x lebih lambat). Diam tanpa status, render.py ganti mesin sendiri.
+if ls /dev/dri/renderD* >/dev/null 2>&1; then OK=0; for d in /dev/dri/renderD*; do (exec 3<>$d) 2>/dev/null && OK=1; done; [ $OK = 1 ] || sleep infinity; fi
 W=/workspace; WWW=$W/www; mkdir -p $WWW $W/assets; cd $WWW && nohup python3 -m http.server 8888 >$W/http.log 2>&1 &
 sleep 1; st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }; gagal(){ st "GAGAL $*"; exit 1; }
 st "mulai $WJ_MODE $WJ_SLUG"; nvidia-smi --query-gpu=name --format=csv,noheader >> $WWW/status.txt
@@ -38,7 +40,9 @@ fi
 sisa(){ echo $(( WJ_BATAS - 720 - $(date +%s) )); }   # 12 menit terakhir buat finishing + unduh
 for k in $(seq 1 $WJ_K); do timeout $(sisa) $B anim 1080 1920 $SPP $J/frames $k $LAST $WJ_K > $WWW/render$k.log 2>&1 & PS="$PS $!"; done
 ( while true; do echo "$(ls frames | wc -l)/$LAST frame, $(( $(date +%s)-S )) dtk" > $WWW/progress.txt; sleep 15; done ) & P=$!
-wait $PS; find frames -size -20k -delete
+N0=$(ls frames | wc -l); ( sleep 420; N=$(ls frames | wc -l); [ "$N" -lt "$LAST" ] && [ $((N-N0)) -lt 40 ] && touch $W/lambat && pkill -f bl53 ) & J2=$!   # 7 menit belum 40 frame = mesin lambat, berhenti biar nggak bakar biaya
+wait $PS; kill $J2 2>/dev/null; [ -e $W/lambat ] && gagal "mesin lambat, push render.json lagi"
+find frames -size -20k -delete
 [ "$(ls frames | wc -l)" -lt "$LAST" ] && [ $(sisa) -gt 60 ] && timeout $(sisa) $B anim 1080 1920 $SPP $J/frames 1 $LAST 1 >> $WWW/render1.log 2>&1
 kill $P; N=$(ls frames | wc -l); if [ "$N" -lt "$LAST" ]; then
   [ "$N" -ge 30 ] || gagal "cuma $N/$LAST frame"

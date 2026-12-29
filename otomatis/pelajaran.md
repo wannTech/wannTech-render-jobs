@@ -17,3 +17,4 @@ Terakhir diperbarui: 28 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada
 
 ## GUGUR
 Belum ada.
+- 29 Des 2026: render toilet-pesawat dapat mesin yang kartu grafisnya ketutup, 2,5 jam cuma 116 frame, rugi $0,50. Sekarang pod.sh ngecek kartunya dulu dan berhenti kalau 7 menit belum 40 frame.
