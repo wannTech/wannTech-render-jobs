@@ -36,12 +36,23 @@ if [ -f cicil.txt ] && [ "$(head -1 cicil.txt)" = "$SIDIK" ]; then
   st "nerusin cicilan $(ls frames | wc -l)/$LAST frame"
 fi
 sisa(){ echo $(( WJ_BATAS - 720 - $(date +%s) )); }   # 12 menit terakhir buat finishing + unduh
-for k in $(seq 1 $WJ_K); do timeout $(sisa) $B anim 1080 1920 $SPP $J/frames $k $LAST $WJ_K > $WWW/render$k.log 2>&1 & PS="$PS $!"; done
 ( while true; do echo "$(ls frames | wc -l)/$LAST frame, $(( $(date +%s)-S )) dtk" > $WWW/progress.txt; sleep 15; done ) & P=$!
-N0=$(ls frames | wc -l); ( sleep 420; N=$(ls frames | wc -l); [ "$N" -lt "$LAST" ] && [ $((N-N0)) -lt 40 ] && touch $W/lambat && pkill -f bl53 ) & J2=$!   # 7 menit belum 40 frame = mesin lambat, berhenti biar nggak bakar biaya
-wait $PS; kill $J2 2>/dev/null; [ -e $W/lambat ] && gagal "mesin lambat, push render.json lagi"
-find frames -size -20k -delete
-[ "$(ls frames | wc -l)" -lt "$LAST" ] && [ $(sisa) -gt 60 ] && timeout $(sisa) $B anim 1080 1920 $SPP $J/frames 1 $LAST 1 >> $WWW/render1.log 2>&1
+# tiap ronde dijaga: 5 menit nggak nambah frame = macet, matiin prosesnya terus ulang dari frame terakhir. Dua ronde tanpa hasil = simpan yang ada.
+KOSONG=0
+for ronde in 1 2 3 4 5; do
+  N0=$(ls frames | wc -l); [ "$N0" -ge "$LAST" ] && break; [ $(sisa) -gt 60 ] || break
+  PS=""; for k in $(seq 1 $WJ_K); do timeout $(sisa) $B anim 1080 1920 $SPP $J/frames $k $LAST $WJ_K >> $WWW/render$k.log 2>&1 & PS="$PS $!"; done
+  A=$N0; TA=$(date +%s); T0=$TA
+  while kill -0 $PS 2>/dev/null; do
+    sleep ${WJ_TIK:-10}; N=$(ls frames | wc -l); D=$(date +%s); [ "$N" -gt "$A" ] && { A=$N; TA=$D; }
+    if [ $ronde = 1 ] && [ $((D-T0)) -gt ${WJ_LAMBAT:-420} ] && [ $((N-N0)) -lt 40 ] && [ "$N" -lt "$LAST" ]; then pkill -9 -f bl53; gagal "mesin lambat, push render.json lagi"; fi
+    [ $((D-TA)) -gt ${WJ_MACET:-300} ] && { st "macet di $N/$LAST, ulang"; pkill -9 -f bl53; sleep 3; break; }
+  done
+  for i in 1 2 3 4 5 6 7 8 9 10; do kill -0 $PS 2>/dev/null || break; sleep 1; done   # jangan `wait`: proses yang nyangkut di driver nggak mati walau -9, dulu bikin 1177 frame hilang
+  if kill -0 $PS 2>/dev/null; then st "proses nyangkut di kartu grafis, simpan yang ada"; break; fi
+  find frames -size -${WJ_MINK:-20}k -delete
+  [ "$(ls frames | wc -l)" -gt "$N0" ] && KOSONG=0 || KOSONG=$((KOSONG+1)); [ $KOSONG -ge 2 ] && break
+done
 kill $P; N=$(ls frames | wc -l); if [ "$N" -lt "$LAST" ]; then
   [ "$N" -ge 30 ] || gagal "cuma $N/$LAST frame"
   { echo "$SIDIK"; ls frames; } > $WWW/cicil.txt; mkdir -p urut; i=0; for f in $(ls frames); do i=$((i+1)); ln -sf $J/frames/$f urut/$(printf %05d $i).png; done

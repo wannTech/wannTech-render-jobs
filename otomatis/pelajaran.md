@@ -18,3 +18,4 @@ Terakhir diperbarui: 28 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada
 ## GUGUR
 Belum ada.
 - 29 Des 2026: render toilet-pesawat dapat mesin yang nggak pakai kartu grafis, 2,5 jam cuma 116 frame, $0,50. Pengaman pertama (cek /dev/dri di awal pod.sh) SALAH: 19 mesin ditolak semua, $0,39 kebuang tanpa satu frame. Sudah dicabut. Yang dipakai: berhenti kalau 7 menit belum 40 frame. Pengaman baru wajib dites di mode sampel dulu sebelum render penuh.
+- 29 Des 2026: render toilet-pesawat macet di 1177/2463 frame setelah 32 menit, nggak ada yang nyimpen, $0,42 hilang. Sekarang pod.sh: 5 menit nggak nambah frame = matiin dan ulang, kalau nyangkut langsung simpan cicilan. Status GitHub 'in_progress' BUKAN bukti render jalan: jumlah frame cuma kelihatan di log langkah Render di RunPod.
