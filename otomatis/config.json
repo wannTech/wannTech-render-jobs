@@ -2,7 +2,7 @@
   "suara": {"model": "gemini-3.8-flash-tts", "voice": "Charon", "gaya": "Bahasa Indonesia santai, seperti cerita hal seru ke teman. Hangat, ramah, sedikit jahil, jelas di setiap kata. Ekspresif, nada naik turun sesuai cerita. Tempo sedang, tidak buru-buru, jeda pendek di akhir kalimat. Bukan seperti iklan atau pembaca berita."},
   "render": {
     "budget_usd_per_video": 1.0,
-    "budget_khusus": {"toilet-pesawat": 1.40},
+    "budget_khusus": {"toilet-pesawat": 1.75},
     "harga_maks_per_jam": 0.33,
     "jam_sampel": 0.5,
     "jam_penuh": 2.8,
