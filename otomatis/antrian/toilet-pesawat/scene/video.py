@@ -181,7 +181,7 @@ random.seed(9)
 def titik(n, fx, fy, fz, a, b, nm='UDR', jig=.10, r_=.021):
     for i in range(n):
         o = sphere(nm, (0, 0, 0), r_, M_udr, seg=10, parent=PS); p = Vector((random.uniform(*fx), random.uniform(*fy), random.uniform(*fz))); ts = [a + (b - a) * k / 9 for k in range(10)]; bake(o, 'location', ts, [tuple(p + Vector((random.uniform(-jig, jig), random.uniform(-jig, jig) * .5, random.uniform(-jig, jig)))) for _ in ts]); spans(o, [(a, b)])
-titik(120, (-2.0, 2.2), (-.05, .85), (.10, 1.62), T_UKB, T_KTP); titik(9, (-1.8, 2.0), (0, .8), (2.45, 3.25), S['S10'], T_KTP, 'UDL', .35)
+titik(120, (-2.0, 2.2), (-.05, .85), (.10, 1.62), T_UKB, T_KTP, 'UDR', .10, .031); titik(9, (-1.8, 2.0), (0, .8), (2.45, 3.25), S['S10'], T_KTP, 'UDL', .35, .034)
 def alir(n, t0, t1, dur, nm='ALR', u1=1.12):
     for i in range(n):
         o = sphere(nm, (0, 0, 0), random.uniform(.014, .024), M_udr, seg=8, parent=PS); s0 = Vector((KX + random.uniform(-.75, .75), KY - random.uniform(.1, .8), random.uniform(.7, 1.5))); off = Vector((random.uniform(-.05, .05), random.uniform(-.05, .02), random.uniform(-.05, .05))); ts, ps = [0.0], [(0, 0, -50)]; t = t0 + (i / n) * dur
