@@ -3,84 +3,76 @@ explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be 
   try: m.use_nodes = True
 explainer_kit.py:346: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
   try: w.use_nodes = True
-04:02:53 | INFO: Data are loaded, start creating Blender stuff
-04:02:53 | INFO: Blender create Mesh node tree.023
-04:02:54 | INFO: glTF import finished in 0.15s
-04:02:54 | INFO: Data are loaded, start creating Blender stuff
-04:02:54 | INFO: Blender create Mesh node tree.025
-04:02:54 | INFO: glTF import finished in 0.10s
-04:02:54 | INFO: Data are loaded, start creating Blender stuff
-04:02:54 | INFO: Blender create Mesh node tree.027
-04:02:54 | INFO: glTF import finished in 0.10s
-04:02:54 | INFO: Data are loaded, start creating Blender stuff
-04:02:54 | INFO: Blender create Mesh node tree.024
-04:02:54 | INFO: glTF import finished in 0.11s
-04:02:54 | INFO: Data are loaded, start creating Blender stuff
-04:02:54 | INFO: Blender create Mesh node tree.026
-04:02:54 | INFO: glTF import finished in 0.10s
-04:02:54 | INFO: Data are loaded, start creating Blender stuff
-04:02:54 | INFO: Blender create Mesh node tree.008
-04:02:54 | INFO: glTF import finished in 0.09s
-04:02:55 | INFO: Data are loaded, start creating Blender stuff
-04:02:55 | INFO: Blender create Mesh node tree.009
-04:02:55 | INFO: glTF import finished in 0.09s
+04:09:33 | INFO: Data are loaded, start creating Blender stuff
+04:09:33 | INFO: Blender create Mesh node tree.023
+04:09:33 | INFO: glTF import finished in 0.12s
+04:09:33 | INFO: Data are loaded, start creating Blender stuff
+04:09:33 | INFO: Blender create Mesh node tree.025
+04:09:33 | INFO: glTF import finished in 0.06s
+04:09:33 | INFO: Data are loaded, start creating Blender stuff
+04:09:33 | INFO: Blender create Mesh node tree.027
+04:09:33 | INFO: glTF import finished in 0.07s
+04:09:33 | INFO: Data are loaded, start creating Blender stuff
+04:09:33 | INFO: Blender create Mesh node tree.024
+04:09:33 | INFO: glTF import finished in 0.07s
+04:09:33 | INFO: Data are loaded, start creating Blender stuff
+04:09:33 | INFO: Blender create Mesh node tree.026
+04:09:33 | INFO: glTF import finished in 0.06s
+04:09:33 | INFO: Data are loaded, start creating Blender stuff
+04:09:33 | INFO: Blender create Mesh node tree.008
+04:09:33 | INFO: glTF import finished in 0.06s
+04:09:34 | INFO: Data are loaded, start creating Blender stuff
+04:09:34 | INFO: Blender create Mesh node tree.009
+04:09:34 | INFO: glTF import finished in 0.06s
 explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   try: m.use_nodes = True
-00:08.255  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.306  cycles           | WARNING OptiX initialization failed with error code 7804
+00:10.306  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
 explainer_kit.py:457: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
   nt = bpy.data.node_groups.new('WJ_comp', 'CompositorNodeTree'); sc.compositing_node_group = nt   # glow halus (percikan, kumparan)
 cut 50 per menit 36.5 urut True terpendek 0.54
-GPU device: OPTIX ['NVIDIA GeForce RTX 3090']
+GPU device: CUDA ['NVIDIA RTX A4500']
 ENGINE EEVEE samples 32
 scene built: 1288 objects, 2463 frames, device=GPU
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
-00:28.901  render           | Saved: '/workspace/job/stills/t_00080.png'
-STILL t=0.80s 20.7s
-00:33.785  render           | Saved: '/workspace/job/stills/t_00570.png'
-STILL t=5.70s 4.9s
-00:36.415  render           | Saved: '/workspace/job/stills/t_00740.png'
-STILL t=7.40s 2.6s
-00:39.109  render           | Saved: '/workspace/job/stills/t_00980.png'
-STILL t=9.80s 2.7s
-00:41.748  render           | Saved: '/workspace/job/stills/t_01280.png'
-STILL t=12.80s 2.6s
-00:44.485  render           | Saved: '/workspace/job/stills/t_01690.png'
-STILL t=16.90s 2.7s
-00:47.233  render           | Saved: '/workspace/job/stills/t_02160.png'
-STILL t=21.60s 2.7s
-00:50.103  render           | Saved: '/workspace/job/stills/t_02580.png'
-STILL t=25.80s 2.9s
-00:52.579  render           | Saved: '/workspace/job/stills/t_02690.png'
-STILL t=26.90s 2.5s
-00:55.026  render           | Saved: '/workspace/job/stills/t_02940.png'
-STILL t=29.40s 2.4s
-00:57.352  render           | Saved: '/workspace/job/stills/t_03440.png'
-STILL t=34.40s 2.3s
-00:59.668  render           | Saved: '/workspace/job/stills/t_03890.png'
-STILL t=38.90s 2.3s
-01:02.035  render           | Saved: '/workspace/job/stills/t_04170.png'
-STILL t=41.70s 2.4s
-01:04.419  render           | Saved: '/workspace/job/stills/t_04620.png'
-STILL t=46.20s 2.4s
-01:07.911  render           | Saved: '/workspace/job/stills/t_05040.png'
-STILL t=50.40s 3.5s
-01:10.440  render           | Saved: '/workspace/job/stills/t_05420.png'
-STILL t=54.20s 2.5s
-01:12.674  render           | Saved: '/workspace/job/stills/t_05730.png'
-STILL t=57.30s 2.2s
-01:15.661  render           | Saved: '/workspace/job/stills/t_06010.png'
-STILL t=60.10s 3.0s
-01:18.246  render           | Saved: '/workspace/job/stills/t_06360.png'
-STILL t=63.60s 2.6s
-01:20.527  render           | Saved: '/workspace/job/stills/t_06620.png'
-STILL t=66.20s 2.3s
-01:22.912  render           | Saved: '/workspace/job/stills/t_06890.png'
-STILL t=68.90s 2.4s
-01:25.618  render           | Saved: '/workspace/job/stills/t_07170.png'
-STILL t=71.70s 2.7s
-01:28.091  render           | Saved: '/workspace/job/stills/t_07500.png'
-STILL t=75.00s 2.5s
-01:30.758  render           | Saved: '/workspace/job/stills/t_07800.png'
-STILL t=78.00s 2.7s
+00:10.481  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
+libEGL warning: failed to open /dev/dri/renderD131: Permission denied
 
-Blender quit
+libEGL warning: failed to open /dev/dri/renderD131: Permission denied
+
+libEGL warning: failed to open /dev/dri/card4: Permission denied
+
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+05:38.854  render           | Saved: '/workspace/job/frames/f_00001.png'
+FRAME 1 328.76s
+11:09.572  render           | Saved: '/workspace/job/frames/f_00005.png'
+16:19.060  render           | Saved: '/workspace/job/frames/f_00009.png'
+22:06.017  render           | Saved: '/workspace/job/frames/f_00013.png'
+28:06.544  render           | Saved: '/workspace/job/frames/f_00017.png'
+33:54.448  render           | Saved: '/workspace/job/frames/f_00021.png'
+39:13.268  render           | Saved: '/workspace/job/frames/f_00025.png'
+45:17.465  render           | Saved: '/workspace/job/frames/f_00029.png'
+51:24.266  render           | Saved: '/workspace/job/frames/f_00033.png'
+56:26.085  render           | Saved: '/workspace/job/frames/f_00037.png'
+59:52.557  render           | Saved: '/workspace/job/frames/f_00041.png'
+FRAME 41 206.59s
+01:03:41.870  render           | Saved: '/workspace/job/frames/f_00045.png'
+01:06:52.609  render           | Saved: '/workspace/job/frames/f_00049.png'
+01:10:34.966  render           | Saved: '/workspace/job/frames/f_00053.png'
+01:14:09.651  render           | Saved: '/workspace/job/frames/f_00057.png'
+01:18:13.267  render           | Saved: '/workspace/job/frames/f_00061.png'
+01:21:42.257  render           | Saved: '/workspace/job/frames/f_00065.png'
+01:26:58.163  render           | Saved: '/workspace/job/frames/f_00069.png'
+01:32:10.265  render           | Saved: '/workspace/job/frames/f_00073.png'
+01:38:11.254  render           | Saved: '/workspace/job/frames/f_00077.png'
+01:44:13.155  render           | Saved: '/workspace/job/frames/f_00081.png'
+FRAME 81 362.00s
+01:50:05.847  render           | Saved: '/workspace/job/frames/f_00085.png'
+01:55:26.861  render           | Saved: '/workspace/job/frames/f_00089.png'
+02:01:26.557  render           | Saved: '/workspace/job/frames/f_00093.png'
+02:07:14.064  render           | Saved: '/workspace/job/frames/f_00097.png'
+02:13:06.771  render           | Saved: '/workspace/job/frames/f_00101.png'
+02:18:35.958  render           | Saved: '/workspace/job/frames/f_00105.png'
+02:24:42.471  render           | Saved: '/workspace/job/frames/f_00109.png'
+02:30:52.161  render           | Saved: '/workspace/job/frames/f_00113.png'
