@@ -1,0 +1,4 @@
+03:58:43 mulai sampel toilet-pesawat
+NVIDIA GeForce RTX 3090
+04:02:50 siap
+04:04:24 SELESAI sampel
