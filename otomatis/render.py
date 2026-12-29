@@ -44,7 +44,7 @@ def jalan(job, sha):
     detik = [str(float(x)) for x in R.get('detik', [])]
     if mode == 'sampel' and not 1 <= len(detik) <= 24: sys.exit('GAGAL: sampel butuh 1-24 titik detik')
     L = job + '/biaya.json'; led = json.load(open(L)) if os.path.exists(L) else []; jam = min(C['jam_' + mode], float(R.get('jam', 99)))
-    bud = min(C['budget_usd_per_video'], float(R.get('budget', C['budget_usd_per_video']))); habis = sum(x['usd'] for x in led); hmaks = min(.40, float(R.get('harga', C['harga_maks_per_jam']))); maks = jam * hmaks
+    cap = C.get('budget_khusus', {}).get(slug, C['budget_usd_per_video']); bud = min(cap, float(R.get('budget', cap))); habis = sum(x['usd'] for x in led); hmaks = min(.40, float(R.get('harga', C['harga_maks_per_jam']))); maks = jam * hmaks
     if habis + maks > bud + 1e-9: sys.exit(f"GAGAL: budget. Kepakai ${habis:.2f}, render ini bisa sampai ${maks:.2f}")
     raw = f'https://raw.githubusercontent.com/{REPO}/{sha}/otomatis/pod.sh'; pid = None; t0 = time.time(); harga = 0; err = 'GPU murah lagi kosong semua'
     try:
@@ -69,6 +69,8 @@ def jalan(job, sha):
                     pid = None; usd = harga * (time.time() - t0) / 3600; led.append({'waktu': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'mode': 'mesin rusak', 'usd': round(usd, 3)}); json.dump(led, open(L, 'w'), indent=1)
                     jam = min(jam, (bud - sum(x['usd'] for x in led)) / hmaks); maks = jam * hmaks; k = -1 if len(led) < 12 else 10 ** 6
                     if jam < .3: err = 'sisa budget nggak cukup'; break
+                    rusak = locals().get('rusak', 0) + 1
+                    if rusak >= 4: err = '4 mesin berturut-turut nggak hidup, cek pod.sh dulu'; break
                     continue
                 print('lewat', g, 'harga', harga); hapus(pid); pid = None; continue
             if k < len(daftar): print(g, 'HTTP', s, d.get('detail', '')[:300])
