@@ -1,0 +1,5 @@
+dur 79.6 words 189 interpolated 19 snapped 62 pauses>=0.10: 75 min word dur 0.04
+diff: [['airnya', 'akhirnya'], ['ke manamana', 'kemana mana'], ['sampai', 'sampe'], ['di bawah', 'dibuah'], ['nggak', 'gak'], ['wajan anti', 'wajah nanti'], ['nggak', 'gak'], ['wus', 'wusss'], ['nyerbu ke', 'nyire buku'], ['sedotannya', 'sedotanya'], ['tangkinya', 'tankinya'], ['seratus tujuh puluh', ''], ['pramugari', 'prambugari']]
+words that span a pause >= 0.12 s (should be none): [('Tapi', 4.01), ('Tapi', 19.45), ('vakum', 48.18)]
+sentences: [('S01', 0.0, 3.79), ('S02', 4.01, 7.91), ('S03', 8.05, 10.37), ('S04', 10.47, 14.31), ('S05', 14.58, 19.09), ('S06', 19.45, 23.08), ('S07', 23.58, 27.64), ('S08', 28.1, 30.35), ('S09', 30.85, 34.14), ('S10', 34.6, 39.12), ('S11', 39.56, 43.29), ('S12', 43.47, 48.85), ('S13', 49.28, 51.85), ('S14', 52.04, 54.35), ('S15', 54.88, 60.0), ('S16', 60.61, 63.74), ('S17', 64.06, 66.52), ('S18', 66.88, 68.91), ('S19', 69.23, 71.84), ('S20', 72.0, 75.43), ('S21', 75.78, 79.5)]
+cocok 90%, kata lebih -3, durasi 79.6 dtk, tempo 2.37 kata/dtk
