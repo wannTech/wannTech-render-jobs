@@ -1,0 +1,4 @@
+S09 tangki|Tangki kotoran
+S12 toilet|Toilet vakum
+S14 mesin|Mesin penyedot
+S16 seratus|170 liter, sekitar 9 galon
