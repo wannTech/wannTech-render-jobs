@@ -1,7 +1,5 @@
 #!/bin/bash
 # Jalan di dalam pod RunPod. Hasil + status disajikan di port 8888; pod dihapus oleh render.py.
-# mesin rusak: kartu grafis nggak boleh dibuka = render jalan di CPU (100x lebih lambat). Diam tanpa status, render.py ganti mesin sendiri.
-if ls /dev/dri/renderD* >/dev/null 2>&1; then OK=0; for d in /dev/dri/renderD*; do (exec 3<>$d) 2>/dev/null && OK=1; done; [ $OK = 1 ] || sleep infinity; fi
 W=/workspace; WWW=$W/www; mkdir -p $WWW $W/assets; cd $WWW && nohup python3 -m http.server 8888 >$W/http.log 2>&1 &
 sleep 1; st(){ echo "$(date -u +%H:%M:%S) $*" >> $WWW/status.txt; }; gagal(){ st "GAGAL $*"; exit 1; }
 st "mulai $WJ_MODE $WJ_SLUG"; nvidia-smi --query-gpu=name --format=csv,noheader >> $WWW/status.txt

@@ -17,4 +17,4 @@ Terakhir diperbarui: 28 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada
 
 ## GUGUR
 Belum ada.
-- 29 Des 2026: render toilet-pesawat dapat mesin yang kartu grafisnya ketutup, 2,5 jam cuma 116 frame, rugi $0,50. Sekarang pod.sh ngecek kartunya dulu dan berhenti kalau 7 menit belum 40 frame.
+- 29 Des 2026: render toilet-pesawat dapat mesin yang nggak pakai kartu grafis, 2,5 jam cuma 116 frame, $0,50. Pengaman pertama (cek /dev/dri di awal pod.sh) SALAH: 19 mesin ditolak semua, $0,39 kebuang tanpa satu frame. Sudah dicabut. Yang dipakai: berhenti kalau 7 menit belum 40 frame. Pengaman baru wajib dites di mode sampel dulu sebelum render penuh.
