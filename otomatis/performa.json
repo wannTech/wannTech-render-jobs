@@ -14,11 +14,21 @@
   {
    "slug": "rumah-gempa",
    "selesai": "2026-12-29",
-   "tayang": null,
+   "tayang": "2026-12-29",
    "judul_cover": "Rumah kok sengaja dibikin goyang?",
    "pola": "coba-gagal + tokoh pembanding (Pak RT)",
    "pertanyaan": "pengalaman",
    "uji": "judul cover pertanyaan aneh + candaan sandal yang balik di penutup",
+   "view": []
+  },
+  {
+   "slug": "toilet-pesawat",
+   "selesai": "2026-12-29",
+   "tayang": null,
+   "judul_cover": "BAB di pesawat jatuh ke mana?",
+   "pola": "coba-gagal + tokoh bereaksi (Mbak pramugari)",
+   "pertanyaan": "pilih kubu",
+   "uji": "topik jijik-lucu + plesetan madu di penutup",
    "view": []
   }
  ]
