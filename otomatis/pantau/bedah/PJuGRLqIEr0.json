@@ -1,0 +1,91 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/PJuGRLqIEr0",
+ "dibedah": "2026-12-30",
+ "oleh": "gemini-3.8-flash",
+ "data": {
+  "id": "PJuGRLqIEr0",
+  "judul": "Kenapa Jagung Keluar Masih Utuh? #shorts",
+  "tayang": "2026-12-22",
+  "umur_hari": 8,
+  "view": 290089,
+  "view_per_hari": 36261,
+  "dicatat": "2026-12-30",
+  "kali_median": 0.1
+ },
+ "hasil": {
+  "durasi_detik": 77,
+  "topik": "Alasan butiran jagung tetap terlihat utuh saat buang air besar dan proses pencernaannya",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "pertanyaan aneh",
+   "yang_terlihat": "Seorang pria sedang asyik menggigit jagung rebus, lalu kamera berpindah memperlihatkan kotoran di dalam kloset yang dipenuhi butiran jagung utuh.",
+   "isi_ucapan": "Menanyakan alasan mengapa saat makan jagung, kotoran yang keluar keesokan harinya masih berbentuk utuh padahal tidak ditelan bulat-bulat."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:06",
+    "fungsi": "hook",
+    "isi": "Menghubungkan fenomena makan jagung dengan hasil buang air besar yang tampak masih utuh meski sudah dikunyah."
+   },
+   {
+    "detik": "00:07-00:23",
+    "fungsi": "masalah",
+    "isi": "Memperlihatkan proses pengunyahan di gigi dan penggilingan di lambung di mana nasi serta ayam lumat jadi bubur, tetapi butiran jagung tetap bertahan."
+   },
+   {
+    "detik": "00:24-00:36",
+    "fungsi": "solusi",
+    "isi": "Menjelaskan struktur kulit luar jagung berbahan selulosa yang tidak bisa dipecah enzim manusia, walau nutrisi sari pati di dalamnya tetap berhasil diserap usus."
+   },
+   {
+    "detik": "00:37-00:53",
+    "fungsi": "solusi",
+    "isi": "Menunjukkan sisa lapisan kulit jagung masuk ke usus besar lalu dibuang, serta anjuran mengunyah lebih teliti agar nutrisinya tidak terbuang sia-sia."
+   },
+   {
+    "detik": "00:54-01:08",
+    "fungsi": "kejutan",
+    "isi": "Menyajikan data eksperimen mengenai durasi perjalanan jagung di sistem pencernaan mulai dari 29 jam hingga 4 hari bagi yang mengalami sembelit."
+   },
+   {
+    "detik": "01:09-01:17",
+    "fungsi": "penutup",
+    "isi": "Merangkum bahwa yang keluar hanyalah selongsong kulit jagung kosong dan mengajak penonton menentukan topik bedah berikutnya."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.7,
+   "gambar_ganti_tiap_detik": 2.5
+  },
+  "visual": {
+   "tokoh": "Karakter pria 3D bergaya boneka kayu bersendi, memakai topi bundar dan kaus oblong santai",
+   "lokasi": "Ruang makan rumah, rongga mulut, lambung, usus halus, usus besar, kloset toilet, dan antrean depan kamar mandi",
+   "kamera": "Sudut pandang mata depan lurus, bidikan dekat mikroskopis organ tubuh, serta sudut atas mengarah ke kloset dan buku catatan",
+   "belahan_atau_potongan": "Penampang perut transparan yang memperlihatkan organ pencernaan serta belahan melintang kulit luar biji jagung",
+   "teks_layar": "Teks label selulosa, catatan jadwal makan dan buang air, plang kamar mandi, kalender dinding, serta takarir percakapan"
+  },
+  "penutup": "Pemberian kesimpulan singkat bahwa tubuh hanya membuang pembungkus jagung, diakhiri dengan karakter memakan jagung kembali sambil melempar pertanyaan santai.",
+  "pancingan_komentar": "Pertanyaan di akhir video mengenai topik sains apa lagi yang ingin dibongkar bersama.",
+  "kenapa_ditonton": [
+   "Mengangkat misteri biologis tubuh yang memalukan tapi dialami hampir semua orang (detik 00:01-00:05).",
+   "Visual animasi 3D penampang dalam tubuh yang sangat rapi dan mudah dicerna orang awam (detik 00:13-00:26).",
+   "Menyertakan fakta uji coba nyata tentang durasi transit makanan yang bikin penasaran (detik 01:02-01:06)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Memulai video dengan membahas topik 'tabu' atau rasa penasaran sehari-hari yang sering diabaikan.",
+   "Menggunakan representasi visual organ tubuh tembus pandang untuk menjelaskan proses ilmiah yang rumit.",
+   "Menyisipkan fakta berbasis angka atau waktu uji coba konkret untuk memperkuat bobot informasi.",
+   "Menyelipkan saran tindakan praktis bagi penonton di sela-sela paparan penjelasan teori sains."
+  ],
+  "jangan_ditiru": [
+   "Desain model karakter 3D boneka kayu dengan persendian bulat khas jenama Howcome.",
+   "Identitas merek berupa tulisan Howcome pada baju karakter, kalender, dan cangkir.",
+   "Kalimat penutup khas 'Habis ini mau kita bongkar apa?'."
+  ],
+  "kurang_yakin": [
+   "Rincian publikasi atau lembaga riset mahasiswa yang dijadikan rujukan pada durasi ke-62."
+  ]
+ }
+}

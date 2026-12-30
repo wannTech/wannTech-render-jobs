@@ -1,0 +1,101 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/2dny6dGsIB4",
+ "dibedah": "2026-12-30",
+ "oleh": "gemini-3.8-flash",
+ "data": null,
+ "hasil": {
+  "durasi_detik": 82,
+  "topik": "Prinsip rekayasa dan desain arsitektur menara evakuasi tsunami yang ideal",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Pria bertopi di tepi pantai menoleh melihat gelombang tsunami raksasa mendekat lalu memanjat pohon kelapa.",
+   "isi_ucapan": "Mengandaikan tindakan memanjat pohon kelapa saat tsunami datang yang hanya bisa menyelamatkan diri sendiri tapi bukan keluarga."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:07",
+    "fungsi": "hook",
+    "isi": "Menyoroti kelemahan berlindung di pohon kelapa karena kapasitasnya sangat terbatas."
+   },
+   {
+    "detik": "00:08-00:17",
+    "fungsi": "percobaan",
+    "isi": "Mencoba membuat rumah panggung dari kayu untuk sekeluarga, namun ambruk tertabrak sampah kayu dan perahu yang terbawa ombak."
+   },
+   {
+    "detik": "00:18-00:24",
+    "fungsi": "percobaan",
+    "isi": "Mengganti struktur dengan beton bertiang pancang dalam ke tanah keras dan menutup lantai bawah dengan dinding tembok."
+   },
+   {
+    "detik": "00:25-00:29",
+    "fungsi": "gagal",
+    "isi": "Dinding penutup menahan tekanan air tsunami secara penuh sehingga tembok runtuh dan jebol."
+   },
+   {
+    "detik": "00:30-00:37",
+    "fungsi": "solusi",
+    "isi": "Menghilangkan dinding dan menyisakan tiang terbuka agar arus air dapat mengalir lewat tanpa memberi beban dorong berlebih."
+   },
+   {
+    "detik": "00:38-00:48",
+    "fungsi": "solusi",
+    "isi": "Mengatasi antrean tangga sempit yang menyulitkan lansia dan anak dengan menggantinya menjadi bidang miring landai yang lebar melingkari gedung."
+   },
+   {
+    "detik": "00:49-00:59",
+    "fungsi": "solusi",
+    "isi": "Menentukan standar tinggi puncak menara berdasarkan perkiraan ombak tertinggi ditambah margin tiga puluh persen dan ekstra satu lantai."
+   },
+   {
+    "detik": "01:00-01:10",
+    "fungsi": "kejutan",
+    "isi": "Menunjukkan contoh penerapan nyata bangunan evakuasi tsunami di Banda Aceh dan lonjakan pembangunannya di Jepang pasca bencana 2011."
+   },
+   {
+    "detik": "01:11-01:16",
+    "fungsi": "solusi",
+    "isi": "Memberikan peringatan tanggap darurat saat air laut surut pasca gempa agar segera berlari ke atas menara."
+   },
+   {
+    "detik": "01:17-01:22",
+    "fungsi": "penutup",
+    "isi": "Warga selamat berkumpul di atap menara sementara narator menanyakan ide topik pembahasan berikutnya."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.3,
+   "gambar_ganti_tiap_detik": 4
+  },
+  "visual": {
+   "tokoh": "Karakter pria 3D mengenakan baju biru muda dan topi putih, ditemani figur warga desa lintas usia.",
+   "lokasi": "Kawasan permukiman pesisir pantai tropis.",
+   "kamera": "Sudut pandang orang ketiga dinamis, berganti antara bidikan lebar kawasan, medium shot karakter, dan sudut rendah menara.",
+   "belahan_atau_potongan": "Potongan melintang lapisan tanah memperlihatkan kedalaman tiang pancang pondasi beton.",
+   "teks_layar": "Label grafis bertuliskan RAMALAN, penambahan persentase, penanda lantai cadangan, serta papan petunjuk tahun 2011."
+  },
+  "penutup": "Warga berdiri aman di atap menara di atas genangan air bah, diakhiri ajakan interaksi menentukan materi ulasan berikutnya.",
+  "pancingan_komentar": "Mengajak audiens memberikan usulan tentang hal atau struktur apa lagi yang menarik untuk dibongkar selanjutnya.",
+  "kenapa_ditonton": [
+   "Simulasi fisika 3D yang memperlihatkan keruntuhan dinding dan tiang akibat benturan ombak secara dramatis (detik 00:16 dan 00:27).",
+   "Penyampaian ilmu rekayasa sipil bertahap dengan logika trial-and-error yang mudah dimengerti orang awam (detik 00:08-00:48).",
+   "Koneksi fakta nyata dengan menara mitigasi di Aceh dan Jepang yang menambah wawasan keselamatan (detik 01:00-01:10)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Memakai alur siklus perancangan: rancang model awal, uji gagal karena kendala baru, lalu sempurnakan desainnya.",
+   "Menyajikan hook berupa skenario tindakan konyol atau naluriah yang ternyata keliru.",
+   "Memanfaatkan ilustrasi potongan tanah atau interior untuk memperjelas hal-hal teknis yang tidak terlihat mata.",
+   "Mengaitkan konsep animasi simulasi dengan bangunan fisik nyata di dunia nyata sebagai bukti validasi edukasi."
+  ],
+  "jangan_ditiru": [
+   "Gaya visual karakter khas pria berbaju biru dengan topi pet bundar.",
+   "Format kalimat ajakan khas di akhir video berupa kata tanya 'mau kita bongkar apa'."
+  ],
+  "kurang_yakin": [
+   "Aplikasi perangkat lunak 3D spesifik yang digunakan untuk membuat animasi dan simulasi air."
+  ]
+ }
+}

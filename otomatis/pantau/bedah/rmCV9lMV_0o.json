@@ -1,0 +1,100 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/rmCV9lMV_0o",
+ "dibedah": "2026-12-30",
+ "oleh": "gemini-3.8-flash",
+ "data": {
+  "id": "rmCV9lMV_0o",
+  "judul": "Pemuda Ini Sengaja Ngeringin Sawahnya Sampai Retak 🌾 #shorts",
+  "tayang": "2026-12-27",
+  "umur_hari": 3,
+  "view": 2129033,
+  "view_per_hari": 709677,
+  "dicatat": "2026-12-30",
+  "kali_median": 15.5
+ },
+ "hasil": {
+  "durasi_detik": 135,
+  "topik": "Manfaat metode pengeringan berselang pada sawah agar padi berakar kuat dan tidak mudah roboh",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "lainnya",
+   "yang_terlihat": "Seorang anak kecil sengaja membendung saluran air hingga permukaan sawahnya kering dan pecah-pecah",
+   "isi_ucapan": "Tindakan sengaja menghentikan suplai air ke sawah sampai tanah merekah"
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:11",
+    "fungsi": "hook",
+    "isi": "Bagas mengeringkan petak sawahnya hingga retak, membuat tetangganya terheran-heran dan meremehkannya"
+   },
+   {
+    "detik": "00:12-00:28",
+    "fungsi": "percobaan",
+    "isi": "Pak Kumis terus membanjiri sawahnya siang malam dengan pompa mesin, sementara Bagas hanya memasang pipa berpaving lubang di tengah tanah kering"
+   },
+   {
+    "detik": "00:29-00:40",
+    "fungsi": "masalah",
+    "isi": "Tanaman padi Pak Kumis tumbuh jauh lebih rimbun dan tinggi dibanding milik Bagas, membuat Pak Kumis semakin besar kepala"
+   },
+   {
+    "detik": "00:41-01:01",
+    "fungsi": "percobaan",
+    "isi": "Saat bulir padi mulai berisi, tanaman Pak Kumis mulai rebah ditiup angin, lalu ia malah menambah pupuk serta mengikat padinya memakai jajaran tali bambu"
+   },
+   {
+    "detik": "01:02-01:17",
+    "fungsi": "gagal",
+    "isi": "Hujan lebat disertai angin meratakan sawah Pak Kumis hingga tanamannya membusuk dan modalnya amblas, hanya menyisakan sedikit panen"
+   },
+   {
+    "detik": "01:18-01:24",
+    "fungsi": "kejutan",
+    "isi": "Padi milik Bagas tetap tegak berdiri kokoh dan menghasilkan panen melimpah sampai gerobaknya terisi penuh"
+   },
+   {
+    "detik": "01:25-02:04",
+    "fungsi": "solusi",
+    "isi": "Animasi penampang tanah menunjukkan sawah yang tergenang kekurangan udara sehingga akarnya dangkal, sedangkan tanah yang dikeringkan secara terukur memicu akar menembus tanah lebih dalam dan memperkokoh batang"
+   },
+   {
+    "detik": "02:05-02:15",
+    "fungsi": "penutup",
+    "isi": "Musim berikutnya Pak Kumis bertobat dan ikut memasang pipa kontrol air seperti yang dilakukan Bagas"
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.3,
+   "gambar_ganti_tiap_detik": 3
+  },
+  "visual": {
+   "tokoh": "Bagas (anak laki-laki berbaju biru dan bertopi merah) serta Pak Kumis (pria dewasa bertopi koboi dan berbaju batik merah)",
+   "lokasi": "Area persawahan pedesaan dengan parit irigasi dan latar rumah panggung",
+   "kamera": "Sudut pandang mata normal bergantian antara interaksi karakter, pemandangan sawah dari atas, dan sudut pandang dari dalam pipa",
+   "belahan_atau_potongan": "Penampang melintang vertikal lapisan tanah yang memperlihatkan dinamika air, rongga udara, dan perkembangan akar tanaman",
+   "teks_layar": "Takarir dialog warna putih bergaris tepi hitam dan label penanda Anatomi Benda di pojok kanan atas"
+  },
+  "penutup": "Pak Kumis berjongkok memantau ketinggian air melalui lubang pipa di sawahnya, lalu menyahut pertanyaan Bagas dengan nada menyesali kegagalannya di musim sebelumnya",
+  "pancingan_komentar": null,
+  "kenapa_ditonton": [
+   "Awal video menyajikan tindakan yang berlawanan dengan anggapan umum tentang menanam padi (detik 00:00-00:03)",
+   "Rasa puas menyaksikan karakter yang arogan terkena dampak buruk akibat metodenya sendiri (detik 01:05-01:17)",
+   "Visualisasi bawah tanah yang sangat jelas dan memudahkan penonton memahami konsep biologi akar (detik 01:25-01:45)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Membuka konten dengan memperlihatkan tindakan yang tampak salah atau janggal untuk memancing rasa ingin tahu",
+   "Mengadu dua tokoh dengan pola pikir berbeda: metode modern/efisien melawan kebiasaan lama yang boros",
+   "Memberikan hukuman alami pada tokoh yang keliru lewat bencana atau kegagalan sebelum masuk ke penjelasan teori",
+   "Menggunakan ilustrasi penampang silang 3D untuk memperlihatkan proses penting yang biasanya tidak kasat mata"
+  ],
+  "jangan_ditiru": [
+   "Desain spesifik karakter Bagas dan Pak Kumis berbaju batik",
+   "Watermark dan penamaan branding Anatomi Benda"
+  ],
+  "kurang_yakin": [
+   "Istilah resmi metode pengairan berselang (Alternate Wetting and Drying/AWD) tidak disebutkan secara harfiah di dalam narasi"
+  ]
+ }
+}

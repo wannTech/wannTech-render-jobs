@@ -1,0 +1,97 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/yQIh0CJBdf8",
+ "dibedah": "2026-12-30",
+ "oleh": "gemini-3.8-flash",
+ "data": null,
+ "hasil": {
+  "durasi_detik": 100,
+  "topik": "Evolusi penemuan keran air dan shower modern",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Karakter pria manekin kayu sedang keramas di bawah pancuran air bambu terbuka di perbukitan",
+   "isi_ucapan": "Menemukan sumber mata air di perbukitan bisa dipakai untuk mandi"
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:08",
+    "fungsi": "hook",
+    "isi": "Mandi langsung di alam terasa merepotkan karena harus berjalan kaki jauh dari rumah"
+   },
+   {
+    "detik": "00:08-00:16",
+    "fungsi": "masalah",
+    "isi": "Air dialirkan melalui pipa ke kamar mandi, tetapi air mengalir tanpa henti dan membanjiri ruangan"
+   },
+   {
+    "detik": "00:16-00:26",
+    "fungsi": "solusi",
+    "isi": "Pemasangan keran ulir sederhana dengan penutup karet untuk membuka dan menutup aliran air"
+   },
+   {
+    "detik": "00:26-00:38",
+    "fungsi": "percobaan",
+    "isi": "Air hanya jatuh pada satu titik sempit, lalu diatasi dengan penutup botol berlubang agar menyebar menyerupai shower"
+   },
+   {
+    "detik": "00:38-00:48",
+    "fungsi": "gagal",
+    "isi": "Suhu air gunung terlalu dingin, sempat merebus air di kompor tetapi dinilai kembali ke cara konvensional yang merepotkan"
+   },
+   {
+    "detik": "00:48-01:01",
+    "fungsi": "masalah",
+    "isi": "Pemasangan pemanas air dengan dua saluran terpisah justru menyulitkan pencampuran suhu ideal"
+   },
+   {
+    "detik": "01:01-01:23",
+    "fungsi": "percobaan",
+    "isi": "Penggunaan keran satu tuas dengan katup bola, namun gesekan membuat karet bantalan cepat tipis dan air bocor menetes"
+   },
+   {
+    "detik": "01:23-01:32",
+    "fungsi": "solusi",
+    "isi": "Penggantian mekanisme menggunakan cakram keramik berlubang yang tahan gesekan dan kedap air"
+   },
+   {
+    "detik": "01:32-01:40",
+    "fungsi": "penutup",
+    "isi": "Karakter mandi nyaman dengan shower modern yang sempurna, diakhiri ajakan interaksi penonton"
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.2,
+   "gambar_ganti_tiap_detik": 4
+  },
+  "visual": {
+   "tokoh": "Karakter boneka sendi kayu pria berbaju kutang putih dan sarung lurik",
+   "lokasi": "Area mata air pegunungan, halaman rumah pedesaan, dan interior kamar mandi berdinding keramik hijau",
+   "kamera": "Sudut pandang medium, bergerak dinamis mengikuti aksi karakter, lalu close-up pada potongan melintang mesin pipa",
+   "belahan_atau_potongan": "Potongan melintang 3D bagian dalam keran ulir, katup bola pencampur air, dan sistem katup cakram keramik",
+   "teks_layar": "Subtitle dinamis per kata di bagian tengah bawah"
+  },
+  "penutup": "Pintu kamar mandi ditutup dari dalam dengan papan gantungan tanda sedang mandi",
+  "pancingan_komentar": "Pertanyaan di akhir video menanyakan barang atau mekanisme apa yang ingin dibongkar selanjutnya",
+  "kenapa_ditonton": [
+   "Animasi bedah bagian dalam (cross-section) keran memperlihatkan cara kerja mekanik secara sangat jelas dan memuaskan di detik 00:19-00:26 dan 01:05-01:17",
+   "Struktur narasi sebab-akibat bertingkat membuat rasa ingin tahu penonton terus terjaga dari awal hingga akhir",
+   "Mengupas benda yang digunakan sehari-hari tetapi jarang dipahami cara kerja internalnya di detik 00:50-01:32"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Menggunakan alur evolusi masalah-solusi bertahap untuk menjelaskan teknologi yang kompleks",
+   "Menampilkan visual potongan melintang bergerak dengan kode warna kontras untuk membedakan fungsi (merah panas, biru dingin)",
+   "Menyisipkan kegagalan kecil atau kekonyolan di tengah penjelasan teknis agar tidak membosankan",
+   "Mengakhiri video dengan ajakan interaksi langsung meminta ide topik bahasan berikutnya"
+  ],
+  "jangan_ditiru": [
+   "Desain model 3D karakter boneka manekin sendi kayu berwajah datar khas pembuat",
+   "Nama merek atau logo HOWCOME yang tercetak pada dinding dan properti benda",
+   "Gaya visual pintu kamar mandi kayu hijau penutup video yang menjadi ciri khas penanda segmen"
+  ],
+  "kurang_yakin": [
+   "Jenis material logam asli yang dipresentasikan pada bodi keran kuningan atau krom"
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/e-TQCqNSG2Y",
+ "dibedah": "2026-12-30",
+ "oleh": "gemini-3.8-flash",
+ "data": null,
+ "hasil": {
+  "durasi_detik": 115,
+  "topik": "Asal-usul dan cara kerja arsitektur rumah bawah tanah di Matmata Tunisia",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Seorang petualang berdiri sendirian di tengah gurun pasir lalu menggali lubang kecil untuk berteduh",
+   "isi_ucapan": "Skenario pengandaian saat tersesat di gurun pasir dan mencoba menggali tanah untuk menghindari terik matahari"
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:10",
+    "fungsi": "hook",
+    "isi": "Menggali lubang dangkal yang sempit dan tidak nyaman untuk tidur di gurun."
+   },
+   {
+    "detik": "00:10-00:20",
+    "fungsi": "percobaan",
+    "isi": "Menggali lubang raksasa sedalam dua lantai lalu memahat kamar di dinding tanah samping."
+   },
+   {
+    "detik": "00:20-00:36",
+    "fungsi": "solusi",
+    "isi": "Menjelaskan fenomena tanah tebal yang meredam panas siang dan dingin malam seperti selimut termal."
+   },
+   {
+    "detik": "00:37-00:59",
+    "fungsi": "masalah",
+    "isi": "Atap kamar retak akibat beban tanah datar, lalu diatasi dengan memahat atap melengkung penyalur beban."
+   },
+   {
+    "detik": "01:00-01:14",
+    "fungsi": "masalah",
+    "isi": "Hujan deras membanjiri lubang hunian, diatasi dengan tanggul tanah keliling dan sumur tandon air bawah tanah."
+   },
+   {
+    "detik": "01:15-01:27",
+    "fungsi": "solusi",
+    "isi": "Mengganti tangga vertikal yang melelahkan dengan lorong miring landai menembus bukit."
+   },
+   {
+    "detik": "01:28-01:41",
+    "fungsi": "kejutan",
+    "isi": "Orang lain ikut bergabung dan membangun hunian serupa hingga terhubung membentuk pemukiman."
+   },
+   {
+    "detik": "01:42-01:49",
+    "fungsi": "solusi",
+    "isi": "Mengungkap bahwa konsep ini nyata ada di Matmata, Tunisia dan jadi lokasi syuting film terkenal."
+   },
+   {
+    "detik": "01:50-01:55",
+    "fungsi": "penutup",
+    "isi": "Puntiran cerita memperlihatkan tokoh ternyata dekat dengan jalan raya, diakhiri ajakan interaksi topik selanjutnya."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.5,
+   "gambar_ganti_tiap_detik": 3
+  },
+  "visual": {
+   "tokoh": "Karakter figur kayu bersorban dan berjubah krem pengembara gurun",
+   "lokasi": "Padang pasir tandus dan struktur rumah galian bawah tanah",
+   "kamera": "Sudut pandang mata burung, orbit memutar lubang, dan penampang samping bangunan",
+   "belahan_atau_potongan": "Potongan melintang lapisan tanah yang memperlihatkan kamar bawah tanah, tandon air, dan simulasi garis gaya beban",
+   "teks_layar": "Takarir dialog di tengah bawah layar, plang nama kota Matmata, serta papan petunjuk ketinggian"
+  },
+  "penutup": "Tokoh duduk di pinggir galian melihat peta ponsel yang menunjukkan ia sebenarnya hanya berjarak 100 meter dari jalan raya, lalu bertanya bahasan apa yang ingin dibongkar berikutnya",
+  "pancingan_komentar": "Pertanyaan di akhir video yang mengajak penonton memilih topik atau benda apa yang ingin dibongkar selanjutnya",
+  "kenapa_ditonton": [
+   "Animasi potongan melintang tanah yang memperlihatkan cara kerja insulasi dan penyaluran beban secara jelas (detik 00:26 dan 00:44)",
+   "Pola penyelesaian masalah bertingkat yang runut dari galian, struktur atap, hingga banjir (detik 00:38-01:13)",
+   "Pemberian fakta bahwa tempat unik tersebut benar-benar ada di dunia nyata dan dipakai syuting Star Wars (detik 01:42-01:48)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Struktur narasi sebab-akibat berantai: tiap satu solusi memunculkan kendala baru yang diselesaikan secara ilmiah",
+   "Visualisasi diagramatis 3D untuk konsep fisika atau teknik yang sulit dibayangkan dengan kata-kata",
+   "Mengaitkan studi kasus teknis dengan lokasi geografis nyata atau budaya populer di bagian resolusi",
+   "Puntiran komedi ringan di beberapa detik terakhir agar akhir video tidak terasa kaku"
+  ],
+  "jangan_ditiru": [
+   "Desain model karakter manekin kayu bersorban khas pemilik konten",
+   "Pemberian label teks merek Howcome pada properti animasi",
+   "Gaya intonasi dan sapaan penutup spesifik milik kreator asli"
+  ],
+  "kurang_yakin": []
+ }
+}

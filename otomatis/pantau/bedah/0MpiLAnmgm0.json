@@ -1,0 +1,97 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/0MpiLAnmgm0",
+ "dibedah": "2026-12-30",
+ "oleh": "gemini-3.8-flash",
+ "data": null,
+ "hasil": {
+  "durasi_detik": 108,
+  "topik": "Tahapan dan solusi teknis budidaya tambak udang dari pembuatan kolam hingga panen",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "lainnya",
+   "yang_terlihat": "Karakter 3D kartun mencangkul tanah di tepi pantai lalu menuangkan air laut dan benih udang ke kolam galian.",
+   "isi_ucapan": "Pengandaian jika penonton membuat kolam galian di dekat laut lalu menebar ratusan ribu bibit udang."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:07",
+    "fungsi": "hook",
+    "isi": "Memulai simulasi mudahnya memulai tambak udang di tepi pantai."
+   },
+   {
+    "detik": "00:08-00:18",
+    "fungsi": "masalah",
+    "isi": "Air kolam cepat habis terserap tanah pasir, diatasi dengan pelapisan plastik tebal."
+   },
+   {
+    "detik": "00:19-00:36",
+    "fungsi": "masalah",
+    "isi": "Udang megap-megap kekurangan udara di waktu fajar, diselesaikan dengan pemasangan kincir air aerasi."
+   },
+   {
+    "detik": "00:37-00:51",
+    "fungsi": "solusi",
+    "isi": "Kincir diatur searah untuk menggiring endapan sisa kotoran ke pipa pembuangan tengah."
+   },
+   {
+    "detik": "00:52-01:08",
+    "fungsi": "solusi",
+    "isi": "Menakar kebutuhan porsi makan udang memakai jaring uji agar air kolam tidak lekas kotor."
+   },
+   {
+    "detik": "01:09-01:21",
+    "fungsi": "masalah",
+    "isi": "Udang kanibal saat berganti kulit lembek dicegah dengan pemberian jatah pakan yang cukup."
+   },
+   {
+    "detik": "01:22-01:33",
+    "fungsi": "masalah",
+    "isi": "Hama kepiting pembawa patogen dicegah dengan pemasangan pagar pembatas di sekeliling tanggul."
+   },
+   {
+    "detik": "01:34-01:41",
+    "fungsi": "kejutan",
+    "isi": "Masa panen tiba setelah seratus hari dan menghasilkan berton-ton udang segar."
+   },
+   {
+    "detik": "01:42-01:48",
+    "fungsi": "penutup",
+    "isi": "Ucapan selamat berhasil beternak udang disertai ajakan berinteraksi di kolom komentar."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.2,
+   "gambar_ganti_tiap_detik": 4
+  },
+  "visual": {
+   "tokoh": "Karakter laki-laki botak kartun 3D bertopi terbalik warna oranye dan berkaus biru.",
+   "lokasi": "Area pesisir pantai terbuka dengan pepohonan mangrove dan tambak persegi.",
+   "kamera": "Sudut pandang orang ketiga dinamis, selang-seling antara bidikan mata burung, close-up bawah air, dan potongan melintang tanah.",
+   "belahan_atau_potongan": "Potongan melintang lapisan tanah memperlihatkan peresapan air ke pasir serta jalur pipa pembuangan bawah tanah.",
+   "teks_layar": "Label istilah teknis penjelas seperti PLASTIK HDPE, CENTRAL DRAIN, ANCO, VIRUS BINTIK PUTIH, dan watermark Anatomi Benda."
+  },
+  "penutup": "Karakter merayakan hasil tangkapan udang di dalam kotak biru dan melambaikan tangan ke arah layar.",
+  "pancingan_komentar": "Pertanyaan santai mengajak penonton menyebutkan menu masakan udang terenak versi mereka.",
+  "kenapa_ditonton": [
+   "Menyajikan alur sebab-akibat bergaya game strategi simulasi yang bikin penasaran menyelesaikan tiap rintangan (00:08-01:33).",
+   "Visualisasi 3D cross-section membedah cara kerja alat dan sistem tersembunyi dengan sangat jelas dan memuaskan (00:16, 00:45).",
+   "Hasil akhir panen yang melimpah memberikan kepuasan emosional bagi penonton setelah rangkaian masalah terselesaikan (01:38-01:41)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Gaya narasi orang kedua bertema simulasi manajemen usaha (menggunakan kata 'kamu').",
+   "Struktur cerita berbasis rantai problem-solving beruntun dari level dasar hingga teknis.",
+   "Menampilkan potongan visual melintang (cutaway) untuk menjelaskan hal teknis bawah tanah atau bawah air.",
+   "Memberi label teks ringkas pada istilah asing tepat saat objeknya diperkenalkan secara visual."
+  ],
+  "jangan_ditiru": [
+   "Desain model karakter khas berkepala bulat dengan topi terbalik dan baju biru.",
+   "Watermark dan penamaan kanal Anatomi Benda.",
+   "Gaya visual font label hitam melengkung khas channel terkait."
+  ],
+  "kurang_yakin": [
+   "Ketepatan ilmiah rasio jumlah tebar benur terhadap luas tambak yang ditampilkan secara visual."
+  ]
+ }
+}
