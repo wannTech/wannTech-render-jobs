@@ -1,0 +1,23 @@
+# QC lift (30 Des 2026): TOLAK, BERHENTI NUNGGU IZIN WANN
+Render penuh BELUM jalan. JANGAN render sampel atau penuh lagi sebelum Wann bilang oke (aturan: maks 1 putaran perbaikan, sudah terpakai).
+- Naskah: cek.py LOLOS (193 kata, 83,5 detik, 2,31 kata/detik). Fakta: lolos setelah 4 baris diganti.
+- Sampel 1: TOLAK, 10 temuan. Sampel 2: TOLAK, 8 beres, sisa 4 masalah (2 di antaranya baru).
+- Biaya: $0,078 (2 sampel + 1 mesin rusak). Sisa budget $0,92.
+
+## 4 masalah sampel 2
+| Detik | Masalah | Perbaikan di scene |
+|---|---|---|
+| 16.2, 32.6 | batang rem lepas dari magnet pas listrik nyala | batang dipanjangin, ujungnya tetap di dalam magnet |
+| 28.3 | mulut Wann senyum pas listrik mati | mulut "o" |
+| 54.0 | kait nggak nahan gigi roda | sudut roda dipasin ke kait, tali kecil ikut berhenti |
+| 18.7 | serpihan kelihatan kayak polkadot copot | dihapus |
+
+Keempatnya sudah ditulis di `scene/video.py` dan dicek di pratinjau gratis (`pratinjau_perbaikan2.jpg`), tapi pratinjau itu BUKAN mesin render akhir dan BELUM dinilai tim QC.
+
+## Kalau Wann kasih izin
+1. `render.json` = sampel detik 16.2, 18.56, 18.7, 28.3, 32.6, 35.4, 53.6, 54.0. Agen QC terpisah menilai.
+2. LOLOS: `{"mode":"penuh","jam":2.6}`. Cukup di sisa budget (2,6 x 0,33 = 0,86).
+3. Lanjut cover, cek akhir, kirim, `performa.json`, `topik.json`.
+
+## Suara yang perlu didengar ulang (mesin dengar beda, waktu di file suara)
+"besi rel" 0:20, "Emak masih" 0:36, "bajinya ngegigit rel. Krek!" 0:56, "seratus lima puluh" 1:02, "Elisha Otis" 1:03, "Emak manggut-manggut" 1:15, "komentar" 1:23.
