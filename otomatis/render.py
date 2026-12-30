@@ -76,13 +76,14 @@ def jalan(job, sha):
             if k < len(daftar): print(g, 'HTTP', s, d.get('detail', '')[:300])
             if s != 400 and s != 403: err = f'RunPod HTTP {s}'; break
         if not pid: sys.exit('GAGAL: ' + err)
-        batas = t0 + jam * 3600 - 60; last = ''; hidup = False; akhir = None
+        batas = t0 + jam * 3600 - 60; last = ''; hidup = False; akhir = None; dengar = time.time()
         while time.time() < batas:
             time.sleep(JEDA); st = ambil(pid, 'status.txt')
             if st is None:
                 if not hidup and time.time() - t0 > 900: sys.exit('GAGAL: pod nggak nyala dalam 15 menit')
+                if hidup and time.time() - dengar > float(os.environ.get('PUTUS', '600')): sys.exit('GAGAL: mesin putus, 10 menit nggak bisa dihubungi')      # jangan bayar mesin yang hasilnya nggak bisa diambil
                 continue
-            hidup = True; p = (ambil(pid, 'progress.txt') or '').strip(); now = st.strip().splitlines()[-1] + ' | ' + p
+            hidup = True; dengar = time.time(); p = (ambil(pid, 'progress.txt') or '').strip(); now = st.strip().splitlines()[-1] + ' | ' + p
             if now != last: print(now, flush=True); last = now
             m = re.search(r'^\S+ (SELESAI|GAGAL|SEBAGIAN)', st, re.M)
             if m: akhir = m.group(1); break
