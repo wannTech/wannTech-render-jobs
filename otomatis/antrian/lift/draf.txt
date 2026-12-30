@@ -5,7 +5,7 @@ S04|Emak naik, pemberatnya turun. Kayak jungkat-jungkit.
 S05|Sekarang enteng. Motor tinggal bantu muterin.
 S06|Tapi kotaknya goyang, nabrak dinding.
 S07|Jadi, kamu pasang rel besi di kiri dan kanan.
-S08|Di atas, ada satu roda kecil. Kelihatannya nganggur. Inget-inget, ya.
+S08|Di atas, ada satu roda kecil, muter bareng liftnya. Inget-inget, ya.
 S09|Tapi, listriknya mati! Emak teriak.
 S10|Tenang. Rem motornya butuh listrik buat kebuka.
 S11|Begitu listrik mati, remnya langsung ngejepit sendiri.
@@ -13,11 +13,11 @@ S12|Emak masih curiga. Kalau talinya putus?
 S13|Jadi, talinya kamu pasang beberapa. Satu putus, yang lain masih nahan.
 S14|Tapi, gimana kalau semuanya putus?
 S15|Tas! Liftnya merosot.
-S16|Nah, roda kecil tadi ikut muter, makin lama makin kencang.
+S16|Nah, roda kecil tadi, diputer tali sendiri, muternya makin kencang.
 S17|Begitu kekencangan, dia ngunci, terus narik baji di bawah lift.
 S18|Bajinya ngegigit rel. Krek! Liftnya berhenti. Namanya rem pengaman.
-S19|Lebih dari seratus lima puluh tahun lalu, penemunya pamer.
-S20|Dia naik lift, terus talinya sengaja dipotong. Penonton kaget, dia santai.
+S19|Lebih dari seratus lima puluh tahun lalu, Elisha Otis pamer rem buatannya.
+S20|Dia berdiri di atas lift, terus motong talinya sendiri. Liftnya berhenti.
 S21|Jadi kalau kamu kejebak, jangan maksa keluar. Pencet bel, tunggu petugas.
 S22|Emak manggut-manggut. Terus, dia naik tangga.
 S23|Selamat, kamu udah bikin lift.
