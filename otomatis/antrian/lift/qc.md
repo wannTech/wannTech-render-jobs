@@ -29,3 +29,4 @@ Frame hantu di potongan kamera, Emak meluncur turun tangga (78,1), dasar lubang 
 Render penuh 2 GAGAL 2x: (a) unduh Blender gagal, $0,017; (b) 2560/2580 frame lalu mesin nggak bisa dihubungi sampai waktu habis, $0,432 + mesin rusak $0,019. Total $0,781, sisa $0,219. BERHENTI, nunggu izin Wann.
 Rencana hemat: pakai 1.668 frame bagus dari render penuh 1 lewat mekanisme cicilan pod.sh, render ulang cuma 912 frame. `{"mode":"penuh","jam":0.65}`, paling mahal $0,2145, total tetap di bawah $1.
 Percobaan 3 DIIZININ Wann (hemat, 912 frame). Frame lama diambil dari video polos di Release lewat `pakai.txt`.
+Percobaan 3 belum jalan: saldo RunPod habis (HTTP 402), $0 kepakai. Begitu Wann isi saldo dan bilang udah, ubah sedikit isi render.json (jam 0.85, harga 0.25) lalu push. JANGAN bikin suara/adegan baru.
