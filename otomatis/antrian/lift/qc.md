@@ -23,3 +23,6 @@ Keempatnya sudah ditulis di `scene/video.py` dan dicek di pratinjau gratis (`pra
 
 ## Suara yang perlu didengar ulang (mesin dengar beda, waktu di file suara)
 "besi rel" 0:20, "Emak masih" 0:36, "bajinya ngegigit rel. Krek!" 0:56, "seratus lima puluh" 1:02, "Elisha Otis" 1:03, "Emak manggut-manggut" 1:15, "komentar" 1:23.
+
+# Video final (render penuh 1): TOLAK
+Frame hantu di potongan kamera, Emak meluncur turun tangga (78,1), dasar lubang lift berkedip, label nutupin roda (49,6). Semua sudah dibenerin di scene/ dan dicek di pratinjau gratis. Total $0,313. Render penuh 2 (`"jam":2.0`, paling mahal total $0,97) nunggu izin Wann.

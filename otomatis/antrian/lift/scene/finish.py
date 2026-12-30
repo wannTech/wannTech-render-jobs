@@ -27,7 +27,7 @@ CUTS = [float(x) for x in open(HERE + '/cuts.txt')] + [DUR]
 norm = lambda s: re.sub('[^a-z]', '', s.lower()); LAB = []; EN = {}
 for x in WORDS: EN[x[0]] = x[3] + OFFSET
 for l in open(HERE + '/labels.txt', encoding='utf8'):
-    k, t = l.strip().split('|'); sid, w = k.split(); a = next(x[2] for x in WORDS if x[0] == sid and norm(x[1]) == norm(w)) + OFFSET; e = min(max(EN[sid] + .15, a + 1.2), min([v[2] + OFFSET for v in WORDS if v[0] > sid] + [DUR])); LAB.append((a, e, t))
+    k, t = l.strip().split('|')[:2]; tb = (l.strip().split('|') + ['999'])[2]; sid, w = k.split(); a = next(x[2] for x in WORDS if x[0] == sid and norm(x[1]) == norm(w)) + OFFSET; e = min(max(EN[sid] + .15, a + 1.2), min([v[2] + OFFSET for v in WORDS if v[0] > sid] + [DUR])); e = min(e, float(tb)); LAB.append((a, e, t))
 _c = {}
 def cap(txt, full):
     if (txt, full) not in _c:

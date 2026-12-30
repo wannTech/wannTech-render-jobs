@@ -123,7 +123,7 @@ CBF = lambda t: 8.35 - CZf(t) if t < T_TAS or t >= S['S22'] else max(ZP + .32, 8
 # ================================================================ gedung dibelah (y = 0 bidang potong)
 N0 = set(bpy.data.objects); LFT_ = None
 XL, XR = -1.68, 1.42; GL, GRX = -6.4, 5.6; DP = 2.7                      # dinding lubang lift, pinggir gedung, kedalaman
-box('TN_a', -90, XL - .12, 0, 140, -9, -.02, M_tnh); box('TN_b', XR + .12, 90, 0, 140, -9, -.02, M_tnh); box('TN_c', XL - .12, XR + .12, 0, DP, -9, ZP, M_tnh)
+box('TN_a', -90, XL - .12, 0, 140, -9, -.02, M_tnh); box('TN_b', XR + .12, 90, 0, 140, -9, -.02, M_tnh); box('TN_c', XL - .12, XR + .12, 0, DP, -9, ZP - .05, M_tnh)
 box('TN_ga', -90, GL - .1, -.01, 140, -.14, .012, M_grs); box('TN_gb', GRX + .1, 90, -.01, 140, -.14, .012, M_grs); box('TN_gc', GL - .1, GRX + .1, DP + .2, 140, -.14, .012, M_grs)
 for x in (XL - .14, XR): box('SF_dd', x, x + .14, -.012, DP - .02, ZP, ZM - .15, M_pot); 
 for x in (XL - .005, XR - .015): box('SF_dk', x, x + .02, .006, DP, ZP, ZM - .14, M_shf)
@@ -449,8 +449,8 @@ cut(T_TGG, 'lesehan', (XC - .30, .80), 8, ZC); eye(T_TGG, 'senang'); EM.cut(T_TG
 cut(S['S22'], 'jelasin', (XC - .30, .70), 8, ZC); eye(S['S22'], 'senang'); EM.cut(S['S22'], 'bawaan', (XC + .26, .62), 0, ZC); EM.muka(S['S22'], 'senang', 'senyum'); EM.head([(S['S22'] + k * .17, ((14 if k % 2 else -4), 0, 0)) for k in range(6)] + [(T_TR22 - .02, (0, 0, 0))])
 EM.cut(T_TR22, 'naikA', (-4.50, .84), 38, .0); EM.muka(T_TR22, 'senang', 'lebar'); cut(T_TR22, 'diri', AWAY)
 def tangga(t0, n0, n1, d):
-    for i in range(n0, n1): t = t0 + (i - n0) * d; key(EM.J['root'], 'location', t, (-4.73 + i * .22, .84, i * .26), ip='SINE'); EM.raw(t, 'naikA' if i % 2 else 'naikB')
-tangga(T_TR22, 1, 7, .27); EM.l = 'naikA'
+    for i in range(n0, n1): t = t0 + (i - n0) * d; key(EM.J['root'], 'location', t, (-4.73 + i * .22, .84, i * .26), ip='SINE' if i < n1 - 1 else 'CONSTANT'); EM.raw(t, 'naikA' if i % 2 else 'naikB')
+tangga(T_TR22, 1, 9, .27); EM.l = 'naikA'
 cut(W('S22', 'dia'), 'heran', (-2.10, .62), 0, ZL) if 0 else None
 # --- S23, S24
 cut(S['S23'], 'sorak', (XC, .62), 0, ZC); eye(S['S23'], 'senang'); EM.cut(S['S23'], 'naikA', (-4.0, .84), 38, .78); EM.muka(S['S23'], 'merem', 'o'); tangga(T_UDH - .05, 4, 9, .30); EM.l = 'naikA'; bolak(raw, S['S23'] + .3, S['S24'] - .1, 'dadah1', 'dadah2', .28); _lp[0] = 'dadah1'
