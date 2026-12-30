@@ -202,7 +202,7 @@ def Gspd(t):
     return -(CZf(t + F1) - CZf(t)) / F1 / GR if abs(CZf(t + F1) - CZf(t)) < .2 else 0
 _a = 0; GA = []
 for t in FT: GA.append((0, _a, 0)); _a += Gspd(t) * F1
-_gn = max(i for i, t in enumerate(FT) if t < T_NGC) + 1; _g0 = next(i for i, t in enumerate(FT) if t >= S['S16']); _kr = (R(8.8) - GA[_gn][1]) % R(36)      # pas ngunci, satu gigi nempel di sisi kiri kait
+_gn = max(i for i, t in enumerate(FT) if t < T_NGC) + 1; _g0 = next(i for i, t in enumerate(FT) if t >= S['S16']); _kr = (R(11.2) - GA[_gn][1]) % R(36)      # pas ngunci, satu gigi nempel di sisi kiri kait
 GA = [(0, a[1] + (_kr * min(1, (i - _g0) / (_gn - _g0)) if i >= _g0 else 0), 0) for i, a in enumerate(GA)]
 bake(GW, 'rotation_euler', FT, GA)
 for s_ in (-1, 1):                                                        # dua beban ayun di roda: makin kencang makin keluar
