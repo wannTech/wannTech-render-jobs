@@ -1,4 +1,4 @@
-03:00:39 mulai sampel lift
-NVIDIA GeForce RTX 3090 Ti
-03:04:37 siap
-03:05:49 SELESAI sampel
+08:11:43 mulai sampel lift
+NVIDIA GeForce RTX 3090
+08:15:33 siap
+08:15:58 SELESAI sampel
