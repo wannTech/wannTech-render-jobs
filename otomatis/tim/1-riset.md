@@ -39,7 +39,7 @@ Daftarnya di `pantau/channel.json` (dari Wann). Jalan sendiri di GitHub Actions,
 - `pantau/bedah/<id>.json`: hook, alur, tempo, visual, penutup, dan pola tiap video. Ditulis Gemini: hitungan tempo dan ganti gambar cuma perkiraan.
 
 Cara pakai tiap riset:
-1. Kalau `dicatat` di `pantau/daftar/` lebih dari 3 hari lalu, ganti `diminta` di `pantau/channel.json` jadi tanggal hari ini, commit, push. Maks 1x sehari. Tunggu `status_pantau.json` paling lama 15 menit; belum selesai = pakai catatan lama dan tulis di riset.md. Status failure bisa berarti cuma sebagian yang gagal: baca `log_pantau.txt`.
+1. Kalau `dicatat` di `pantau/daftar/` lebih dari 3 hari lalu, ganti `diminta` di `pantau/channel.json` jadi tanggal hari ini, commit, push. Maks 1x sehari. Tunggu sampai `commit` di `status_pantau.json` sama dengan commit lo, paling lama 15 menit; jatah gratis Gemini 20 permintaan per hari per model, jadi jangan diulang-ulang; belum selesai = pakai catatan lama dan tulis di riset.md. Status failure bisa berarti cuma sebagian yang gagal: baca `log_pantau.txt`.
 2. Lihat video dengan `kali_median` 2 ke atas DAN yang di bawah 0,3. Cari bedanya, jangan cuma lihat yang rame.
 3. Pola yang muncul di minimal 2 video boleh ditambah ke `pelajaran.md` sebagai DUGAAN, lengkap dengan angka dan contoh yang membantah kalau ada. Nggak boleh TERBUKTI dari channel orang.
 4. Di `riset.md` tulis `Inspirasi:` ID video, pola yang dipakai, dan apa yang dibikin beda.
