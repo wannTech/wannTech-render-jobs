@@ -1,0 +1,19 @@
+name: Tim riset - pantau channel
+on:
+  push:
+    branches: [otomatis]
+    paths: ['otomatis/pantau/channel.json']
+permissions: {contents: write}
+defaults: {run: {shell: bash}}
+concurrency: {group: otomatis-pantau}
+jobs:
+  pantau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - env: {GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}'}
+        run: set -o pipefail; python3 -u otomatis/pantau.py 2>&1 | tee otomatis/pantau/log_pantau.txt
+      - if: always()
+        run: bash otomatis/simpan.sh pantau otomatis/pantau '${{ job.status }}'
