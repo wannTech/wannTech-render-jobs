@@ -1,4 +1,6 @@
-08:11:43 mulai sampel lift
+08:17:08 mulai penuh lift
 NVIDIA GeForce RTX 3090
-08:15:33 siap
-08:15:58 SELESAI sampel
+08:21:17 siap
+09:08:49 render beres 2580 frame
+FINAL 2580 frame, harusnya 2580
+09:09:39 SELESAI penuh
