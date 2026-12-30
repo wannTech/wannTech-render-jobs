@@ -28,3 +28,4 @@ Keempatnya sudah ditulis di `scene/video.py` dan dicek di pratinjau gratis (`pra
 Frame hantu di potongan kamera, Emak meluncur turun tangga (78,1), dasar lubang lift berkedip, label nutupin roda (49,6). Semua sudah dibenerin di scene/ dan dicek di pratinjau gratis. Total $0,313. Render penuh 2 (`"jam":2.0`, paling mahal total $0,97) DIIZININ Wann, jalan.
 Render penuh 2 GAGAL 2x: (a) unduh Blender gagal, $0,017; (b) 2560/2580 frame lalu mesin nggak bisa dihubungi sampai waktu habis, $0,432 + mesin rusak $0,019. Total $0,781, sisa $0,219. BERHENTI, nunggu izin Wann.
 Rencana hemat: pakai 1.668 frame bagus dari render penuh 1 lewat mekanisme cicilan pod.sh, render ulang cuma 912 frame. `{"mode":"penuh","jam":0.65}`, paling mahal $0,2145, total tetap di bawah $1.
+Percobaan 3 DIIZININ Wann (hemat, 912 frame). Frame lama diambil dari video polos di Release lewat `pakai.txt`.

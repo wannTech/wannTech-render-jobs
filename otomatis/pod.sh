@@ -35,6 +35,13 @@ if [ -f cicil.txt ] && [ "$(head -1 cicil.txt)" = "$SIDIK" ]; then
     && [ "$(ls cic | wc -l)" = "$(tail -n +2 cicil.txt | wc -l)" ] && { i=0; tail -n +2 cicil.txt | while read -r f; do i=$((i+1)); mv cic/$(printf %05d $i).png frames/$f; done; }
   st "nerusin cicilan $(ls frames | wc -l)/$LAST frame"
 fi
+# pakai.txt (sidik adegan + daftar frame): ambil frame yang masih bagus dari video polos render sebelumnya di Release, sisanya dirender
+if [ -f pakai.txt ] && [ "$(head -1 pakai.txt)" = "$SIDIK" ]; then
+  mkdir -p pol && curl -sfL --retry 5 https://github.com/wannTech/wannTech-render-jobs/releases/download/video-$WJ_SLUG/$WJ_SLUG-polos.mp4 -o pol.mp4 \
+    && ffmpeg -v error -y -i pol.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -compression_level 1 pol/f_%05d.png && [ "$(ls pol | wc -l)" = "$LAST" ] || gagal "frame lama"
+  tail -n +2 pakai.txt | while read -r f; do [ -f frames/$f ] || mv pol/$f frames/$f; done; rm -rf pol pol.mp4
+  st "pakai frame lama $(ls frames | wc -l)/$LAST"
+fi
 sisa(){ echo $(( WJ_BATAS - 720 - $(date +%s) )); }   # 12 menit terakhir buat finishing + unduh
 ( while true; do echo "$(ls frames | wc -l)/$LAST frame, $(( $(date +%s)-S )) dtk" > $WWW/progress.txt; sleep 15; done ) & P=$!
 # tiap ronde dijaga: 5 menit nggak nambah frame = macet, matiin prosesnya terus ulang dari frame terakhir. Dua ronde tanpa hasil = simpan yang ada.
