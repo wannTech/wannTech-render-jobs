@@ -1,0 +1,6 @@
+S03 pemberat|Pemberat
+S07 rel|Rel pemandu
+S10 rem|Rem motor
+S16 roda|Roda pengawas kecepatan
+S18 rem|Rem pengaman
+S19 seratus|New York, 1854
