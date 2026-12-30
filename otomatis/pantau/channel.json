@@ -1,7 +1,7 @@
 {
  "cara_pakai": "Tambah channel di 'channel' (nama huruf kecil + link YouTube). Mau bedah video tertentu: isi ID-nya di 'bedah'. Ganti 'diminta' ke tanggal hari ini lalu push: GitHub Actions jalan sendiri.",
- "diminta": "2026-12-31",
- "model": "gemini-3.8-flash",
+ "diminta": "2026-12-31 (2)",
+ "model": ["gemini-3.8-flash", "gemini-3.6-flash"],
  "maks_bedah_per_jalan": 8,
  "channel": [
   {"nama": "howcome", "link": "https://www.youtube.com/@howcomeidyt", "bedah": ["yQIh0CJBdf8", "2dny6dGsIB4", "e-TQCqNSG2Y", "PJuGRLqIEr0"]},

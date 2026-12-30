@@ -1,5 +1,5 @@
 # Pelajaran (dibaca semua tim sebelum kerja)
-Terakhir diperbarui: 28 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada di tim/8-evaluasi.md).
+Terakhir diperbarui: 31 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada di tim/8-evaluasi.md).
 
 | Status | Pelajaran | Bukti |
 |---|---|---|
@@ -9,6 +9,10 @@ Terakhir diperbarui: 28 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada
 | DUGAAN | Tempo santai 2-2,4 kata/detik, gambar ganti tiap 2-3 detik | Diukur dari 2 video di atas (sawah dan pompa air) |
 | DUGAAN | Like banyak belum tentu komentar banyak; pertanyaan tebakan lemah | AnatomiBenda sawah: 7,3 rb like, 40 komentar |
 | DUGAAN | Topik yang orang punya pengalaman sendiri kuat di Facebook | wann.jelasin buah naga: sekitar 409 rb view di hari pertama (info Wann) |
+| DUGAAN | "Kamu bikin tempat sendiri" jauh lebih rame dari "Kenapa X?" soal badan | HOWCOME YouTube, 15 video terakhir, 31 Des 2026: 6 video bikin tempat (kolam renang 20 meter 19 jt, kampung anti zombie 15,9 jt, hutan mini 14,1 jt, pemandian 9,6 jt, kamar kos 7 jt, bunker 971 rb) median 11,9 jt; 5 video berjudul "Kenapa" median 1,2 jt. Yang membantah: "Kenapa Keran Bisa Netes" 35 jt (video lama) |
+| DUGAAN | Ukuran atau batas yang nggak masuk akal di judul bikin penasaran | AnatomiBenda "Tanah cuma 1 meter, bisa jadi rumah 3 lantai?" 4,9 jt (35x biasanya) dan "Tanah seukuran parkiran" 1,2 jt dalam 1 hari; HOWCOME kamar kos 2x3 meter 7 jt. Yang membantah: belum ada |
+| DUGAAN | Formula judul "Pemuda ini ..., hasilnya begini" nggak stabil | AnatomiBenda: sawah retak 2,1 jt, tapi cabai ke ayam 217 rb, kepala ikan 15 rb, tendang pepaya 15 rb |
+| DUGAAN | Coba, gagal, benerin, muncul masalah baru: 4-6 putaran, ditutup contoh nyata atau candaan | Hasil bedah: HOWCOME keran 35 jt, gedung pantai 27 jt, rumah lubang tanah 21 jt; AnatomiBenda udang 1 jt |
 
 ## Keputusan Wann
 - Jangan tanaman terus.

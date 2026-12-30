@@ -62,20 +62,23 @@ def teks(r):
         elif s.get('type') == 'text': o.append(s.get('text', ''))
     return ''.join(o) or r.get('output_text', '')
 def bedah(i, model, key):
-    body = {'model': model, 'store': False, 'input': [{'type': 'text', 'text': TANYA}, {'type': 'video', 'uri': f'https://www.youtube.com/watch?v={i}'}]}
-    for n in range(3):
+    """model = daftar; kalau yang pertama penuh (503) atau kuotanya habis (429), pindah ke berikutnya. Balik (hasil, model)"""
+    body = {'store': False, 'input': [{'type': 'text', 'text': TANYA}, {'type': 'video', 'uri': f'https://www.youtube.com/watch?v={i}'}]}
+    for n in range(4):
+        body['model'] = model[n % len(model)]
         try:
             r = json.load(urllib.request.urlopen(urllib.request.Request(API + '/interactions', json.dumps(body).encode(), {'Content-Type': 'application/json', 'x-goog-api-key': key}), timeout=300))
             t = teks(r); x = json.loads(t[t.index('{'):t.rindex('}') + 1]); kurang = [k for k in WAJIB if k not in x]
-            if not kurang: return x
+            if not kurang: return x, body['model']
             print(i, 'percobaan', n + 1, 'kurang', kurang)
         except urllib.error.HTTPError as e:
             print(i, 'percobaan', n + 1, 'HTTP', e.code, e.read()[:300].decode('utf8', 'replace'))
-            if e.code in (400, 401, 403, 404): return None
+            if e.code in (400, 401, 403): break
         except (ValueError, TimeoutError, urllib.error.URLError) as e: print(i, 'percobaan', n + 1, type(e).__name__)
         time.sleep(0 if 'GEMINI_BASE' in os.environ else 40)
+    return None, None
 def main():
-    C = baca(D + '/channel.json'); key = os.environ.get('GEMINI_API_KEY', '').strip(); hari = dt.date.today()
+    C = baca(D + '/channel.json'); key = os.environ.get('GEMINI_API_KEY', '').strip(); hari = dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).date()
     if not key: sys.exit('GAGAL: secret GEMINI_API_KEY belum diisi')
     antre, gagal = [], []
     for c in C['channel']:
@@ -90,9 +93,9 @@ def main():
     # gantian antar channel biar jatahnya rata
     urut = [a[n] for n in range(max(map(len, antre), default=0)) for a in antre if n < len(a)][:C['maks_bedah_per_jalan']]; jadi = 0
     for nama, i, v in urut:
-        x = bedah(i, C['model'], key)
+        x, m = bedah(i, C['model'], key)
         if x is None: gagal.append('bedah ' + i); continue
-        tulis(f'{D}/bedah/{i}.json', {'channel': nama, 'link': f'https://www.youtube.com/shorts/{i}', 'dibedah': str(hari), 'oleh': C['model'], 'data': v, 'hasil': x}); jadi += 1; print('jadi', i)
+        tulis(f'{D}/bedah/{i}.json', {'channel': nama, 'link': f'https://www.youtube.com/shorts/{i}', 'dibedah': str(hari), 'oleh': m, 'data': v, 'hasil': x}); jadi += 1; print('jadi', i)
         time.sleep(0 if 'GEMINI_BASE' in os.environ else 15)
     print(f'dibedah {jadi} dari {len(urut)}, gagal: {gagal or "nggak ada"}')
     if gagal: sys.exit('GAGAL sebagian: ' + ', '.join(gagal))

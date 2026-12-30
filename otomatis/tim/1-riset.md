@@ -1,5 +1,5 @@
 # Tim riset
-**Nerima:** `topik.json`, `evaluasi.md`
+**Nerima:** `topik.json`, `evaluasi.md`, `pantau/`
 **Nyerahin:** `antrian/<slug>/riset.md`
 
 Kumpulkan minimal 20 kandidat dari SEMUA sumber ini (browser cloud, tanpa login; WebSearch kalau halaman nggak kebuka):
@@ -33,7 +33,18 @@ Tulis juga di `riset.md`:
 
 Variasi: jangan ambil kategori yang sama dua kali berturut-turut (tanaman, hewan, bangunan, kendaraan, alat rumah, makanan, tubuh). Tanaman maks 1 dari 4 video.
 
-Akun sejenis yang dipantau: AnatomiBenda.id dan HOWCOME (facebook.com/officialhowcomeid). Halaman FB-nya sering minta login: jangan maksa, pakai screenshot dari Wann. Catat topik yang view-nya jauh di atas biasanya. Topik yang persis sama dengan video mereka dicoret; yang diambil jenis penasarannya.
+## Channel yang dipantau
+Daftarnya di `pantau/channel.json` (dari Wann). Jalan sendiri di GitHub Actions, nggak butuh browser atau login:
+- `pantau/daftar/<nama>.json`: video terakhir, view, umur, dan `kali_median` (berapa kali lipat dari biasanya channel itu). Bandingkan pakai `kali_median`, bukan view mentah, karena ukuran channel beda.
+- `pantau/bedah/<id>.json`: hook, alur, tempo, visual, penutup, dan pola tiap video. Ditulis Gemini: hitungan tempo dan ganti gambar cuma perkiraan.
+
+Cara pakai tiap riset:
+1. Kalau `dicatat` di `pantau/daftar/` lebih dari 3 hari lalu, ganti `diminta` di `pantau/channel.json` jadi tanggal hari ini, commit, push. Maks 1x sehari. Tunggu `status_pantau.json` paling lama 15 menit; belum selesai = pakai catatan lama dan tulis di riset.md. Status failure bisa berarti cuma sebagian yang gagal: baca `log_pantau.txt`.
+2. Lihat video dengan `kali_median` 2 ke atas DAN yang di bawah 0,3. Cari bedanya, jangan cuma lihat yang rame.
+3. Pola yang muncul di minimal 2 video boleh ditambah ke `pelajaran.md` sebagai DUGAAN, lengkap dengan angka dan contoh yang membantah kalau ada. Nggak boleh TERBUKTI dari channel orang.
+4. Di `riset.md` tulis `Inspirasi:` ID video, pola yang dipakai, dan apa yang dibikin beda.
+Topik yang persis sama dengan video mereka dicoret. Isi `jangan_ditiru` wajib dihindari. Kalimat, tokoh, urutan adegan, dan ajakan penutup mereka jangan disalin.
+Wann kirim link channel YouTube baru: tambah satu baris di `channel`. TikTok/FB/IG nggak bisa lewat sini, minta file video atau screenshot.
 
 Baca `pelajaran.md` dan `evaluasi.md` dulu: naikkan nilai topik yang polanya terbukti rame di channel sendiri.
 
