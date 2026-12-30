@@ -1,4 +1,5 @@
 # QC lift (30 Des 2026): TOLAK, BERHENTI NUNGGU IZIN WANN
+Update: Wann ngasih izin 1 putaran lagi (30 Des 2026, balas "jalanin"): sampel ulang, kalau LOLOS lanjut render penuh, total di bawah $1.
 Render penuh BELUM jalan. JANGAN render sampel atau penuh lagi sebelum Wann bilang oke (aturan: maks 1 putaran perbaikan, sudah terpakai).
 - Naskah: cek.py LOLOS (193 kata, 83,5 detik, 2,31 kata/detik). Fakta: lolos setelah 4 baris diganti.
 - Sampel 1: TOLAK, 10 temuan. Sampel 2: TOLAK, 8 beres, sisa 4 masalah (2 di antaranya baru).
