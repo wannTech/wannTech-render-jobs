@@ -1,0 +1,89 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/86NxwimJ_ts",
+ "dibedah": "2026-12-31",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "86NxwimJ_ts",
+  "judul": "Tanah Cuma 1 Meter, Bisa Jadi Rumah 3 Lantai? 🏠 #shorts",
+  "tayang": "2026-12-29",
+  "umur_hari": 2,
+  "view": 4868097,
+  "view_per_hari": 2434048,
+  "dicatat": "2026-12-31",
+  "kali_median": 35.4
+ },
+ "hasil": {
+  "durasi_detik": 79,
+  "topik": "Desain arsitektur rumah mikro selebar 1 meter",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Karakter mengukur celah sempit antar bangunan",
+   "isi_ucapan": "Tantangan membuat tempat tinggal di lahan sempit"
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:06",
+    "fungsi": "hook",
+    "isi": "Ide membuat rumah di lahan selebar 1 meter"
+   },
+   {
+    "detik": "00:06-00:16",
+    "fungsi": "gagal",
+    "isi": "Penggunaan dinding bata membuat ruangan makin sempit hingga diejek tetangga"
+   },
+   {
+    "detik": "00:17-00:31",
+    "fungsi": "solusi",
+    "isi": "Mengganti tembok dengan panel tipis dan pintu geser agar muat dapur serta kamar mandi"
+   },
+   {
+    "detik": "00:32-00:48",
+    "fungsi": "percobaan",
+    "isi": "Menambah lantai ke atas dan menaikkan kasur lewat atap menggunakan katrol"
+   },
+   {
+    "detik": "00:49-01:10",
+    "fungsi": "solusi",
+    "isi": "Mengatasi ruangan pengap dengan membuat atap kaca dan sumur cahaya"
+   },
+   {
+    "detik": "01:11-01:18",
+    "fungsi": "kejutan",
+    "isi": "Tetangga yang sebelumnya mengejek tertarik untuk membeli rumah tersebut"
+   }
+  ],
+  "tempo": {
+   "kesan": "cepat",
+   "perkiraan_kata_per_detik": 2,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Pria topi merah (pemilik) dan pria bertopi koboi (tetangga)",
+   "lokasi": "Pemukiman padat dan interior rumah vertikal",
+   "kamera": "Sudut pandang atas (high angle) dan potongan melintang (cutaway view)",
+   "belahan_atau_potongan": "Potongan tampak samping bangunan 3 lantai",
+   "teks_layar": "Teks takarir ucapan dan watermark logo di sudut atas"
+  },
+  "penutup": "Tetangga berubah pikiran dan berniat membeli rumah kecil tersebut",
+  "pancingan_komentar": null,
+  "kenapa_ditonton": [
+   "Animasi potongan 3D interior yang presisi (detik 00:37)",
+   "Adegan humor saat kasur tersangkut dan diangkat ke atap (detik 00:45)",
+   "Solusi pencahayaan sumur cahaya yang edukatif (detik 01:08)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Menyajikan masalah desain lalu memberikan solusi tahap demi tahap",
+   "Tampilan visual potongan 3D untuk memperlihatkan isi ruangan",
+   "Menyelipkan humor singkat di tengah penjelas teknis",
+   "Mengakhiri cerita dengan plot twist interaksi antar karakter"
+  ],
+  "jangan_ditiru": [
+   "Desain dan gaya animasi karakter khas saluran Anatomi Benda"
+  ],
+  "kurang_yakin": [
+   "Jenis material panel tipis yang digunakan sebagai pengganti bata"
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/smmOUA5sGLs",
+ "dibedah": "2026-12-31",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "smmOUA5sGLs",
+  "judul": "Bikin Sungai Sendiri di Belakang Rumah, Kok Airnya Hilang? 🌊 #shorts",
+  "tayang": "2026-12-25",
+  "umur_hari": 6,
+  "view": 12233,
+  "view_per_hari": 2038,
+  "dicatat": "2026-12-31",
+  "kali_median": 0.1
+ },
+ "hasil": {
+  "durasi_detik": 107,
+  "topik": "Proses dan tahapan membuat sungai serta ekosistem buatan di pekarangan rumah.",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "lainnya",
+   "yang_terlihat": "Karakter anak kecil sedang menggali tanah pekarangan.",
+   "isi_ucapan": "Pengandaian menggali pekarangan untuk dijadikan sungai pribadi."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:06",
+    "fungsi": "hook",
+    "isi": "Menggali tanah dan mengisinya dengan air untuk membuat sungai."
+   },
+   {
+    "detik": "00:07-00:11",
+    "fungsi": "gagal",
+    "isi": "Air sungai meresap habis ke dalam tanah."
+   },
+   {
+    "detik": "00:12-00:18",
+    "fungsi": "solusi",
+    "isi": "Melapisi dasar sungai dengan terpal dan batu kali."
+   },
+   {
+    "detik": "00:19-00:25",
+    "fungsi": "masalah",
+    "isi": "Air menggenang dan muncul banyak jentik nyamuk."
+   },
+   {
+    "detik": "00:26-00:40",
+    "fungsi": "solusi",
+    "isi": "Membuat air terjun dengan pompa dan memasukkan ikan kecil."
+   },
+   {
+    "detik": "00:41-00:51",
+    "fungsi": "masalah",
+    "isi": "Tanggul longsor saat hujan, lalu diatasi dengan menanam pohon."
+   },
+   {
+    "detik": "00:52-01:06",
+    "fungsi": "kejutan",
+    "isi": "Pohon tumbuh rimbun, dibuatkan jembatan kayu untuk menyeberang."
+   },
+   {
+    "detik": "01:07-01:20",
+    "fungsi": "percobaan",
+    "isi": "Mendirikan saung di atas air yang sempat bocor lalu dipindahkan ke darat."
+   },
+   {
+    "detik": "01:21-01:39",
+    "fungsi": "kejutan",
+    "isi": "Mematikan lampu taman memancing kedatangan ratusan kunang-kunang."
+   },
+   {
+    "detik": "01:40-01:47",
+    "fungsi": "penutup",
+    "isi": "Ringkasan keberhasilan ekosistem dan pertanyaan penutup."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2,
+   "gambar_ganti_tiap_detik": 3
+  },
+  "visual": {
+   "tokoh": "Anak laki-laki 3D berkaos hijau, topi merah terbalik, dan celana biru.",
+   "lokasi": "Pekarangan belakang rumah sederhana.",
+   "kamera": "Sudut pandang orang ketiga, bergerak dinamis dan berganti sudut dengan cepat.",
+   "belahan_atau_potongan": "Potongan melintang tanah 3D untuk memperlihatkan resapan air, lapisan terpal, dan akar pohon.",
+   "teks_layar": "Teks narasi di bagian tengah bawah layar."
+  },
+  "penutup": "Menampilkan keberhasilan ekosistem alami dan mengajukan pertanyaan kenangan masa kecil.",
+  "pancingan_komentar": "Pertanyaan kapan terakhir kali penonton melihat kunang-kunang.",
+  "kenapa_ditonton": [
+   "Tampilan visual 3D potongan tanah yang informatif (detik 00:10).",
+   "Alur penyelesaian masalah bertahap yang memuaskan (detik 00:26).",
+   "Hasil akhir ekosistem yang indah dan estetik (detik 01:32)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Gunakan struktur cerita 'masalah - percobaan - gagal - solusi'.",
+   "Tampilkan visual potongan melintang untuk menjelaskan mekanisme teknis.",
+   "Gunakan sudut pandang 'kamu' agar penonton merasa terlibat.",
+   "Akhiri video dengan pertanyaan personal untuk memicu interaksi komentar."
+  ],
+  "jangan_ditiru": [
+   "Desain karakter spesifik dengan topi merah terbalik.",
+   "Watermark merek 'Anatomi Benda'."
+  ],
+  "kurang_yakin": []
+ }
+}

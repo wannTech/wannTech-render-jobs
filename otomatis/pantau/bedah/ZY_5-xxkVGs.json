@@ -1,0 +1,97 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/ZY_5-xxkVGs",
+ "dibedah": "2026-12-31",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "ZY_5-xxkVGs",
+  "judul": "Kampung Anti Zombie #shorts",
+  "tayang": "2026-12-27",
+  "umur_hari": 4,
+  "view": 15851468,
+  "view_per_hari": 3962867,
+  "dicatat": "2026-12-31",
+  "kali_median": 7.1
+ },
+ "hasil": {
+  "durasi_detik": 112,
+  "topik": "Simulasi cara bertahan hidup dan membangun pemukiman di atas pohon saat invasi zombie.",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Karakter berlari menghindari kejaran zombie di area pemukiman.",
+   "isi_ucapan": "Saran melarikan diri ke hutan jika wilayah tempat tinggal diserang zombie."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:11",
+    "fungsi": "hook",
+    "isi": "Melarikan diri ke hutan dan memanjat pohon besar menggunakan tangga."
+   },
+   {
+    "detik": "00:11-00:23",
+    "fungsi": "masalah",
+    "isi": "Membangun platform kayu sederhana, namun terkepung zombie di bawah tangga."
+   },
+   {
+    "detik": "00:23-00:39",
+    "fungsi": "solusi",
+    "isi": "Terhubung dengan tetangga via jembatan tali fleksibel agar tahan angin."
+   },
+   {
+    "detik": "00:39-01:01",
+    "fungsi": "solusi",
+    "isi": "Pemukiman berkembang, membuat kebun gantung dan sistem penampungan air hujan."
+   },
+   {
+    "detik": "01:01-01:22",
+    "fungsi": "masalah",
+    "isi": "Mengatasi ancaman suara dengan Isyarat lampu serta mengawetkan makanan saat kemarau."
+   },
+   {
+    "detik": "01:22-01:31",
+    "fungsi": "solusi",
+    "isi": "Desa pohon makin maju lengkap dengan sekolah, pasar, dan transportasi gantung."
+   },
+   {
+    "detik": "01:31-01:47",
+    "fungsi": "kejutan",
+    "isi": "Ada yang memanjat ke atas, ternyata Pak RT menagih iuran warga."
+   },
+   {
+    "detik": "01:47-01:52",
+    "fungsi": "penutup",
+    "isi": "Kesimpulan singkat dan pertanyaan pancingan untuk ide konten berikutnya."
+   }
+  ],
+  "tempo": {
+   "kesan": "cepat",
+   "perkiraan_kata_per_detik": 2.5,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Karakter 3D bergaya manekin kayu, warga desa, zombie, dan Pak RT berpeci.",
+   "lokasi": "Hutan lebat dan area pemukiman rumah pohon.",
+   "kamera": "Pergerakan dinamis, sudut pandang atas (bird-eye), dan zoom mendadak.",
+   "belahan_atau_potongan": null,
+   "teks_layar": "Teks penjelasan berwarna kuning dan putih di bagian tengah bawah."
+  },
+  "penutup": "Pesan kesimpulan humoris bahwa desa bebas zombie tetapi tidak bebas iuran, diakhiri pancingan interaksi.",
+  "pancingan_komentar": "Habis ini mau kita bongkar apa?",
+  "kenapa_ditonton": [
+   "Visualisasi progresif pembangunan rumah pohon yang detail (detik 00:12-01:28).",
+   "Penyelesaian masalah logistik survival yang unik (detik 00:34-01:01).",
+   "Plot twist komedi tidak terduga di akhir cerita (detik 01:32-01:45)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Membuka narasi dengan skenario pengandaian kondisi darurat.",
+   "Menggunakan alur masalah-solusi secara beruntun dan cepat.",
+   "Mengembangkan skala lingkungan visual dari sederhana menjadi kompleks.",
+   "Kombinasi konten edukasi simulasi dengan kejutan humor lokal di akhir."
+  ],
+  "jangan_ditiru": "Gaya desain karakter manekin kayu, format pengisian suara khas channel, serta elemen humor spesifik karakter Pak RT.",
+  "kurang_yakin": [
+   "Teks detail pada papan nama fasilitas publik di atas pohon."
+  ]
+ }
+}

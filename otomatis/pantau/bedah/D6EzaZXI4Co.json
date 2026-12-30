@@ -1,0 +1,103 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/D6EzaZXI4Co",
+ "dibedah": "2026-12-31",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "D6EzaZXI4Co",
+  "judul": "Bikin Pantai di Belakang Rumah, Pas Malam Kok Nyala? 🌊 #shorts",
+  "tayang": "2026-12-26",
+  "umur_hari": 5,
+  "view": 1057837,
+  "view_per_hari": 211567,
+  "dicatat": "2026-12-31",
+  "kali_median": 7.7
+ },
+ "hasil": {
+  "durasi_detik": 130,
+  "topik": "Simulasi visual pembuatan pantai pribadi beserta ombak buatan di halaman belakang rumah.",
+  "hook": {
+   "detik": "00:00-00:03",
+   "jenis": "lainnya",
+   "yang_terlihat": "Karakter pria menuangkan pasir putih dari gerobak dorong di halaman rumah.",
+   "isi_ucapan": "Gagasan awal membuat area pantai pribadi di pekarangan rumah."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:06",
+    "fungsi": "hook",
+    "isi": "Pengenalan konsep pantai buatan di halaman belakang rumah."
+   },
+   {
+    "detik": "00:07-00:13",
+    "fungsi": "gagal",
+    "isi": "Pasir longsor dan kursi santai merosot karena struktur tidak stabil."
+   },
+   {
+    "detik": "00:14-00:32",
+    "fungsi": "solusi",
+    "isi": "Pengerjaan ulang dasar kolam secara landai, pemasangan terpal, penataan batu penahan, dan pengisian air."
+   },
+   {
+    "detik": "00:33-00:38",
+    "fungsi": "masalah",
+    "isi": "Kucing liar menjadikan pasir pantai sebagai tempat buang air."
+   },
+   {
+    "detik": "00:39-00:58",
+    "fungsi": "solusi",
+    "isi": "Penutupan pasir saat tak dipakai, pemberian garam laut, dan pengujian riak air."
+   },
+   {
+    "detik": "00:59-01:20",
+    "fungsi": "percobaan",
+    "isi": "Pemasangan mesin pembuat gelombang dan pengujian kekuatan ombak."
+   },
+   {
+    "detik": "01:21-01:47",
+    "fungsi": "masalah",
+    "isi": "Ombak membasahi jemuran, mengikis pantai, serta membuat pasir terasa panas."
+   },
+   {
+    "detik": "01:48-02:03",
+    "fungsi": "kejutan",
+    "isi": "Pemasangan penyedot pasir, penanaman kelapa, serta efek menyala biru dari plankton saat malam."
+   },
+   {
+    "detik": "02:04-02:10",
+    "fungsi": "penutup",
+    "isi": "Pantai buatan selesai dan ajakan interaksi bagi penonton."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2,
+   "gambar_ganti_tiap_detik": 3
+  },
+  "visual": {
+   "tokoh": "Anak laki-laki berkulit putih, bertopi merah terbalik, dan memakai baju hijau.",
+   "lokasi": "Halaman belakang rumah tinggal.",
+   "kamera": "Sudut pandang orang ketiga (medium shot dan wide shot).",
+   "belahan_atau_potongan": "Potongan melintang (cross-section) memperlihatkan struktur bawah tanah dan air.",
+   "teks_layar": "Subtitle narasi di bagian tengah bawah dan watermark logo di kanan atas."
+  },
+  "penutup": "Proyek pembuatan pantai buatan berhasil diselesaikan lengkap dengan fitur bayangan dan efek menyala di malam hari.",
+  "pancingan_komentar": "Penonton ditanya mengenai ide proyek konstruksi apa lagi yang ingin dibangun selanjutnya.",
+  "kenapa_ditonton": [
+   "Animasi visual 3D penjelasan teknik penahanan pasir yang informatif (detik 00:24).",
+   "Elemen humor saat kucing mengganggu area pantai (detik 00:33).",
+   "Visual efek pantai menyala yang menakjubkan di malam hari (detik 01:48)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Format eksperimen ilmiah atau simulasi teknik yang disajikan secara kasual.",
+   "Tampilan potongan melintang 3D untuk menjelaskan mekanisme tersembunyi.",
+   "Penggunaan masalah-masalah kecil beruntun sebagai pendorong alur cerita.",
+   "Pertanyaan interaktif di bagian penutup untuk meningkatkan keterlibatan pemirsa."
+  ],
+  "jangan_ditiru": [
+   "Desain karakter spesifik dengan topi merah terbalik dan gaya animasi khas milik channel ini.",
+   "Watermark nama channel di pojok atas layar."
+  ],
+  "kurang_yakin": null
+ }
+}

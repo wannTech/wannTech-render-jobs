@@ -1,0 +1,90 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/yRSQfYmolpU",
+ "dibedah": "2026-12-31",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "yRSQfYmolpU",
+  "judul": "Kolam Renang Sedalam 20 Meter #shorts",
+  "tayang": "2026-12-24",
+  "umur_hari": 7,
+  "view": 18968967,
+  "view_per_hari": 2709852,
+  "dicatat": "2026-12-31",
+  "kali_median": 8.5
+ },
+ "hasil": {
+  "durasi_detik": 82,
+  "topik": "Simulasi visual pembuatan kolam renang super dalam beserta kendala tekniknya.",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Pria bertopi menggali tanah lalu menyiram air di lubang dangkal.",
+   "isi_ucapan": "Mengandaikan kemudahan membuat kolam renang sendiri di belakang rumah."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:10",
+    "fungsi": "hook",
+    "isi": "Membuat kolam dangkal namun diejek tetangga."
+   },
+   {
+    "detik": "00:10-00:20",
+    "fungsi": "masalah",
+    "isi": "Gali hingga 20 meter tetapi tanahnya longsor."
+   },
+   {
+    "detik": "00:20-00:33",
+    "fungsi": "solusi",
+    "isi": "Memasang dinding beton dan sistem pencahayaan."
+   },
+   {
+    "detik": "00:33-00:48",
+    "fungsi": "masalah",
+    "isi": "Tekanan air meretakkan lantai, lalu diatasi dengan cor beton bertulang."
+   },
+   {
+    "detik": "00:48-01:04",
+    "fungsi": "kejutan",
+    "isi": "Dekorasi dasar kolam dengan objek lokal seperti angkot dan pos ronda."
+   },
+   {
+    "detik": "01:04-01:17",
+    "fungsi": "kejutan",
+    "isi": "Perbandingan dengan Deep Dive Dubai dan komedi tetangga bayar sewa."
+   },
+   {
+    "detik": "01:17-01:22",
+    "fungsi": "penutup",
+    "isi": "Penyelesaian kolam dan pancingan komentar."
+   }
+  ],
+  "tempo": {
+   "kesan": "cepat",
+   "perkiraan_kata_per_detik": 3,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Karakter pria bertopi putih dan tetangga pria kumisan bersarung.",
+   "lokasi": "Halaman rumah dan area bawah tanah.",
+   "kamera": "Sudut pandang orang ketiga dan potongan melintang (cross-section).",
+   "belahan_atau_potongan": "Tampak samping belahan tanah 20 meter ke bawah.",
+   "teks_layar": "Teks subtitle dan label angka kedalaman."
+  },
+  "penutup": "Pria bertopi bersama tetangganya duduk santai di dasar kolam.",
+  "pancingan_komentar": "Habis ini mau kita bongkar apa?",
+  "kenapa_ditonton": [
+   "Animasi potongan melintang tanah yang informatif (00:12).",
+   "Penjelasan masalah tekanan air secara visual (00:38).",
+   "Elemen kejutan menenggelamkan angkot dan gerobak bakso (00:56)."
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Gunakan sudut pandang potongan melintang (cross-section) untuk skala kedalaman.",
+   "Pakai narasi sudut pandang orang kedua ('kamu').",
+   "Gunakan struktur alur: coba, gagal, perbaiki, lalu beri elemen unik.",
+   "Sisipkan perbandingan dengan fakta dunia nyata."
+  ],
+  "jangan_ditiru": "Desain karakter khas channel, pemakaian aset khas Indonesia (angkot/pos ronda), serta gaya suara narasi.",
+  "kurang_yakin": null
+ }
+}
