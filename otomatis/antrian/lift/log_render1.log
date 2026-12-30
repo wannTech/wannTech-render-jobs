@@ -1,0 +1,86 @@
+3D text font: /workspace/job/Inter-Bold.otf
+explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  try: m.use_nodes = True
+explainer_kit.py:346: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  try: w.use_nodes = True
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.023
+01:26:48 | INFO: glTF import finished in 0.12s
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.025
+01:26:48 | INFO: glTF import finished in 0.04s
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.027
+01:26:48 | INFO: glTF import finished in 0.04s
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.024
+01:26:48 | INFO: glTF import finished in 0.06s
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.026
+01:26:48 | INFO: glTF import finished in 0.05s
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.008
+01:26:48 | INFO: glTF import finished in 0.03s
+01:26:48 | INFO: Data are loaded, start creating Blender stuff
+01:26:48 | INFO: Blender create Mesh node tree.009
+01:26:48 | INFO: glTF import finished in 0.03s
+explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  try: m.use_nodes = True
+00:11.447  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+explainer_kit.py:457: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  nt = bpy.data.node_groups.new('WJ_comp', 'CompositorNodeTree'); sc.compositing_node_group = nt   # glow halus (percikan, kumparan)
+cut 58 per menit 40.5 urut True terpendek 0.6
+GPU device: OPTIX ['NVIDIA RTX A4000']
+ENGINE EEVEE samples 32
+scene built: 1278 objects, 2580 frames, device=GPU
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+00:36.901  render           | Saved: '/workspace/job/stills/t_00060.png'
+STILL t=0.60s 25.5s
+00:42.203  render           | Saved: '/workspace/job/stills/t_00390.png'
+STILL t=3.90s 5.3s
+00:48.580  render           | Saved: '/workspace/job/stills/t_00660.png'
+STILL t=6.60s 6.4s
+00:53.456  render           | Saved: '/workspace/job/stills/t_01180.png'
+STILL t=11.80s 4.9s
+00:57.851  render           | Saved: '/workspace/job/stills/t_01320.png'
+STILL t=13.20s 4.4s
+01:02.247  render           | Saved: '/workspace/job/stills/t_01620.png'
+STILL t=16.20s 4.4s
+01:07.319  render           | Saved: '/workspace/job/stills/t_01870.png'
+STILL t=18.70s 5.1s
+01:12.350  render           | Saved: '/workspace/job/stills/t_02190.png'
+STILL t=21.90s 5.0s
+01:16.728  render           | Saved: '/workspace/job/stills/t_02560.png'
+STILL t=25.60s 4.4s
+01:21.781  render           | Saved: '/workspace/job/stills/t_02920.png'
+STILL t=29.20s 5.1s
+01:26.187  render           | Saved: '/workspace/job/stills/t_03260.png'
+STILL t=32.60s 4.4s
+01:30.559  render           | Saved: '/workspace/job/stills/t_03540.png'
+STILL t=35.40s 4.4s
+01:35.054  render           | Saved: '/workspace/job/stills/t_04190.png'
+STILL t=41.90s 4.5s
+01:39.371  render           | Saved: '/workspace/job/stills/t_04590.png'
+STILL t=45.90s 4.3s
+01:44.825  render           | Saved: '/workspace/job/stills/t_04690.png'
+STILL t=46.90s 5.5s
+01:49.331  render           | Saved: '/workspace/job/stills/t_05170.png'
+STILL t=51.70s 4.5s
+01:53.754  render           | Saved: '/workspace/job/stills/t_05360.png'
+STILL t=53.60s 4.4s
+01:58.271  render           | Saved: '/workspace/job/stills/t_05740.png'
+STILL t=57.40s 4.5s
+02:03.509  render           | Saved: '/workspace/job/stills/t_05890.png'
+STILL t=58.90s 5.2s
+02:07.512  render           | Saved: '/workspace/job/stills/t_06300.png'
+STILL t=63.00s 4.0s
+02:11.533  render           | Saved: '/workspace/job/stills/t_06795.png'
+STILL t=67.95s 4.0s
+02:17.104  render           | Saved: '/workspace/job/stills/t_07260.png'
+STILL t=72.60s 5.6s
+02:21.957  render           | Saved: '/workspace/job/stills/t_07380.png'
+STILL t=73.80s 4.9s
+02:26.411  render           | Saved: '/workspace/job/stills/t_08060.png'
+STILL t=80.60s 4.5s
+
+Blender quit
