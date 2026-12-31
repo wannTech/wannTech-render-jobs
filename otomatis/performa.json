@@ -30,6 +30,16 @@
    "pertanyaan": "pilih kubu",
    "uji": "topik jijik-lucu + plesetan madu di penutup",
    "view": []
+  },
+  {
+   "slug": "lift",
+   "selesai": "2026-12-31",
+   "tayang": null,
+   "judul_cover": "Talinya putus, lift kok nggak jatuh?",
+   "pola": "coba-gagal + tokoh bereaksi (Emak)",
+   "pertanyaan": "pengalaman (berapa lama)",
+   "uji": "judul dari rasa takut yang dijawab menenangkan",
+   "view": []
   }
  ]
 }

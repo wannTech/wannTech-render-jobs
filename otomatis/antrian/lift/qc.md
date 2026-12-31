@@ -41,3 +41,7 @@ Parah: (1) 0,0-1,7 dan 2,6-4,2 lengan Wann putus dari lengan baju dan tali nembu
 Udah dibenerin di scene/video.py (pose tarikC/tarikD, naikA/naikB) dan dicek di pratinjau gratis Cycles. Belum dirender asli, belum dinilai QC. pakai.txt diperbarui: cuma 196 frame yang perlu dirender (1-51, 78-126, 2301-2359, 2393-2429).
 BERHENTI (QC nolak 2x), nunggu keputusan Wann. Sisa budget $0,098 = `"jam":0.44,"harga":0.22` (maks $0,0968), waktunya mepet kalau mesinnya lambat.
 Render 196 frame DIIZININ Wann (31 Des 2026, balas "boleh"), batas tetap $1.
+
+# Video final (percobaan 5, 31 Des 2026): LOLOS
+196 frame dirender ulang, $0,036, total $0,938. QC agen terpisah: lengan, tali, dan lutut beres; sampul lolos; 1080x1920, 30 fps, 2.580 frame, -15,4 LUFS. Frame 2430 (sisa lutut 1 frame) ditambal lokal dengan salinan frame 2429 lalu finish.py dijalankan ulang: hasilnya `lift-final.mp4`. `lift.mp4` di Release masih punya cacat 1 frame itu.
+Minor yang dibiarkan: tali kuning kesannya selip 56-58, label nutupin sebagian tulisan dinding 48-49, keranjang Emak hilang-muncul, Emak balik duduk di lift 81.
