@@ -1,0 +1,5 @@
+dur 85.5 words 189 interpolated 22 snapped 55 pauses>=0.10: 59 min word dur 0.04
+diff: [['malah', 'malu'], ['pak rt ngakak', 'emak ertengakak'], ['dalemnya', 'dalamnya'], ['emak maunya', 'mamau nya'], ['stronsium', 'strontium'], ['pak rt ngitung', 'payar tenggitung'], ['kebetulan', 'kepetulan'], ['keliatan', 'kelihatan'], ['nggak', 'gak'], ['madep', 'madaf'], ['emak', 'emang'], ['pak rt', 'pertanya'], ['nggak selamat', 'gak selama'], ['semalem', 'semalam'], ['komentar', 'komen']]
+words that span a pause >= 0.12 s (should be none): [('manyun', 7.58), ('Selamat', 77.69)]
+sentences: [('S01', 0.0, 5.69), ('S02', 5.83, 8.32), ('S03', 8.65, 10.92), ('S04', 11.27, 13.85), ('S05', 14.33, 16.88), ('S06', 17.64, 21.66), ('S07', 22.42, 26.01), ('S08', 26.24, 31.14), ('S09', 31.98, 34.83), ('S10', 35.3, 40.82), ('S11', 41.58, 44.41), ('S12', 44.92, 48.54), ('S13', 49.24, 52.59), ('S14', 53.21, 54.6), ('S15', 55.19, 59.42), ('S16', 59.92, 62.55), ('S17', 62.75, 65.8), ('S18', 66.43, 70.8), ('S19', 71.56, 74.15), ('S20', 74.76, 77.52), ('S21', 77.69, 81.08), ('S22', 81.69, 85.49)]
+cocok 88%, kata lebih -3, durasi 85.5 dtk, tempo 2.21 kata/dtk
