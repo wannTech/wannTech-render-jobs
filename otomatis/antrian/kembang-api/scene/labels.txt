@@ -1,3 +1,4 @@
+S01 dwi|Dwi
 S04 bintang|Bintang
 S07 karton|Karton
 S10 stronsium|Stronsium = merah
