@@ -16,17 +16,30 @@ class Tokoh:
     def muka(s, t, m, mu): TK['face_set'](s.F, 'mata', t, 'mata_' + m); TK['face_set'](s.F, 'mulut', t, 'mulut_' + mu)
     def head(s, pts):
         for t, r_ in pts: TK['key'](s.J['head'], 'rotation_euler', t, tuple(R(v) for v in r_), 'BEZIER')
-# Emak: sanggul, daster ungu bermotif, sandal
-EM = Tokoh(1, (.62, .14, .42), (.72, .46, .30), (.95, .60, .08)); hE = EM.J['head']; M_rbe = new_mat('rambut_emak', (.050, .045, .050), .62, spec=.3)
-sphere('EM_r', (0, .052, .050), .272, M_rbe, sx=1.02, sz=.98, seg=44, parent=hE); sphere('EM_c', (0, .13, .335), .125, M_rbe, seg=28, parent=hE); torus('EM_ci', .098, .020, M_kun, hE, (0, .10, .265)).rotation_euler = (R(70), 0, 0); [sphere('EM_p', (s_ * .118, -.155, .170), .098, M_rbe, sx=1.25, sy=.62, sz=.62, seg=24, parent=hE) for s_ in (-1, 1)]; [sphere('EM_a', (s_ * .252, -.02, -.055), .022, M_kun, seg=12, parent=hE) for s_ in (-1, 1)]
-M_das = bpy.data.materials['kaos.001']; DS = lathe('EM_ds', [(.150, .12), (.182, .06), (.210, -.06), (.250, -.22), (.262, -.30), (.250, -.30), (.150, .0)], M_das, EM.J['pelvis'], (0, 0, 0), 44); lathe('EM_dl', [(.262, -.262), (.268, -.262), (.272, -.302), (.262, -.302)], M_kun, EM.J['pelvis'], (0, 0, 0), 44)
-for i in range(22):                                                       # bunga kecil di daster
-    a = i * 2.399; z = -.24 + (i % 6) * .055; r_ = lambda z: .186 + (.055 - z) * .235; q = sphere('EM_f', (r_(z) * math.cos(a), r_(z) * math.sin(a), z), .021, M_pth if i % 2 else M_kun, sx=1, sy=1, sz=1, seg=10, parent=EM.J['pelvis'])
-[sphere('EM_f2', (x, y, z), .018, M_pth if i % 2 else M_kun, sy=.5, seg=10, parent=EM.J['spine']) for i, (x, y, z) in enumerate(((-.08, -.146, .10), (.07, -.146, .13), (-.02, -.148, .20), (.10, -.128, .24), (-.11, -.128, .22)))]
-for o in list(EM.J['pelvis'].children):
-    if o.name.startswith(('EM_ds', 'EM_dl', 'EM_f')): kecuali(o, DDK)
-RDK = empty('ROKD', (0, 0, 0), EM.J['pelvis']); q = rbox('RD_a', (.43, .50, .19), (0, -.115, .005), M_das, RDK, .085); spans(RDK, DDK)
-[sphere('RD_f', (x, y, .098), .019, M_pth if i % 2 else M_kun, sz=.5, seg=10, parent=RDK) for i, (x, y) in enumerate(((-.12, -.22), (.02, -.27), (.13, -.20), (-.05, -.18), (.09, -.30), (-.14, -.31)))]; [sphere('RD_f', (s_ * .214, y, z), .019, M_pth if s_ > 0 else M_kun, sx=.5, seg=10, parent=RDK) for s_ in (-1, 1) for y, z in ((-.25, .03), (-.12, -.02))]
+# Dwi: hijab + gamis pink panjang, sepatu putih
+EM = Tokoh(1, (.90, .30, .48), (.90, .30, .48), (.95, .92, .88)); hE = EM.J['head']; M_das = bpy.data.materials['kaos.001']
+M_hjb = new_mat('hijab', (.97, .66, .74), .72, spec=.25); M_cpt = new_mat('ciput', (.80, .22, .40), .75)
+for o in bpy.data.objects:
+    if o.name in ('W_hair.001', 'W_ear-1.001', 'W_ear1.001'): o.hide_render = True
+    if o.name in ('W_armL.001', 'W_armR.001'): o.data.materials[1] = M_das                     # lengan panjang
+def _hijab():
+    import bmesh; me = bpy.data.meshes.new('DW_h'); bm = bmesh.new(); bmesh.ops.create_uvsphere(bm, u_segments=96, v_segments=64, radius=1)
+    A_, B_ = .185, .188; Z0 = -.022
+    for v in bm.verts: x, y, z = v.co; v.co = (x * .278, y * (.268 if y < 0 else .290) + (.0 if y < 0 else 0), z * (.285 if z > 0 else .275))
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.y < 0 and (v.co.x / A_) ** 2 + ((v.co.z - Z0) / B_) ** 2 < 1], context='VERTS')
+    for v in bm.verts:                                                    # rapikan bibir lubang ke elips
+        if v.is_boundary:
+            k = math.sqrt((v.co.x / A_) ** 2 + ((v.co.z - Z0) / B_) ** 2); x, z = v.co.x / k, Z0 + (v.co.z - Z0) / k; v.co = (x, -.268 * math.sqrt(max(0, 1 - (x / .278) ** 2 - (z / (.285 if z > 0 else .275)) ** 2)), z)
+    for f in bm.faces: f.smooth = True
+    bm.to_mesh(me); bm.free(); o = link(bpy.data.objects.new('DW_h', me), M_hjb); o.parent = hE
+    pt_ = lambda a, q, d: (q * A_ * math.cos(a), -(.268 + d) * math.sqrt(max(0, 1 - (q * A_ * math.cos(a) / .278) ** 2 - ((Z0 + q * B_ * math.sin(a)) / (.285 if Z0 + q * B_ * math.sin(a) > 0 else .275)) ** 2)), Z0 + q * B_ * math.sin(a))
+    tube('DW_b', [pt_(2 * math.pi * k / 48, 1.0, .0) for k in range(49)], .017, M_hjb, hE); tube('DW_c', [pt_(math.pi * (.12 + .76 * k / 30), .93, -.006) for k in range(31)], .014, M_cpt, hE)
+_hijab()
+q = lathe('DW_d', [(.120, .47), (.165, .42), (.205, .36), (.232, .29), (.240, .235), (.228, .230), (.19, .30), (.10, .40)], M_hjb, EM.J['spine'], (0, 0, 0), 56); q.scale = (1.0, .86, 1)
+q = sphere('DW_d2', (0, -.085, .235), .150, M_hjb, sx=1.12, sy=.62, sz=.80, seg=36, parent=EM.J['spine'])
+[sphere('DW_br', (.085 + .020 * math.cos(a), -.186 - .004, .262 + .020 * math.sin(a)), .013, M_pth, sy=.6, seg=12, parent=EM.J['spine']) for a in (2 * math.pi * k / 5 for k in range(5))]; sphere('DW_br', (.085, -.196, .262), .011, M_kun, seg=12, parent=EM.J['spine'])
+lathe('DW_s', [(.150, .14), (.180, .08), (.196, -.04), (.222, -.20), (.250, -.36), (.256, -.405), (.244, -.405), (.150, .0)], M_das, EM.J['pelvis'], (0, 0, 0), 52); lathe('DW_l', [(.244, -.345), (.252, -.345), (.262, -.402), (.250, -.408)], M_hjb, EM.J['pelvis'], (0, 0, 0), 52)
+for i in range(16): a = 2 * math.pi * i / 16; sphere('DW_f', (.249 * math.cos(a), .249 * math.sin(a), -.31), .013, M_pth, seg=10, parent=EM.J['pelvis'])
 def genggam2(root, head, tL, tR, dasar):                                  # kayak genggam, tapi siku dihukum kalau masuk badan
     P_ = dict(dasar); B_ = Matrix.Translation((root[0], root[1], root[2] + .47 + P_.get('pz', 0) + .03)) @ Matrix.Rotation(R(head), 4, 'Z') @ Euler(tuple(R(v) for v in P_['spine'])).to_matrix().to_4x4()
     for k, s_, tg in (('L', -1, Vector(tL)), ('R', 1, Vector(tR))):
