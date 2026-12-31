@@ -1,0 +1,5 @@
+S06 drum|Drum plastik kosong
+S14 tiang|Tiang pemandu
+S17 selang|Selang lentur
+S21 belanda|Maasbommel, Belanda
+S22 demak|Rumah apung di Demak
