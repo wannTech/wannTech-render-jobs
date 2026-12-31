@@ -1,0 +1,26 @@
+S01|Kalau kamu bangun tidur, terus kasurnya udah ngambang, rumah kamu langganan banjir.
+S02|Emak naik ke atas lemari. Dia cuma pengen satu, tidur kering!
+S03|Jadi, lantainya kamu tinggiin.
+S04|Tapi tahun depan, airnya lebih tinggi lagi. Kerendem juga.
+S05|Jadi, kamu balik mikirnya. Airnya naik? Rumahnya ikut naik!
+S06|Di bawah lantai, kamu susun drum plastik kosong.
+S07|Isinya udara, jadi air ngedorong drumnya ke atas. Kayak pelampung.
+S08|Tapi tembok batanya berat. Drumnya kelelep!
+S09|Jadi, temboknya kamu ganti papan yang enteng.
+S10|Banjir dateng, rumahnya ngapung! Emak joget.
+S11|Tapi, kok pemandangannya jalan? Rumahnya hanyut!
+S12|Pak RT melongo.
+S13|Jadi, di tiap pojok, kamu tancepin tiang ke tanah.
+S14|Rumahnya dipasangin cincin, jadi cuma bisa naik turun. Namanya tiang pemandu.
+S15|Tapi Emak geser lemari ke pojok. Rumahnya miring!
+S16|Jadi, barang berat dibagi rata, kiri sama kanan.
+S17|Pipa airnya juga kamu ganti selang lentur, biar nggak copot pas rumahnya naik.
+S18|Malamnya, banjir paling gede dateng. Rumah tetangga kerendem sampai jendela.
+S19|Rumah kamu? Naik pelan, ngikutin air.
+S20|Emak? Ngorok. Kasurnya kering.
+S21|Di Belanda, ada rumah yang prinsipnya sama. Dirancang bisa naik sampai lima setengah meter.
+S22|Di Demak, rumah apung juga udah dihuni warga.
+S23|Tapi kalau arusnya deras, jangan bertahan. Tetep ngungsi, ya.
+S24|Paginya, Pak RT dateng naik ban. Masih ada kamar kosong?
+S25|Selamat, kamu udah bikin rumah ngapung.
+S26|Banjir paling parah di tempat kamu setinggi apa? Tulis di komentar.
