@@ -1,0 +1,4 @@
+20:18:22 mulai sampel kembang-api
+NVIDIA GeForce RTX 3090
+20:22:26 siap
+20:24:58 SELESAI sampel
