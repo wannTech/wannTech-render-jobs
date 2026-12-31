@@ -39,7 +39,7 @@ q = lathe('DW_d', [(.120, .47), (.165, .42), (.205, .36), (.232, .29), (.240, .2
 q = sphere('DW_d2', (0, -.085, .235), .150, M_hjb, sx=1.12, sy=.62, sz=.80, seg=36, parent=EM.J['spine'])
 [sphere('DW_br', (.108 + .020 * math.cos(a), -.200, .252 + .020 * math.sin(a)), .013, M_pth, sy=.6, seg=12, parent=EM.J['spine']) for a in (2 * math.pi * k / 5 for k in range(5))]; sphere('DW_br', (.108, -.206, .252), .011, M_kun, seg=12, parent=EM.J['spine'])
 NMT = empty('DW_n', (-.030, -.219, .252), EM.J['spine']); NMT.rotation_euler = (R(3), 0, 0); rbox('DW_n1', (.150, .012, .072), (0, 0, 0), M_pth, NMT, .012); tx('DWI', .062, new_mat('tinta_dwi', (.72, .06, .28), .6), NMT, (0, -.0085, -.001), ex=.002)
-lathe('DW_s', [(.150, .14), (.180, .08), (.196, -.04), (.222, -.20), (.250, -.36), (.256, -.405), (.244, -.405), (.150, .0)], M_das, EM.J['pelvis'], (0, 0, 0), 52); lathe('DW_l', [(.244, -.345), (.252, -.345), (.262, -.402), (.250, -.408)], M_hjb, EM.J['pelvis'], (0, 0, 0), 52)
+lathe('DW_s', [(.150, .14), (.180, .08), (.196, -.04), (.222, -.20), (.250, -.36), (.258, -.440), (.246, -.440), (.150, .0)], M_das, EM.J['pelvis'], (0, 0, 0), 52); lathe('DW_l', [(.244, -.375), (.254, -.375), (.265, -.440), (.252, -.446)], M_hjb, EM.J['pelvis'], (0, 0, 0), 52)
 for i in range(16): a = 2 * math.pi * i / 16; sphere('DW_f', (.249 * math.cos(a), .249 * math.sin(a), -.31), .013, M_pth, seg=10, parent=EM.J['pelvis'])
 def genggam2(root, head, tL, tR, dasar):                                  # kayak genggam, tapi siku dihukum kalau masuk badan
     P_ = dict(dasar); B_ = Matrix.Translation((root[0], root[1], root[2] + .47 + P_.get('pz', 0) + .03)) @ Matrix.Rotation(R(head), 4, 'Z') @ Euler(tuple(R(v) for v in P_['spine'])).to_matrix().to_4x4()

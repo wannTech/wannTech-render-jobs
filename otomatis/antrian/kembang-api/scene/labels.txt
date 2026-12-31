@@ -1,6 +1,6 @@
 S01 dwi|Dwi
 S04 bintang|Bintang
 S07 karton|Karton
-S10 stronsium|Stronsium = merah
+S10 stronsium|Stronsium = merah|38.99
 S10 tembaga|Tembaga = biru
 S12 tunda|Sumbu tunda
