@@ -1,6 +1,6 @@
-20:46:20 mulai penuh kembang-api
+22:07:46 mulai penuh kembang-api
 NVIDIA GeForce RTX 3090
-20:50:06 siap
-20:55:07 macet di 0/2601, ulang
-21:00:20 macet di 0/2601, ulang
-21:00:23 GAGAL cuma 0/2601 frame
+22:12:00 siap
+23:02:02 render beres 2601 frame
+FINAL 2601 frame, harusnya 2601
+23:02:59 SELESAI penuh
