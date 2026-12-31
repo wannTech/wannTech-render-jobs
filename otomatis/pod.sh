@@ -9,8 +9,16 @@ mkdir -p $W/repo && curl -sfL --retry 5 https://codeload.github.com/wannTech/wan
 J=$W/job; cp -r $W/repo/otomatis/antrian/$WJ_SLUG $J; cp -r $J/scene/. $J/ || gagal "folder scene kosong"; cd $J
 ffmpeg -v error -y -i vo_proc.mp3 -ar 48000 -ac 1 vo_proc.wav || gagal "suara"
 curl -sfL --retry 3 -A Mozilla/5.0 https://opengameart.org/sites/default/files/stylized_nature_megakitstandard.zip -o $W/nat.zip && unzip -q -o $W/nat.zip -d $W/assets/nature || gagal "aset"
-V=$(curl -fsSL https://download.blender.org/release/Blender5.3/ | grep -o 'blender-5\.3\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1)
-curl -fsSL --retry 3 https://download.blender.org/release/Blender5.3/$V | tar xJ -C $W && mv $W/blender-5.3*-linux-x64 $W/bl53 || gagal "blender"
+# unduhan Blender dulu putus 2x di tengah jalan (30-31 Des 2026): simpan ke file, sambung dari titik putus, maks 6 percobaan
+BU=${WJ_BLURL:-https://download.blender.org/release/Blender5.3}; BOK=""
+for i in 1 2 3 4 5 6; do
+  [ -n "$V" ] || V=$(curl -fsSL -m 60 $BU/ | grep -o 'blender-5\.3\.[0-9]*-linux-x64\.tar\.xz' | sort -V | tail -1)
+  if [ -n "$V" ]; then curl -fsSL -C - --connect-timeout 20 --speed-limit 50000 --speed-time 30 $BU/$V -o $W/bl.tar.xz; R=$?
+    if [ $R = 0 ]; then tar xJf $W/bl.tar.xz -C $W && mv $W/blender-5.3*-linux-x64 $W/bl53 && { BOK=1; break; }; rm -rf $W/bl.tar.xz $W/blender-5.3*-linux-x64; fi
+  else R=daftar; fi
+  st "blender percobaan $i gagal (kode $R)"; sleep ${WJ_JEDABL:-5}
+done
+rm -f $W/bl.tar.xz; [ -n "$BOK" ] || gagal "blender"
 export WJ_ASSETS=$W/assets KIT_ENGINE=EEVEE KIT_DEVICE=GPU KIT_FMT=PNG KIT_PERSIST=1 WJ_VIEW=Standard
 SCENE=$(grep '^SCENE=' job.env | cut -d= -f2); SPP=$(grep '^SPP=' job.env | cut -d= -f2); B="$W/bl53/blender -b --python-exit-code 1 --python $SCENE --"
 st "siap"
