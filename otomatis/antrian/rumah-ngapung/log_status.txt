@@ -1,4 +1,6 @@
-14:04:14 mulai sampel rumah-ngapung
+14:16:24 mulai penuh rumah-ngapung
 NVIDIA RTX A4500
-14:08:08 siap
-14:10:13 SELESAI sampel
+14:20:16 siap
+15:46:49 render beres 3126 frame
+FINAL 3126 frame, harusnya 3126
+15:49:37 SELESAI penuh
