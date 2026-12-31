@@ -34,3 +34,4 @@ Percobaan 3 belum jalan: saldo RunPod habis (HTTP 402), $0 kepakai. Begitu Wann 
 Percobaan 3 GAGAL (31 Des 10.19 WIB, saldo udah diisi): mesin gagal unduh Blender, sama kayak render 2a. $0,023, total $0,804, sisa $0,196. 0 frame dirender. BERHENTI, nunggu izin Wann.
 pod.sh: unduhan Blender sekarang disambung dari titik putus (maks 6x). Dites lokal pakai server tiruan yang mutus 2x: lolos. Belum dites di RunPod.
 Kalau Wann kasih izin: `{"mode":"penuh","jam":0.88,"harga":0.22,"gpu":[RTX 3090, 3090 Ti],"ulang":4}`, paling mahal $0,1936, total maks $0,9976.
+Percobaan 4 DIIZININ Wann (31 Des 2026, balas "iya").
