@@ -299,5 +299,5 @@ LGT(S['S21'], T_SKR, (0, -6.3, 1.0), 15, (0, -6.9, 1.0), 15.5); SH(T_SKR, S['S22
 SH(S['S22'], T_TLS, (.12, -4.1, 1.2), (.12, -.4, .98), (.12, -3.85, 1.2), (.12, -.4, .99), 5.6); LGT(T_TLS, DUR + .1, (0, -5.6, 1.0), 12.5)
 dof_keys(FOC); open(os.path.join(HERE, 'cuts.txt'), 'w').write('\n'.join(f'{c:.3f}' for c in CUTS)); print('cut', len(CUTS), 'per menit', round(len(CUTS) / DUR * 60, 1), 'urut', CUTS == sorted(CUTS), 'terpendek', round(min(b - a for a, b in zip(CUTS, CUTS[1:])), 2), 'objek', len(bpy.data.objects))
 def lokasi(t): pass
-sc.view_settings.exposure = float(os.environ.get('WJ_EXP', '0.05'))
+sc.view_settings.exposure = float(os.environ.get('WJ_EXP', '0.24'))
 if __name__ == '__main__': render_main()
