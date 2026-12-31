@@ -40,6 +40,16 @@
    "pertanyaan": "pengalaman (berapa lama)",
    "uji": "judul dari rasa takut yang dijawab menenangkan",
    "view": []
+  },
+  {
+   "slug": "rumah-ngapung",
+   "selesai": "2026-12-31",
+   "tayang": null,
+   "judul_cover": "Langganan banjir, rumahnya bisa ngapung?",
+   "pola": "kamu bikin tempat sendiri + coba-gagal + tokoh punya satu tujuan (Emak pengen tidur kering)",
+   "pertanyaan": "pengalaman (banjir setinggi apa)",
+   "uji": "pembuka langsung kejadian (kasur ngambang di detik pertama)",
+   "view": []
   }
  ]
 }
