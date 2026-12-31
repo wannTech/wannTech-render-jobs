@@ -50,6 +50,16 @@
    "pertanyaan": "pengalaman (banjir setinggi apa)",
    "uji": "pembuka langsung kejadian (kasur ngambang di detik pertama)",
    "view": []
+  },
+  {
+   "slug": "kembang-api",
+   "selesai": "2027-01-01",
+   "tayang": null,
+   "judul_cover": "Kembang api kok bisa bentuk hati?",
+   "pola": "coba-gagal + tokoh punya satu tujuan (Dwi maunya hati merah, kejawab di puncak)",
+   "pertanyaan": "pengalaman (semalem rame apa sepi)",
+   "uji": "topik musiman (Tahun Baru)",
+   "view": []
   }
  ]
 }

@@ -1,94 +1,95 @@
 {
- "sudah": [
-  "toren air",
-  "rice cooker",
-  "pesawat",
-  "bunker",
-  "kapal",
-  "perahu",
-  "garam dapur",
-  "penangkal petir",
-  "kulkas gurun yakhchal",
-  "jam dinding",
-  "lampu",
-  "sumur bor",
-  "kereta maglev",
-  "mie instan",
-  "buah naga",
-  "kebun durian",
-  "ternak lele",
-  "rumah walet",
-  "pom bensin",
-  "rumah tahan gempa",
-  "toilet pesawat",
-  "lift",
-  "rumah ngapung (amfibi)"
- ],
- "ditolak": [
-  "kaca",
-  "air naik bukit tanpa pompa (pompa hidram)"
- ],
- "cadangan": [
-  {
-   "topik": "jam tangan tanpa baterai (automatic)",
-   "nilai": 80,
-   "bukti": "TikTok Indonesia 4.787 like, 669 simpan, 302 share, umur 4 hari, akun 4.864 follower",
-   "link": "https://www.tiktok.com/@ngomtek/video/7720538493667101972",
-   "catatan": "sudah pernah bikin jam dinding: fokus ke bandul pemutar, jangan ulang bagian gir"
-  },
-  {
-   "topik": "kapal selam",
-   "link": "https://www.youtube.com/shorts/ivTaLyzzUC0",
-   "view": 21000,
-   "umur_hari": 21,
-   "catatan": "cek jangan terlalu mirip video kapal",
-   "nilai": 72
-  },
-  {
-   "topik": "mobil formula 1",
-   "link": "https://www.youtube.com/shorts/tiIMfM0gCAI",
-   "view": 14000,
-   "umur_hari": 30,
-   "catatan": "",
-   "nilai": 66
-  },
-  {
-   "topik": "bendungan",
-   "link": "https://www.youtube.com/shorts/BTftIAVMx_A",
-   "view": 7400,
-   "umur_hari": 30,
-   "catatan": "ada 2 video lain yang baru naik"
-  },
-  {
-   "topik": "jembatan batu lengkung",
-   "link": "https://www.youtube.com/shorts/vMlJnjtua-A",
-   "view": 1100,
-   "umur_hari": 1,
-   "catatan": ""
-  },
-  {
-   "topik": "supercharger mobil",
-   "link": "https://www.youtube.com/shorts/bwk-obbNxlQ",
-   "view": 1400,
-   "umur_hari": 1,
-   "catatan": ""
-  },
-  {
-   "topik": "jembatan LRT Kuningan tanpa tiang tengah (longspan)",
-   "link": "https://www.youtube.com/shorts/DqNSNXieJM8",
-   "view": 331000,
-   "umur_hari": 3,
-   "catatan": "dicatat 28 Des 2026, bukti baru 1 video; belum dinilai"
-  }
- ],
- "lemah": [
-  {
-   "topik": "gerbang tol",
-   "bukti": "TikTok 128 like, 3 hari"
-  },
-  {
-   "topik": "token listrik",
-   "bukti": "20+ Shorts Indonesia, kebanyakan 1-2 rb view (29 Des 2026)"
-  }
- ]
+  "sudah": [
+    "toren air",
+    "rice cooker",
+    "pesawat",
+    "bunker",
+    "kapal",
+    "perahu",
+    "garam dapur",
+    "penangkal petir",
+    "kulkas gurun yakhchal",
+    "jam dinding",
+    "lampu",
+    "sumur bor",
+    "kereta maglev",
+    "mie instan",
+    "buah naga",
+    "kebun durian",
+    "ternak lele",
+    "rumah walet",
+    "pom bensin",
+    "rumah tahan gempa",
+    "toilet pesawat",
+    "lift",
+    "rumah ngapung (amfibi)",
+    "kembang api bentuk hati"
+  ],
+  "ditolak": [
+    "kaca",
+    "air naik bukit tanpa pompa (pompa hidram)"
+  ],
+  "cadangan": [
+    {
+      "topik": "jam tangan tanpa baterai (automatic)",
+      "nilai": 80,
+      "bukti": "TikTok Indonesia 4.787 like, 669 simpan, 302 share, umur 4 hari, akun 4.864 follower",
+      "link": "https://www.tiktok.com/@ngomtek/video/7720538493667101972",
+      "catatan": "sudah pernah bikin jam dinding: fokus ke bandul pemutar, jangan ulang bagian gir"
+    },
+    {
+      "topik": "kapal selam",
+      "link": "https://www.youtube.com/shorts/ivTaLyzzUC0",
+      "view": 21000,
+      "umur_hari": 21,
+      "catatan": "cek jangan terlalu mirip video kapal",
+      "nilai": 72
+    },
+    {
+      "topik": "mobil formula 1",
+      "link": "https://www.youtube.com/shorts/tiIMfM0gCAI",
+      "view": 14000,
+      "umur_hari": 30,
+      "catatan": "",
+      "nilai": 66
+    },
+    {
+      "topik": "bendungan",
+      "link": "https://www.youtube.com/shorts/BTftIAVMx_A",
+      "view": 7400,
+      "umur_hari": 30,
+      "catatan": "ada 2 video lain yang baru naik"
+    },
+    {
+      "topik": "jembatan batu lengkung",
+      "link": "https://www.youtube.com/shorts/vMlJnjtua-A",
+      "view": 1100,
+      "umur_hari": 1,
+      "catatan": ""
+    },
+    {
+      "topik": "supercharger mobil",
+      "link": "https://www.youtube.com/shorts/bwk-obbNxlQ",
+      "view": 1400,
+      "umur_hari": 1,
+      "catatan": ""
+    },
+    {
+      "topik": "jembatan LRT Kuningan tanpa tiang tengah (longspan)",
+      "link": "https://www.youtube.com/shorts/DqNSNXieJM8",
+      "view": 331000,
+      "umur_hari": 3,
+      "catatan": "dicatat 28 Des 2026, bukti baru 1 video; belum dinilai"
+    }
+  ],
+  "lemah": [
+    {
+      "topik": "gerbang tol",
+      "bukti": "TikTok 128 like, 3 hari"
+    },
+    {
+      "topik": "token listrik",
+      "bukti": "20+ Shorts Indonesia, kebanyakan 1-2 rb view (29 Des 2026)"
+    }
+  ]
 }
