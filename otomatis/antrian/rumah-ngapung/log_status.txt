@@ -1,4 +1,4 @@
-13:50:06 mulai sampel rumah-ngapung
-NVIDIA RTX A4000
-13:54:02 siap
-13:56:47 SELESAI sampel
+14:04:14 mulai sampel rumah-ngapung
+NVIDIA RTX A4500
+14:08:08 siap
+14:10:13 SELESAI sampel

@@ -3,96 +3,96 @@ explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be 
   try: m.use_nodes = True
 explainer_kit.py:346: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
   try: w.use_nodes = True
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.023
-13:54:05 | INFO: glTF import finished in 0.10s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.025
-13:54:05 | INFO: glTF import finished in 0.03s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.027
-13:54:05 | INFO: glTF import finished in 0.03s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.024
-13:54:05 | INFO: glTF import finished in 0.04s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.026
-13:54:05 | INFO: glTF import finished in 0.03s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.008
-13:54:05 | INFO: glTF import finished in 0.02s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node tree.009
-13:54:05 | INFO: glTF import finished in 0.02s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node Plane.021
-13:54:05 | INFO: glTF import finished in 0.02s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node Cylinder.018
-13:54:05 | INFO: glTF import finished in 0.01s
-13:54:05 | INFO: Data are loaded, start creating Blender stuff
-13:54:05 | INFO: Blender create Mesh node Plane.014
-13:54:05 | INFO: glTF import finished in 0.01s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.023
+14:08:10 | INFO: glTF import finished in 0.07s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.025
+14:08:10 | INFO: glTF import finished in 0.02s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.027
+14:08:10 | INFO: glTF import finished in 0.02s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.024
+14:08:10 | INFO: glTF import finished in 0.02s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.026
+14:08:10 | INFO: glTF import finished in 0.02s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.008
+14:08:10 | INFO: glTF import finished in 0.01s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node tree.009
+14:08:10 | INFO: glTF import finished in 0.01s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node Plane.021
+14:08:10 | INFO: glTF import finished in 0.01s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node Cylinder.018
+14:08:10 | INFO: glTF import finished in 0.01s
+14:08:10 | INFO: Data are loaded, start creating Blender stuff
+14:08:10 | INFO: Blender create Mesh node Plane.014
+14:08:10 | INFO: glTF import finished in 0.01s
 explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   try: m.use_nodes = True
-00:10.992  cycles           | WARNING OptiX initialization failed because the installed NVIDIA driver is too old. Please update to the latest driver first!
-00:10.993  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.054  cycles           | WARNING OptiX initialization failed because the installed NVIDIA driver is too old. Please update to the latest driver first!
+00:07.055  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
 explainer_kit.py:457: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
   nt = bpy.data.node_groups.new('WJ_comp', 'CompositorNodeTree'); sc.compositing_node_group = nt   # glow halus (percikan, kumparan)
 genggam2 L sisa 0.003 jarak tangan 0.0 [-56, 8, -25, -58]
 genggam2 R sisa 0.003 jarak tangan 0.0 [-53, -13, -25, 46]
 cut 66 per menit 38.0 urut True terpendek 0.53
-GPU device: OPTIX ['NVIDIA RTX A4000']
+GPU device: OPTIX ['NVIDIA RTX A4500']
 ENGINE EEVEE samples 32
-scene built: 1462 objects, 3126 frames, device=GPU
+scene built: 1466 objects, 3126 frames, device=GPU
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
-00:39.687  render           | Saved: '/workspace/job/stills/t_00010.png'
-STILL t=0.10s 28.7s
-00:47.570  render           | Saved: '/workspace/job/stills/t_00270.png'
-STILL t=2.70s 7.9s
-00:54.515  render           | Saved: '/workspace/job/stills/t_00650.png'
-STILL t=6.50s 6.9s
-00:59.383  render           | Saved: '/workspace/job/stills/t_00880.png'
-STILL t=8.80s 4.9s
-01:04.304  render           | Saved: '/workspace/job/stills/t_01190.png'
-STILL t=11.90s 4.9s
-01:09.229  render           | Saved: '/workspace/job/stills/t_01490.png'
-STILL t=14.90s 4.9s
-01:14.025  render           | Saved: '/workspace/job/stills/t_02060.png'
-STILL t=20.60s 4.8s
-01:18.715  render           | Saved: '/workspace/job/stills/t_02320.png'
-STILL t=23.20s 4.7s
-01:23.611  render           | Saved: '/workspace/job/stills/t_02670.png'
-STILL t=26.70s 4.9s
-01:28.763  render           | Saved: '/workspace/job/stills/t_02850.png'
-STILL t=28.50s 5.2s
-01:33.597  render           | Saved: '/workspace/job/stills/t_03180.png'
-STILL t=31.80s 4.8s
-01:38.214  render           | Saved: '/workspace/job/stills/t_03320.png'
-STILL t=33.20s 4.6s
-01:43.662  render           | Saved: '/workspace/job/stills/t_03760.png'
-STILL t=37.60s 5.5s
-01:48.746  render           | Saved: '/workspace/job/stills/t_04160.png'
-STILL t=41.60s 5.1s
-01:53.810  render           | Saved: '/workspace/job/stills/t_04450.png'
-STILL t=44.50s 5.1s
-01:58.695  render           | Saved: '/workspace/job/stills/t_04790.png'
-STILL t=47.90s 4.9s
-02:03.900  render           | Saved: '/workspace/job/stills/t_05240.png'
-STILL t=52.40s 5.2s
-02:09.234  render           | Saved: '/workspace/job/stills/t_05820.png'
-STILL t=58.20s 5.3s
-02:14.448  render           | Saved: '/workspace/job/stills/t_06660.png'
-STILL t=66.60s 5.2s
-02:20.797  render           | Saved: '/workspace/job/stills/t_07160.png'
-STILL t=71.60s 6.3s
-02:26.233  render           | Saved: '/workspace/job/stills/t_07660.png'
-STILL t=76.60s 5.4s
-02:30.386  render           | Saved: '/workspace/job/stills/t_08370.png'
-STILL t=83.70s 4.2s
-02:36.027  render           | Saved: '/workspace/job/stills/t_09090.png'
-STILL t=90.90s 5.6s
-02:41.402  render           | Saved: '/workspace/job/stills/t_09480.png'
-STILL t=94.80s 5.4s
+00:26.299  render           | Saved: '/workspace/job/stills/t_01960.png'
+STILL t=19.60s 19.3s
+00:31.970  render           | Saved: '/workspace/job/stills/t_03760.png'
+STILL t=37.60s 5.7s
+00:36.968  render           | Saved: '/workspace/job/stills/t_04160.png'
+STILL t=41.60s 5.0s
+00:41.036  render           | Saved: '/workspace/job/stills/t_04790.png'
+STILL t=47.90s 4.1s
+00:45.119  render           | Saved: '/workspace/job/stills/t_05080.png'
+STILL t=50.80s 4.1s
+00:48.973  render           | Saved: '/workspace/job/stills/t_05240.png'
+STILL t=52.40s 3.8s
+00:53.912  render           | Saved: '/workspace/job/stills/t_05420.png'
+STILL t=54.20s 4.9s
+00:57.987  render           | Saved: '/workspace/job/stills/t_05720.png'
+STILL t=57.20s 4.1s
+01:02.115  render           | Saved: '/workspace/job/stills/t_05840.png'
+STILL t=58.40s 4.1s
+01:06.272  render           | Saved: '/workspace/job/stills/t_06050.png'
+STILL t=60.50s 4.2s
+01:10.477  render           | Saved: '/workspace/job/stills/t_06220.png'
+STILL t=62.20s 4.2s
+01:14.233  render           | Saved: '/workspace/job/stills/t_06350.png'
+STILL t=63.50s 3.8s
+01:18.345  render           | Saved: '/workspace/job/stills/t_06660.png'
+STILL t=66.60s 4.1s
+01:22.877  render           | Saved: '/workspace/job/stills/t_06900.png'
+STILL t=69.00s 4.5s
+01:27.785  render           | Saved: '/workspace/job/stills/t_07160.png'
+STILL t=71.60s 4.9s
+01:32.876  render           | Saved: '/workspace/job/stills/t_07450.png'
+STILL t=74.50s 5.1s
+01:37.457  render           | Saved: '/workspace/job/stills/t_07600.png'
+STILL t=76.00s 4.6s
+01:40.503  render           | Saved: '/workspace/job/stills/t_07950.png'
+STILL t=79.50s 3.0s
+01:43.489  render           | Saved: '/workspace/job/stills/t_08530.png'
+STILL t=85.30s 3.0s
+01:46.430  render           | Saved: '/workspace/job/stills/t_08680.png'
+STILL t=86.80s 2.9s
+01:50.502  render           | Saved: '/workspace/job/stills/t_08850.png'
+STILL t=88.50s 4.1s
+01:54.888  render           | Saved: '/workspace/job/stills/t_09090.png'
+STILL t=90.90s 4.4s
+01:58.729  render           | Saved: '/workspace/job/stills/t_09750.png'
+STILL t=97.50s 3.8s
+02:02.802  render           | Saved: '/workspace/job/stills/t_10160.png'
+STILL t=101.60s 4.1s
 
 Blender quit
