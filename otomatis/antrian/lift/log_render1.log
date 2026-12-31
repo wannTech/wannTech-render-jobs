@@ -3,293 +3,100 @@ explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be 
   try: m.use_nodes = True
 explainer_kit.py:346: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
   try: w.use_nodes = True
-05:06:40 | INFO: Data are loaded, start creating Blender stuff
-05:06:40 | INFO: Blender create Mesh node tree.023
-05:06:40 | INFO: glTF import finished in 0.15s
-05:06:40 | INFO: Data are loaded, start creating Blender stuff
-05:06:40 | INFO: Blender create Mesh node tree.025
-05:06:40 | INFO: glTF import finished in 0.06s
-05:06:41 | INFO: Data are loaded, start creating Blender stuff
-05:06:41 | INFO: Blender create Mesh node tree.027
-05:06:41 | INFO: glTF import finished in 0.06s
-05:06:41 | INFO: Data are loaded, start creating Blender stuff
-05:06:41 | INFO: Blender create Mesh node tree.024
-05:06:41 | INFO: glTF import finished in 0.07s
-05:06:41 | INFO: Data are loaded, start creating Blender stuff
-05:06:41 | INFO: Blender create Mesh node tree.026
-05:06:41 | INFO: glTF import finished in 0.06s
-05:06:41 | INFO: Data are loaded, start creating Blender stuff
-05:06:41 | INFO: Blender create Mesh node tree.008
-05:06:41 | INFO: glTF import finished in 0.03s
-05:06:41 | INFO: Data are loaded, start creating Blender stuff
-05:06:41 | INFO: Blender create Mesh node tree.009
-05:06:41 | INFO: glTF import finished in 0.05s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.023
+06:21:15 | INFO: glTF import finished in 0.10s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.025
+06:21:15 | INFO: glTF import finished in 0.03s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.027
+06:21:15 | INFO: glTF import finished in 0.03s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.024
+06:21:15 | INFO: glTF import finished in 0.06s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.026
+06:21:15 | INFO: glTF import finished in 0.04s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.008
+06:21:15 | INFO: glTF import finished in 0.03s
+06:21:15 | INFO: Data are loaded, start creating Blender stuff
+06:21:15 | INFO: Blender create Mesh node tree.009
+06:21:15 | INFO: glTF import finished in 0.05s
 explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   try: m.use_nodes = True
-00:14.998  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.891  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
 explainer_kit.py:457: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
   nt = bpy.data.node_groups.new('WJ_comp', 'CompositorNodeTree'); sc.compositing_node_group = nt   # glow halus (percikan, kumparan)
 genggam L sisa 0.019
 genggam R sisa 0.019
 genggam L sisa 0.033
 genggam R sisa 0.009
+genggam2 L sisa 0.035 jarak tangan 0.031 [-65, 4, -49, 80]
+genggam2 R sisa 0.03 jarak tangan 0.025 [-86, -27, -51, -58]
+genggam2 L sisa 0.065 jarak tangan 0.061 [-50, 3, -42, 80]
+genggam2 R sisa 0.043 jarak tangan 0.039 [-69, -5, -47, -80]
 cut 58 per menit 40.5 urut True terpendek 0.6
 GPU device: OPTIX ['NVIDIA GeForce RTX 3090']
 ENGINE EEVEE samples 32
 scene built: 1297 objects, 2580 frames, device=GPU
 Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
-00:43.455  render           | Saved: '/workspace/job/frames/f_00001.png'
-FRAME 1 28.59s
-00:49.688  render           | Saved: '/workspace/job/frames/f_00005.png'
-00:54.662  render           | Saved: '/workspace/job/frames/f_00009.png'
-00:59.445  render           | Saved: '/workspace/job/frames/f_00013.png'
-01:06.912  render           | Saved: '/workspace/job/frames/f_00017.png'
-01:14.417  render           | Saved: '/workspace/job/frames/f_00021.png'
-01:19.883  render           | Saved: '/workspace/job/frames/f_00025.png'
-01:25.109  render           | Saved: '/workspace/job/frames/f_00029.png'
-01:30.184  render           | Saved: '/workspace/job/frames/f_00033.png'
-01:34.682  render           | Saved: '/workspace/job/frames/f_00037.png'
-01:38.986  render           | Saved: '/workspace/job/frames/f_00041.png'
-FRAME 41 4.31s
-01:43.170  render           | Saved: '/workspace/job/frames/f_00045.png'
-01:47.689  render           | Saved: '/workspace/job/frames/f_00049.png'
-01:53.495  render           | Saved: '/workspace/job/frames/f_00053.png'
-01:59.085  render           | Saved: '/workspace/job/frames/f_00077.png'
-02:04.828  render           | Saved: '/workspace/job/frames/f_00081.png'
-02:10.682  render           | Saved: '/workspace/job/frames/f_00085.png'
-02:16.453  render           | Saved: '/workspace/job/frames/f_00089.png'
-02:22.236  render           | Saved: '/workspace/job/frames/f_00093.png'
-02:27.787  render           | Saved: '/workspace/job/frames/f_00097.png'
-02:33.238  render           | Saved: '/workspace/job/frames/f_00101.png'
-FRAME 101 5.41s
-02:38.898  render           | Saved: '/workspace/job/frames/f_00105.png'
-02:44.491  render           | Saved: '/workspace/job/frames/f_00109.png'
-02:49.251  render           | Saved: '/workspace/job/frames/f_00113.png'
-02:53.656  render           | Saved: '/workspace/job/frames/f_00117.png'
-02:57.991  render           | Saved: '/workspace/job/frames/f_00121.png'
-03:02.150  render           | Saved: '/workspace/job/frames/f_00125.png'
-03:07.221  render           | Saved: '/workspace/job/frames/f_00129.png'
-03:12.268  render           | Saved: '/workspace/job/frames/f_00133.png'
-03:17.289  render           | Saved: '/workspace/job/frames/f_00137.png'
-03:23.012  render           | Saved: '/workspace/job/frames/f_00141.png'
-FRAME 141 5.73s
-03:27.521  render           | Saved: '/workspace/job/frames/f_00145.png'
-03:32.231  render           | Saved: '/workspace/job/frames/f_00149.png'
-03:39.335  render           | Saved: '/workspace/job/frames/f_00153.png'
-03:44.324  render           | Saved: '/workspace/job/frames/f_00157.png'
-03:49.458  render           | Saved: '/workspace/job/frames/f_00161.png'
-03:54.595  render           | Saved: '/workspace/job/frames/f_00165.png'
-03:59.802  render           | Saved: '/workspace/job/frames/f_00169.png'
-04:04.384  render           | Saved: '/workspace/job/frames/f_00173.png'
-04:08.513  render           | Saved: '/workspace/job/frames/f_00177.png'
-04:14.698  render           | Saved: '/workspace/job/frames/f_00181.png'
-FRAME 181 6.18s
-04:18.966  render           | Saved: '/workspace/job/frames/f_00185.png'
-04:23.887  render           | Saved: '/workspace/job/frames/f_00189.png'
-04:29.132  render           | Saved: '/workspace/job/frames/f_00193.png'
-04:34.368  render           | Saved: '/workspace/job/frames/f_00197.png'
-04:39.398  render           | Saved: '/workspace/job/frames/f_00201.png'
-04:44.125  render           | Saved: '/workspace/job/frames/f_00205.png'
-04:48.984  render           | Saved: '/workspace/job/frames/f_00209.png'
-04:53.847  render           | Saved: '/workspace/job/frames/f_00213.png'
-04:58.674  render           | Saved: '/workspace/job/frames/f_00217.png'
-05:03.059  render           | Saved: '/workspace/job/frames/f_00221.png'
-FRAME 221 4.38s
-05:07.407  render           | Saved: '/workspace/job/frames/f_00225.png'
-05:11.828  render           | Saved: '/workspace/job/frames/f_00229.png'
-05:16.030  render           | Saved: '/workspace/job/frames/f_00233.png'
-05:22.688  render           | Saved: '/workspace/job/frames/f_00237.png'
-05:26.969  render           | Saved: '/workspace/job/frames/f_00241.png'
-05:31.284  render           | Saved: '/workspace/job/frames/f_00245.png'
-05:35.650  render           | Saved: '/workspace/job/frames/f_00249.png'
-05:40.248  render           | Saved: '/workspace/job/frames/f_00253.png'
-05:44.851  render           | Saved: '/workspace/job/frames/f_00257.png'
-05:49.432  render           | Saved: '/workspace/job/frames/f_00261.png'
-FRAME 261 4.56s
-05:54.505  render           | Saved: '/workspace/job/frames/f_00265.png'
-05:59.018  render           | Saved: '/workspace/job/frames/f_00269.png'
-06:03.586  render           | Saved: '/workspace/job/frames/f_00273.png'
-06:08.173  render           | Saved: '/workspace/job/frames/f_00277.png'
-06:12.891  render           | Saved: '/workspace/job/frames/f_00281.png'
-06:17.660  render           | Saved: '/workspace/job/frames/f_00285.png'
-06:22.514  render           | Saved: '/workspace/job/frames/f_00289.png'
-06:27.254  render           | Saved: '/workspace/job/frames/f_00293.png'
-06:32.432  render           | Saved: '/workspace/job/frames/f_00297.png'
-06:38.806  render           | Saved: '/workspace/job/frames/f_00301.png'
-FRAME 301 6.36s
-06:45.264  render           | Saved: '/workspace/job/frames/f_00305.png'
-06:51.848  render           | Saved: '/workspace/job/frames/f_00309.png'
-06:59.007  render           | Saved: '/workspace/job/frames/f_00313.png'
-07:06.092  render           | Saved: '/workspace/job/frames/f_00317.png'
-07:13.183  render           | Saved: '/workspace/job/frames/f_00321.png'
-07:20.447  render           | Saved: '/workspace/job/frames/f_00325.png'
-07:27.421  render           | Saved: '/workspace/job/frames/f_00329.png'
-07:34.591  render           | Saved: '/workspace/job/frames/f_00333.png'
-07:41.502  render           | Saved: '/workspace/job/frames/f_00337.png'
-07:48.077  render           | Saved: '/workspace/job/frames/f_00341.png'
-FRAME 341 6.56s
-07:54.050  render           | Saved: '/workspace/job/frames/f_00345.png'
-07:59.280  render           | Saved: '/workspace/job/frames/f_00349.png'
-08:03.545  render           | Saved: '/workspace/job/frames/f_00353.png'
-08:07.911  render           | Saved: '/workspace/job/frames/f_00357.png'
-08:12.145  render           | Saved: '/workspace/job/frames/f_00361.png'
-08:16.840  render           | Saved: '/workspace/job/frames/f_00365.png'
-08:22.571  render           | Saved: '/workspace/job/frames/f_00369.png'
-08:28.815  render           | Saved: '/workspace/job/frames/f_00373.png'
-08:34.563  render           | Saved: '/workspace/job/frames/f_00377.png'
-08:39.924  render           | Saved: '/workspace/job/frames/f_00413.png'
-FRAME 413 5.34s
-08:45.742  render           | Saved: '/workspace/job/frames/f_00417.png'
-08:50.246  render           | Saved: '/workspace/job/frames/f_00421.png'
-08:54.518  render           | Saved: '/workspace/job/frames/f_00425.png'
-09:00.564  render           | Saved: '/workspace/job/frames/f_00429.png'
-09:06.944  render           | Saved: '/workspace/job/frames/f_00433.png'
-09:12.274  render           | Saved: '/workspace/job/frames/f_00437.png'
-09:17.184  render           | Saved: '/workspace/job/frames/f_00441.png'
-09:22.638  render           | Saved: '/workspace/job/frames/f_00505.png'
-09:27.798  render           | Saved: '/workspace/job/frames/f_00549.png'
-09:33.052  render           | Saved: '/workspace/job/frames/f_00577.png'
-FRAME 577 5.28s
-09:38.861  render           | Saved: '/workspace/job/frames/f_00581.png'
-09:44.197  render           | Saved: '/workspace/job/frames/f_00585.png'
-09:48.407  render           | Saved: '/workspace/job/frames/f_00589.png'
-09:52.558  render           | Saved: '/workspace/job/frames/f_00593.png'
-09:57.445  render           | Saved: '/workspace/job/frames/f_00597.png'
-10:03.062  render           | Saved: '/workspace/job/frames/f_00601.png'
-10:08.646  render           | Saved: '/workspace/job/frames/f_00605.png'
-10:13.973  render           | Saved: '/workspace/job/frames/f_00609.png'
-10:18.890  render           | Saved: '/workspace/job/frames/f_00613.png'
-10:23.512  render           | Saved: '/workspace/job/frames/f_00617.png'
-FRAME 617 4.63s
-10:27.772  render           | Saved: '/workspace/job/frames/f_00621.png'
-10:32.150  render           | Saved: '/workspace/job/frames/f_00625.png'
-10:36.392  render           | Saved: '/workspace/job/frames/f_00629.png'
-10:40.907  render           | Saved: '/workspace/job/frames/f_00633.png'
-10:45.167  render           | Saved: '/workspace/job/frames/f_00645.png'
-10:49.122  render           | Saved: '/workspace/job/frames/f_00685.png'
-10:53.762  render           | Saved: '/workspace/job/frames/f_00753.png'
-10:58.482  render           | Saved: '/workspace/job/frames/f_00785.png'
-11:03.544  render           | Saved: '/workspace/job/frames/f_00813.png'
-11:07.673  render           | Saved: '/workspace/job/frames/f_00865.png'
-FRAME 865 4.13s
-11:12.622  render           | Saved: '/workspace/job/frames/f_00901.png'
-11:17.773  render           | Saved: '/workspace/job/frames/f_00937.png'
-11:22.927  render           | Saved: '/workspace/job/frames/f_01001.png'
-11:27.800  render           | Saved: '/workspace/job/frames/f_01037.png'
-11:34.651  render           | Saved: '/workspace/job/frames/f_01097.png'
-11:40.940  render           | Saved: '/workspace/job/frames/f_01129.png'
-11:45.829  render           | Saved: '/workspace/job/frames/f_01173.png'
-11:50.803  render           | Saved: '/workspace/job/frames/f_01193.png'
-11:56.132  render           | Saved: '/workspace/job/frames/f_01241.png'
-12:02.424  render           | Saved: '/workspace/job/frames/f_01273.png'
-FRAME 1273 6.29s
-12:07.196  render           | Saved: '/workspace/job/frames/f_01313.png'
-12:11.214  render           | Saved: '/workspace/job/frames/f_01337.png'
-12:15.635  render           | Saved: '/workspace/job/frames/f_01393.png'
-12:20.133  render           | Saved: '/workspace/job/frames/f_01433.png'
-12:24.281  render           | Saved: '/workspace/job/frames/f_01489.png'
-12:28.278  render           | Saved: '/workspace/job/frames/f_01525.png'
-12:32.245  render           | Saved: '/workspace/job/frames/f_01569.png'
-12:36.752  render           | Saved: '/workspace/job/frames/f_01637.png'
-12:42.097  render           | Saved: '/workspace/job/frames/f_01689.png'
-12:47.395  render           | Saved: '/workspace/job/frames/f_01753.png'
-FRAME 1753 5.30s
-12:52.174  render           | Saved: '/workspace/job/frames/f_01789.png'
-12:56.890  render           | Saved: '/workspace/job/frames/f_01845.png'
-13:01.097  render           | Saved: '/workspace/job/frames/f_01905.png'
-13:04.929  render           | Saved: '/workspace/job/frames/f_01973.png'
-13:08.686  render           | Saved: '/workspace/job/frames/f_02025.png'
-13:14.078  render           | Saved: '/workspace/job/frames/f_02069.png'
-13:17.413  render           | Saved: '/workspace/job/frames/f_02105.png'
-13:22.286  render           | Saved: '/workspace/job/frames/f_02157.png'
-13:27.669  render           | Saved: '/workspace/job/frames/f_02197.png'
-13:33.517  render           | Saved: '/workspace/job/frames/f_02225.png'
-FRAME 2225 5.86s
-13:38.426  render           | Saved: '/workspace/job/frames/f_02269.png'
-13:43.108  render           | Saved: '/workspace/job/frames/f_02273.png'
-13:47.486  render           | Saved: '/workspace/job/frames/f_02277.png'
-13:51.644  render           | Saved: '/workspace/job/frames/f_02281.png'
-13:55.779  render           | Saved: '/workspace/job/frames/f_02285.png'
-13:59.890  render           | Saved: '/workspace/job/frames/f_02289.png'
-14:04.094  render           | Saved: '/workspace/job/frames/f_02293.png'
-14:08.311  render           | Saved: '/workspace/job/frames/f_02297.png'
-14:12.650  render           | Saved: '/workspace/job/frames/f_02301.png'
-14:17.482  render           | Saved: '/workspace/job/frames/f_02305.png'
-FRAME 2305 4.83s
-14:22.394  render           | Saved: '/workspace/job/frames/f_02309.png'
-14:27.699  render           | Saved: '/workspace/job/frames/f_02313.png'
-14:32.517  render           | Saved: '/workspace/job/frames/f_02317.png'
-14:36.864  render           | Saved: '/workspace/job/frames/f_02321.png'
-14:41.055  render           | Saved: '/workspace/job/frames/f_02325.png'
-14:45.070  render           | Saved: '/workspace/job/frames/f_02329.png'
-14:49.053  render           | Saved: '/workspace/job/frames/f_02333.png'
-14:53.005  render           | Saved: '/workspace/job/frames/f_02337.png'
-14:57.033  render           | Saved: '/workspace/job/frames/f_02341.png'
-15:01.087  render           | Saved: '/workspace/job/frames/f_02345.png'
-FRAME 2345 4.11s
-15:05.162  render           | Saved: '/workspace/job/frames/f_02349.png'
-15:09.980  render           | Saved: '/workspace/job/frames/f_02353.png'
-15:15.471  render           | Saved: '/workspace/job/frames/f_02357.png'
-15:21.358  render           | Saved: '/workspace/job/frames/f_02361.png'
-15:26.099  render           | Saved: '/workspace/job/frames/f_02365.png'
-15:30.572  render           | Saved: '/workspace/job/frames/f_02369.png'
-15:34.813  render           | Saved: '/workspace/job/frames/f_02373.png'
-15:39.361  render           | Saved: '/workspace/job/frames/f_02377.png'
-15:44.736  render           | Saved: '/workspace/job/frames/f_02381.png'
-15:50.155  render           | Saved: '/workspace/job/frames/f_02385.png'
-FRAME 2385 5.42s
-15:55.780  render           | Saved: '/workspace/job/frames/f_02389.png'
-16:01.860  render           | Saved: '/workspace/job/frames/f_02393.png'
-16:08.036  render           | Saved: '/workspace/job/frames/f_02397.png'
-16:14.161  render           | Saved: '/workspace/job/frames/f_02401.png'
-16:20.218  render           | Saved: '/workspace/job/frames/f_02405.png'
-16:25.841  render           | Saved: '/workspace/job/frames/f_02409.png'
-16:31.147  render           | Saved: '/workspace/job/frames/f_02413.png'
-16:35.599  render           | Saved: '/workspace/job/frames/f_02417.png'
-16:39.807  render           | Saved: '/workspace/job/frames/f_02421.png'
-16:44.026  render           | Saved: '/workspace/job/frames/f_02425.png'
-FRAME 2425 4.22s
-16:48.014  render           | Saved: '/workspace/job/frames/f_02429.png'
-16:52.451  render           | Saved: '/workspace/job/frames/f_02433.png'
-16:57.089  render           | Saved: '/workspace/job/frames/f_02437.png'
-17:02.468  render           | Saved: '/workspace/job/frames/f_02441.png'
-17:08.048  render           | Saved: '/workspace/job/frames/f_02445.png'
-17:13.533  render           | Saved: '/workspace/job/frames/f_02449.png'
-17:17.702  render           | Saved: '/workspace/job/frames/f_02453.png'
-17:21.794  render           | Saved: '/workspace/job/frames/f_02457.png'
-17:26.178  render           | Saved: '/workspace/job/frames/f_02461.png'
-17:30.729  render           | Saved: '/workspace/job/frames/f_02465.png'
-FRAME 2465 4.58s
-17:35.809  render           | Saved: '/workspace/job/frames/f_02469.png'
-17:41.388  render           | Saved: '/workspace/job/frames/f_02473.png'
-17:47.105  render           | Saved: '/workspace/job/frames/f_02477.png'
-17:52.564  render           | Saved: '/workspace/job/frames/f_02481.png'
-17:57.067  render           | Saved: '/workspace/job/frames/f_02485.png'
-18:01.064  render           | Saved: '/workspace/job/frames/f_02489.png'
-18:05.400  render           | Saved: '/workspace/job/frames/f_02493.png'
-18:10.532  render           | Saved: '/workspace/job/frames/f_02497.png'
-18:16.078  render           | Saved: '/workspace/job/frames/f_02501.png'
-18:22.337  render           | Saved: '/workspace/job/frames/f_02505.png'
-FRAME 2505 6.29s
-18:27.798  render           | Saved: '/workspace/job/frames/f_02509.png'
-18:32.503  render           | Saved: '/workspace/job/frames/f_02513.png'
-18:36.647  render           | Saved: '/workspace/job/frames/f_02517.png'
-18:40.923  render           | Saved: '/workspace/job/frames/f_02521.png'
-18:45.212  render           | Saved: '/workspace/job/frames/f_02525.png'
-18:50.895  render           | Saved: '/workspace/job/frames/f_02529.png'
-18:57.133  render           | Saved: '/workspace/job/frames/f_02533.png'
-19:03.604  render           | Saved: '/workspace/job/frames/f_02537.png'
-19:09.458  render           | Saved: '/workspace/job/frames/f_02541.png'
-19:15.156  render           | Saved: '/workspace/job/frames/f_02545.png'
-FRAME 2545 5.70s
-19:20.624  render           | Saved: '/workspace/job/frames/f_02549.png'
-19:25.050  render           | Saved: '/workspace/job/frames/f_02553.png'
-19:29.369  render           | Saved: '/workspace/job/frames/f_02557.png'
-19:33.770  render           | Saved: '/workspace/job/frames/f_02561.png'
-19:38.986  render           | Saved: '/workspace/job/frames/f_02565.png'
-19:44.129  render           | Saved: '/workspace/job/frames/f_02569.png'
-19:49.729  render           | Saved: '/workspace/job/frames/f_02573.png'
-19:55.697  render           | Saved: '/workspace/job/frames/f_02577.png'
-ANIM 1-2580 step 4: 229 frames in 1180.7s
+00:34.414  render           | Saved: '/workspace/job/frames/f_00001.png'
+FRAME 1 22.55s
+00:40.053  render           | Saved: '/workspace/job/frames/f_00005.png'
+00:43.706  render           | Saved: '/workspace/job/frames/f_00009.png'
+00:47.310  render           | Saved: '/workspace/job/frames/f_00013.png'
+00:52.301  render           | Saved: '/workspace/job/frames/f_00017.png'
+00:57.089  render           | Saved: '/workspace/job/frames/f_00021.png'
+01:00.646  render           | Saved: '/workspace/job/frames/f_00025.png'
+01:04.382  render           | Saved: '/workspace/job/frames/f_00029.png'
+01:08.834  render           | Saved: '/workspace/job/frames/f_00033.png'
+01:13.349  render           | Saved: '/workspace/job/frames/f_00037.png'
+01:17.393  render           | Saved: '/workspace/job/frames/f_00041.png'
+FRAME 41 4.05s
+01:21.338  render           | Saved: '/workspace/job/frames/f_00045.png'
+01:24.882  render           | Saved: '/workspace/job/frames/f_00049.png'
+01:28.421  render           | Saved: '/workspace/job/frames/f_00081.png'
+01:31.950  render           | Saved: '/workspace/job/frames/f_00085.png'
+01:35.461  render           | Saved: '/workspace/job/frames/f_00089.png'
+01:39.761  render           | Saved: '/workspace/job/frames/f_00093.png'
+01:44.734  render           | Saved: '/workspace/job/frames/f_00097.png'
+01:49.850  render           | Saved: '/workspace/job/frames/f_00101.png'
+01:54.956  render           | Saved: '/workspace/job/frames/f_00105.png'
+01:59.752  render           | Saved: '/workspace/job/frames/f_00109.png'
+FRAME 109 4.80s
+02:04.245  render           | Saved: '/workspace/job/frames/f_00113.png'
+02:08.529  render           | Saved: '/workspace/job/frames/f_00117.png'
+02:12.932  render           | Saved: '/workspace/job/frames/f_00121.png'
+02:17.200  render           | Saved: '/workspace/job/frames/f_00125.png'
+02:21.361  render           | Saved: '/workspace/job/frames/f_02301.png'
+02:24.783  render           | Saved: '/workspace/job/frames/f_02305.png'
+02:28.288  render           | Saved: '/workspace/job/frames/f_02309.png'
+02:31.789  render           | Saved: '/workspace/job/frames/f_02313.png'
+02:35.304  render           | Saved: '/workspace/job/frames/f_02317.png'
+02:39.673  render           | Saved: '/workspace/job/frames/f_02321.png'
+FRAME 2321 4.37s
+02:44.532  render           | Saved: '/workspace/job/frames/f_02325.png'
+02:49.732  render           | Saved: '/workspace/job/frames/f_02329.png'
+02:55.132  render           | Saved: '/workspace/job/frames/f_02333.png'
+03:00.709  render           | Saved: '/workspace/job/frames/f_02337.png'
+03:06.262  render           | Saved: '/workspace/job/frames/f_02341.png'
+03:11.703  render           | Saved: '/workspace/job/frames/f_02345.png'
+03:17.185  render           | Saved: '/workspace/job/frames/f_02349.png'
+03:22.609  render           | Saved: '/workspace/job/frames/f_02353.png'
+03:28.230  render           | Saved: '/workspace/job/frames/f_02357.png'
+03:34.128  render           | Saved: '/workspace/job/frames/f_02393.png'
+FRAME 2393 5.90s
+03:39.993  render           | Saved: '/workspace/job/frames/f_02397.png'
+03:45.615  render           | Saved: '/workspace/job/frames/f_02401.png'
+03:51.516  render           | Saved: '/workspace/job/frames/f_02405.png'
+03:57.164  render           | Saved: '/workspace/job/frames/f_02409.png'
+04:02.345  render           | Saved: '/workspace/job/frames/f_02413.png'
+04:07.095  render           | Saved: '/workspace/job/frames/f_02417.png'
+04:11.262  render           | Saved: '/workspace/job/frames/f_02421.png'
+04:15.640  render           | Saved: '/workspace/job/frames/f_02425.png'
+04:19.885  render           | Saved: '/workspace/job/frames/f_02429.png'
+ANIM 1-2580 step 4: 50 frames in 248.0s
 
 Blender quit
