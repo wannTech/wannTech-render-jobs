@@ -213,7 +213,7 @@ def r_(t, t1, p, xy, head=0, z=0.0, m='buka', mu='datar', rumah=None): RT.cut(t,
 pergi = lambda f, t: f(t, 0, 'diri', AWAY)
 pergi(e_, 0)
 _n = dict(shL=(-96, 34, 0), shR=(-96, -34, 0), elL=(-118, 0, 0), elR=(-118, 0, 0), spine=(20, 0, 0), neck=(14, 0, 0), hipL=(-70, 8, 0), hipR=(-70, -8, 0), knL=(96, 0, 0), knR=(96, 0, 0), pz=-.17); POS['nunduk'] = _n
-POS['ngakakA'] = dict(shL=(-34, -4, 0), shR=(-34, 4, 0), elL=(-86, 0, 40), elR=(-86, 0, -40), spine=(-13, 0, 0), neck=(-6, 5, 0)); POS['ngakakB'] = dict(POS['ngakakA'], spine=(7, 0, 0), neck=(8, -5, 0)); POS['tutup'] = dict(shL=(-74, 2, 0), shR=(-74, -2, 0), elL=(-112, 0, 8), elR=(-112, 0, -8), spine=(12, 0, 0), neck=(12, 0, 0)); POS['leleh'] = dict(shL=(-58, 20, 0), shR=(-58, -20, 0), elL=(-118, 0, 18), elR=(-118, 0, -18), spine=(-4, 7, 0), neck=(0, 10, 0)); POS['pegangP'] = genggam2((-.42, -.42, 0), 14, (.05, -.76, .50), (.16, -.74, .62), dict(spine=(0, 0, 0))); POS['pegangB'] = genggam2((-.30, -.50, 0), 14, (-.12, -.90, .90), (.06, -.90, .90), dict(spine=(0, 0, 0)))
+POS['ngakakA'] = dict(shL=(-34, -4, 0), shR=(-34, 4, 0), elL=(-86, 0, 40), elR=(-86, 0, -40), spine=(-13, 0, 0), neck=(-6, 5, 0)); POS['ngakakB'] = dict(POS['ngakakA'], spine=(7, 0, 0), neck=(8, -5, 0)); POS['tutup'] = dict(shL=(-74, 2, 0), shR=(-74, -2, 0), elL=(-112, 0, 8), elR=(-112, 0, -8), spine=(12, 0, 0), neck=(12, 0, 0)); POS['leleh'] = dict(shL=(-66, 14, 0), shR=(-66, -14, 0), elL=(-88, 0, 38), elR=(-88, 0, -38), spine=(-4, 7, 0), neck=(0, 10, 0)); POS['pegangP'] = genggam2((-.42, -.42, 0), 14, (.05, -.76, .50), (.16, -.74, .62), dict(spine=(0, 0, 0))); POS['pegangB'] = genggam2((-.30, -.50, 0), 14, (-.12, -.90, .90), (.06, -.90, .90), dict(spine=(0, 0, 0)))
 POS['hit3'] = dict(POS['satujari']); POS['senggol'] = dict(shR=(-20, -58, 0), elR=(-30, 0, 0), shL=(0, 12, 0), elL=(-20, 0, 0), spine=(0, 8, 0), neck=(0, 6, 0))
 atas = dict(POS['melongo'], neck=(-24, 0, 0)); POS['atas'] = atas; POS['atas2'] = dict(POS['sorak'], neck=(-20, 0, 0))
 # S01
@@ -230,7 +230,7 @@ w_(S['S06'], 0, 'heran', (-.98, -.25), 34, 0, 'buka'); e_(S['S06'], 0, 'melongo'
 # S07-S09
 pergi(r_, S['S07']); pergi(e_, S['S07']); w_(S['S07'], 0, 'tunjuk', (-.92, -.42), 40, 0, 'buka'); go(W('S07', 'hati'), 'pinggang', .24); eye(W('S07', 'hati'), 'senang')
 w_(T_SMN, 0, 'atas2', (-.80, -.35), 168, 0, 'senang'); e_(T_SMN, 0, 'atas2', (.05, -.30), 180, 0, 'senang', 'lebar'); r_(T_SMN, 0, 'atas', (.86, -.30), 192, 0, 'kaget', 'o')
-w_(S['S09'], 0, 'pinggang', (-.80, -.35), 168, 0, 'senang'); e_(S['S09'], 0, 'pinggang', (.10, -.30), -4, 0, 'buka', 'datar'); r_(S['S09'], 0, 'atas', (.86, -.30), 192, 0, 'buka', 'datar'); e_(T_EMK, 0, 'satujari', (.05, -.45), 0, 0, 'buka', 'datar'); EM.head([(T_EMK, (0, 0, 0)), (T_EMK + .2, (0, 0, 16)), (T_EMK + .4, (0, 0, -16)), (T_EMK + .6, (0, 0, 0))]); w_(T_EMK, 0, 'diri', AWAY); pergi(r_, T_EMK)
+w_(S['S09'], 0, 'pinggang', (-.80, -.35), 168, 0, 'senang'); e_(S['S09'], 0, 'pinggang', (.10, -.30), -4, 0, 'buka', 'datar'); r_(S['S09'], 0, 'atas', (.86, -.30), 192, 0, 'buka', 'datar'); e_(T_EMK, 0, 'pinggang', (.05, -.45), 0, 0, 'buka', 'datar'); EM.head([(T_EMK, (0, 0, 0)), (T_EMK + .2, (0, 0, 16)), (T_EMK + .4, (0, 0, -16)), (T_EMK + .6, (0, 0, 0))]); w_(T_EMK, 0, 'diri', AWAY); pergi(r_, T_EMK)
 # S10
 pergi(e_, S['S10']); w_(S['S10'], 0, 'jelasin', (-.98, -.22), 34, 0, 'buka'); go(T_MR, 'pinggang', .2); eye(T_MR, 'senang')
 # S11
