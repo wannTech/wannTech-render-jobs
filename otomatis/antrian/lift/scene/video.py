@@ -372,7 +372,7 @@ POS.update({
  'melayang': dict(shL=(-30, 150, 0), shR=(-30, -150, 0), elL=(-20, 0, 0), elR=(-20, 0, 0), hipL=(-30, 14, 0), hipR=(-14, -14, 0), knL=(50, 0, 0), knR=(34, 0, 0), spine=(-6, 0, 0)), 'melayang2': dict(shL=(-50, 132, 0), shR=(-10, -160, 0), elL=(-20, 0, 0), elR=(-20, 0, 0), hipL=(-14, 14, 0), hipR=(-34, -14, 0), knL=(30, 0, 0), knR=(56, 0, 0), spine=(-6, 0, 0)),
  'duduk': dict(shL=(-34, 12, 0), shR=(-34, -12, 0), elL=(-62, 0, 0), elR=(-62, 0, 0), hipL=(-86, 6, 0), hipR=(-86, -6, 0), knL=(82, 0, 0), knR=(82, 0, 0), spine=(-2, 0, 0)), 'lesehan': dict(shL=(-34, 12, 0), shR=(-34, -12, 0), elL=(-62, 0, 0), elR=(-62, 0, 0), hipL=(-88, 14, 0), hipR=(-88, -14, 0), knL=(8, 0, 0), knR=(8, 0, 0), spine=(-6, 0, 0), pz=-.375), 'kipasA': dict(shL=(-20, 14, 0), elL=(-40, 0, 0), shR=(-34, -52, 0), elR=(-112, 0, 10), hipL=(-88, 14, 0), hipR=(-88, -14, 0), knL=(8, 0, 0), knR=(8, 0, 0), spine=(-6, 0, 0), pz=-.375), 'kipasB': dict(shL=(-20, 14, 0), elL=(-40, 0, 0), shR=(-34, -38, 0), elR=(-112, 0, -26), hipL=(-88, 14, 0), hipR=(-88, -14, 0), knL=(8, 0, 0), knR=(8, 0, 0), spine=(-6, 0, 0), pz=-.375),
  'cungkil': dict(shL=(-86, 24, 0), shR=(-86, -24, 0), elL=(-20, 0, -30), elR=(-20, 0, 30), spine=(10, 0, 0), hipL=(-24, 0, 0), knL=(24, 0, 0), hipR=(16, 0, 0), knR=(10, 0, 0), pz=-.01), 'pencet': dict(shR=(24, -119, 0), elR=(0, 0, 0), shL=(8, 38, 0), elL=(-10, -88, 0), neck=(0, 4, 0)), 'pencet0': dict(shR=(0, -70, 0), elR=(-50, 0, 0), shL=(8, 38, 0), elL=(-10, -88, 0)),
- 'naikA': dict(shL=(4, 22, 0), elL=(-10, 0, 0), shR=(-40, -10, 0), elR=(-40, 0, 0), hipL=(-62, 0, 0), knL=(70, 0, 0), hipR=(6, 0, 0), spine=(12, 0, 0)), 'naikB': dict(shL=(4, 22, 0), elL=(-10, 0, 0), shR=(10, -10, 0), elR=(-40, 0, 0), hipR=(-62, 0, 0), knR=(70, 0, 0), hipL=(6, 0, 0), spine=(12, 0, 0)),
+ 'naikA': dict(shL=(4, 22, 0), elL=(-10, 0, 0), shR=(-40, -10, 0), elR=(-40, 0, 0), hipL=(-40, 0, 0), knL=(46, 0, 0), hipR=(6, 0, 0), spine=(12, 0, 0)), 'naikB': dict(shL=(4, 22, 0), elL=(-10, 0, 0), shR=(10, -10, 0), elR=(-40, 0, 0), hipR=(-40, 0, 0), knR=(46, 0, 0), hipL=(6, 0, 0), spine=(12, 0, 0)),
  'angkatkapak': dict(shR=(-30, -140, 0), elR=(-30, 0, 0), shL=(8, 38, 0), elL=(-10, -88, 0), spine=(-3, 0, 0)), 'kapakA': dict(shR=(-58, -142, 0), elR=(-14, 0, 0), shL=(-20, 40, 0), elL=(-30, 0, 0), spine=(0, 0, 0)), 'kapakB': dict(shR=(17, -148.6, 0), elR=(0, 0, 0), shL=(-20, 40, 0), elL=(-30, 0, 0), spine=(0, 0, 0)), 'pamerO': dict(shL=(-20, 100, 0), shR=(-20, -100, 0), elL=(-30, 0, 0), elR=(-30, 0, 0), spine=(-6, 0, 0)), 'satujari': dict(shR=(-120, -24, 0), elR=(-52, 0, 0), shL=(8, 38, 0), elL=(-10, -88, 0), neck=(0, 5, 0)),
 })
 def genggam(root, head, tL, tR, dasar):
@@ -390,6 +390,23 @@ def genggam(root, head, tL, tR, dasar):
 WR = (.945, .905); WH = -52
 def tali2(z): return (XB, PYY, z)
 POS['tarikA'] = genggam((*WR, 0), WH, tali2(.72), tali2(.86), dict(hipL=(-8, 0, 0), knL=(10, 0, 0), spine=(-2, 0, 0))); POS['tarikB'] = genggam((*WR, 0), WH, tali2(.52), tali2(.65), dict(spine=(9, 0, 0), hipL=(-30, 0, 0), hipR=(-30, 0, 0), knL=(54, 0, 0), knR=(54, 0, 0), pz=-.05))
+def genggam2(root, head, tL, tR, dasar):                                  # kayak genggam, tapi siku dihukum kalau masuk badan
+    P_ = dict(dasar); B_ = Matrix.Translation((root[0], root[1], root[2] + .47 + P_.get('pz', 0) + .03)) @ Matrix.Rotation(R(head), 4, 'Z') @ Euler(tuple(R(v) for v in P_['spine'])).to_matrix().to_4x4()
+    for k, s_, tg in (('L', -1, Vector(tL)), ('R', 1, Vector(tR))):
+        rnd = random.Random(5); S0 = Matrix.Translation((s_ * .165, 0, .30)); tl = B_.inverted() @ tg
+        def gal(q):
+            A_ = S0 @ Euler((R(q[0]), R(q[1]), 0)).to_matrix().to_4x4() @ Matrix.Translation((0, 0, -.16)); el = A_.translation; M_ = A_ @ Euler((R(q[2]), 0, R(q[3]))).to_matrix().to_4x4()
+            h_ = M_ @ Vector((0, -.01, -.19)); m_ = (el + h_) / 2
+            return (h_ - tl).length + max(0, .17 - s_ * el.x) + max(0, .150 + m_.y) + .00005 * (abs(q[1]) + abs(q[3])) + (1 if q[2] > 0 or q[2] < -125 or abs(q[1]) > 60 or abs(q[3]) > 80 else 0)
+        best = [-60, s_ * -15, -50, 0]; e = gal(best); st = 40
+        for i in range(6000):
+            c = [v + rnd.gauss(0, st) for v in best]; g_ = gal(c)
+            if g_ < e: best, e = c, g_
+            if i % 500 == 499: st *= .6
+        P_['sh' + k] = (best[0], best[1], 0); P_['el' + k] = (best[2], 0, best[3]); print('genggam2', k, 'sisa', round(e, 3), 'jarak tangan', round(((S0 @ Euler((R(best[0]), R(best[1]), 0)).to_matrix().to_4x4() @ Matrix.Translation((0, 0, -.16)) @ Euler((R(best[2]), 0, R(best[3]))).to_matrix().to_4x4() @ Vector((0, -.01, -.19))) - tl).length, 3), [round(v) for v in best])
+    return P_
+WR2 = (.905, .876); WH2 = -52
+POS['tarikC'] = genggam2((*WR2, 0), WH2, tali2(.72), tali2(.83), dict(hipL=(-8, 0, 0), knL=(10, 0, 0), spine=(-7, 0, 0), neck=(-3, 0, 0))); POS['tarikD'] = genggam2((*WR2, 0), WH2, tali2(.60), tali2(.71), dict(spine=(-11, 0, 0), neck=(1, 0, 0), hipL=(-26, 0, 0), hipR=(-26, 0, 0), knL=(46, 0, 0), knR=(46, 0, 0), pz=-.045))
 for n_, l_ in (('gelantA', dict(hipL=(-40, 0, 0), knL=(50, 0, 0), hipR=(18, 0, 0), knR=(20, 0, 0))), ('gelantB', dict(hipR=(-40, 0, 0), knR=(50, 0, 0), hipL=(18, 0, 0), knL=(20, 0, 0)))): POS[n_] = dict({k: v for k, v in POS['tarikA'].items() if k[:2] in ('sh', 'el')}, **l_)
 def bolak(f, a, b, p, q, d=.3):
     t = a; k = 0
@@ -397,8 +414,8 @@ def bolak(f, a, b, p, q, d=.3):
 ZL = .016; ZC = .016
 # --- S01
 EM.cut(0, 'diri', AWAY); OT.cut(0, 'diri', AWAY)
-cut(0, 'tarikA', WR, WH, 0); eye(0, 'buka'); bolak(raw, 0, T_KTR - .1, 'tarikA', 'tarikB', .42); _lp[0] = 'tarikA'
-cut(T_K2, 'tarikB', WR, WH, 0); eye(T_K2, 'senang'); go(W('S01', 'udah'), 'tarikA', .5)
+cut(0, 'tarikC', WR2, WH2, 0); eye(0, 'buka'); bolak(raw, 0, T_KTR - .1, 'tarikC', 'tarikD', .42); _lp[0] = 'tarikC'
+cut(T_K2, 'tarikD', WR2, WH2, 0); eye(T_K2, 'senang'); go(W('S01', 'udah'), 'tarikC', .5)
 # --- S02
 cut(S['S02'], 'pinggang', (.88, 1.02), -20, 0); eye(S['S02'], 'buka'); go(W('S02', 'ikut'), 'kaget', .2); eye(W('S02', 'ikut'), 'kaget'); EM.cut(S['S02'], 'bawaan', (XA, PYY), 10, .085); EM.muka(S['S02'], 'senang', 'lebar'); EM.go(W('S02', 'minta'), dict(POS['dadah1'], shL=(4, 22, 0)), .25)
 cut(T_TGN, 'gelantA', WR, WH, .34); eye(T_TGN, 'kaget'); bolak(raw, T_TGN, S['S03'] - .1, 'gelantA', 'gelantB', .24); _lp[0] = 'gelantA'; mouth(T_TGN, S['S03'], 'o'); EM.cut(T_TGN, 'bawaan', (XA, PYY), 18, .085); EM.muka(T_TGN, 'kiri', 'o'); EM.head([(T_TGN, (0, 0, 0)), (T_TGN + .3, (-4, 0, 16)), (S['S03'] - .1, (-4, 0, 16))]); EM.head([(S['S03'], (0, 0, 0))])
