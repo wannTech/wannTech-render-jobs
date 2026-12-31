@@ -40,3 +40,4 @@ Percobaan 4 DIIZININ Wann (31 Des 2026, balas "iya").
 Parah: (1) 0,0-1,7 dan 2,6-4,2 lengan Wann putus dari lengan baju dan tali nembus muka pas narik; (2) 76,7-78,6 (dan kecil di 79,9-80,8) lutut Emak nembus rok. Masalah lama semua beres, sambungan frame lama/baru mulus.
 Udah dibenerin di scene/video.py (pose tarikC/tarikD, naikA/naikB) dan dicek di pratinjau gratis Cycles. Belum dirender asli, belum dinilai QC. pakai.txt diperbarui: cuma 196 frame yang perlu dirender (1-51, 78-126, 2301-2359, 2393-2429).
 BERHENTI (QC nolak 2x), nunggu keputusan Wann. Sisa budget $0,098 = `"jam":0.44,"harga":0.22` (maks $0,0968), waktunya mepet kalau mesinnya lambat.
+Render 196 frame DIIZININ Wann (31 Des 2026, balas "boleh"), batas tetap $1.
