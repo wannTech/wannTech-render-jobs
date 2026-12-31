@@ -1,4 +1,6 @@
-20:28:24 mulai sampel kembang-api
-NVIDIA RTX A4000
-20:32:19 siap
-20:34:51 SELESAI sampel
+20:46:20 mulai penuh kembang-api
+NVIDIA GeForce RTX 3090
+20:50:06 siap
+20:55:07 macet di 0/2601, ulang
+21:00:20 macet di 0/2601, ulang
+21:00:23 GAGAL cuma 0/2601 frame
