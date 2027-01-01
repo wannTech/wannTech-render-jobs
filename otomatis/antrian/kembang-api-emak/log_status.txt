@@ -1,0 +1,6 @@
+01:00:17 mulai penuh kembang-api-emak
+NVIDIA RTX A4500
+01:04:12 siap
+01:55:04 render beres 2583 frame
+FINAL 2583 frame, harusnya 2583
+01:56:26 SELESAI penuh
