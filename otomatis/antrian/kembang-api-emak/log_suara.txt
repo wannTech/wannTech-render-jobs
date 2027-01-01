@@ -1,5 +1,5 @@
-dur 95.97 words 198 interpolated 19 snapped 74 pauses>=0.10: 79 min word dur 0.04
-diff: [['dalemnya', 'dalamnya'], ['jadi gumpalan', 'aja digumpalan'], ['hatinya', 'hati nya'], ['stronsium', 'strontium'], ['dalemnya', 'dalamnya'], ['rt ngitung tiga dua satu', 'erting hitung   '], ['keliatan', 'kelihatan'], ['nggak', 'gak'], ['gini', 'ini'], ['katamono', 'kata mono'], ['semalem', 'semalam'], ['rame', 'ramai'], ['sepi', 'sopi'], ['komentar', 'komen']]
-words that span a pause >= 0.12 s (should be none): [('kecepetan', 45.9)]
-sentences: [('S01', 0.0, 6.11), ('S02', 6.28, 8.93), ('S03', 9.4, 12.58), ('S04', 13.05, 16.28), ('S05', 16.71, 19.17), ('S06', 19.94, 24.26), ('S07', 24.55, 28.26), ('S08', 28.8, 33.93), ('S09', 34.58, 37.91), ('S10', 38.53, 43.7), ('S11', 44.39, 48.06), ('S12', 48.71, 52.52), ('S13', 53.15, 57.03), ('S14', 57.75, 59.41), ('S15', 59.92, 64.78), ('S16', 65.45, 68.05), ('S17', 68.52, 72.16), ('S18', 72.74, 78.58), ('S19', 79.26, 82.38), ('S20', 82.93, 86.85), ('S21', 87.43, 91.67), ('S22', 92.13, 95.97)]
-cocok 90%, kata lebih 2, durasi 95.97 dtk, tempo 2.06 kata/dtk
+dur 83.63 words 197 interpolated 16 snapped 57 pauses>=0.10: 62 min word dur 0.04
+diff: [['manyun', 'emanyun'], ['stronsium', 'strontium'], ['dalemnya', 'dalamnya'], ['rt ngitung tiga dua satu', 'erteng hitung   '], ['keliatan', 'kelihatan'], ['nggak', 'gak'], ['madep', 'madaf'], ['nggak', 'gak'], ['katamono selamat', 'kata mono selama'], ['semalem', 'semalam'], ['rame', 'ramai']]
+words that span a pause >= 0.12 s (should be none): []
+sentences: [('S01', 0.0, 5.37), ('S02', 5.68, 8.03), ('S03', 8.37, 10.96), ('S04', 11.35, 13.79), ('S05', 14.28, 16.8), ('S06', 17.19, 20.68), ('S07', 21.08, 24.78), ('S08', 25.11, 29.37), ('S09', 29.99, 32.77), ('S10', 33.15, 38.07), ('S11', 38.59, 41.36), ('S12', 41.83, 45.46), ('S13', 45.99, 49.15), ('S14', 49.71, 51.65), ('S15', 52.16, 56.34), ('S16', 56.87, 59.24), ('S17', 59.39, 62.72), ('S18', 62.98, 67.79), ('S19', 68.04, 71.38), ('S20', 71.84, 75.83), ('S21', 76.3, 79.85), ('S22', 80.17, 83.6)]
+cocok 92%, kata lebih 1, durasi 83.63 dtk, tempo 2.36 kata/dtk
