@@ -24,7 +24,7 @@ M_jjk = mat_nyala('jejak', (1, .66, .22), 1.5, .85)
 for _s in list(S): S[_s] -= .05
 S['S01'] = 0.0
 T_TRS = W('S01', 'terus', 1, .16); T_MLU = W('S01', 'malu', 1, .14); T_EMN = W('S02', 'emak', 1, .14); T_BLH = W('S03', 'bolanya', 1, .12); T_DBL = W('S03', 'dibelah'); T_NMA = W('S04', 'namanya', 1, .1); T_NTI = W('S05', 'nanti'); T_TTK = W('S05', 'titik', 1, .12); T_PS6 = W('S06', 'pas', 1, .14); T_BTR = W('S07', 'butirannya'); T_ATS = W('S07', 'di', 1, .14); T_PC8 = W('S08', 'pecah', 1, .02); T_SMN = W('S08', 'semuanya', 1, .12); T_HTN = W('S08', 'hatinya', 1, .14); T_EMK = W('S09', 'emak', 1, .14)
-T_STR = W('S10', 'stronsium', 1, .12); T_MR = W('S10', 'merah'); T_TMB = W('S10', 'tembaga', 1, .12); T_BR = W('S10', 'biru'); T_P11 = W('S11', 'pecah', 1, .0); T_BRU = W('S11', 'baru', 1, .12); T_SBU = W('S12', 'sumbu', 1, .1); T_NIK = W('S12', 'naik', 1, .16); T_P12 = W('S12', 'pecah', 1, .02); T_TG = W('S13', 'tiga'); T_DU = W('S13', 'dua'); T_ST = W('S13', 'satu', 1, .10); T_KOK = W('S14', 'kok', 1, .06); T_GPG = W('S15', 'gepeng'); T_KBT = W('S15', 'kebetulan', 1, .14); T_BIR = W('S17', 'biar', 1, .14); T_BBR = W('S17', 'beberapa', 1, .0) + .10
+T_STR = W('S10', 'stronsium', 1, .12); T_MR = W('S10', 'merah'); T_TMB = W('S10', 'tembaga', 1, .12); T_BR = W('S10', 'biru'); T_P11 = W('S11', 'pecah', 1, .0); T_BRU = W('S11', 'baru', 1, .12); T_SBU = W('S12', 'sumbu', 1, .1); T_NIK = W('S12', 'naik', 1, .16); T_P12 = W('S12', 'pecah', 1, .02); T_TG = W('S13', 'tiga'); T_DU = W('S13', 'dua'); T_ST = W('S13', 'satu', 1, .10); T_KOK = W('S14', 'cuma', 1, .06); T_GPG = W('S15', 'gepeng'); T_KBT = W('S15', 'kebetulan', 1, .14); T_BIR = W('S17', 'biar', 1, .14); T_BBR = W('S17', 'beberapa', 1, .0) + .10
 T_DUR = W('S18', 'duar', 1, .02); T_HT = W('S18', 'hati', 1, .12); T_E18 = W('S18', 'emak', 1, .14); T_INI = W('S19', 'ini', 1, .14); T_KLU = W('S20', 'kalau', 1, .1); T_PCI = W('S20', 'peci'); T_BSA = W('S20', 'bisa', 1, .12); T_SKR = W('S21', 'selamat', 1, .14); T_TLS = W('S22', 'tulis', 1, .1)
 FT = [i * F1 for i in range(int(END * FPS) + 2)]
 def eas(t, a, b, u, v): return u + (v - u) * sm((t - a) / (b - a))
@@ -40,7 +40,7 @@ for f, x, y, r_, s in (('CommonTree_1', -5.2, 4.1, 1, .8), ('CommonTree_3', -8.6
 random.seed(12)
 for i in range(40): nat(random.choice(('Grass_Common_Short', 'Grass_Common_Short', 'Clover_1', 'Flower_3_Group')), (random.choice((-1, 1)) * random.uniform(2.9, 7.5), random.uniform(-1.0, 4.3), 0), random.uniform(0, 6), random.uniform(.25, .42))
 def lathepot(x, y, s=1.0, m=M_gen): lathe('LR_pot', [(.001, 0), (.10 * s, 0), (.15 * s, .22 * s), (.17 * s, .22 * s), (.17 * s, .26 * s), (.13 * s, .26 * s), (.12 * s, .20 * s), (.001, .20 * s)], m, None, (x, y, 0), 24); nat('Bush_Common_Flowers', (x, y, .2 * s), x, .16 * s)
-lathepot(-3.15, .75); lathepot(-3.55, 1.05, 1.2, M_bir); lathepot(2.75, .9, 1.1)
+lathepot(-3.15, .75); lathepot(-3.55, 1.05, 1.2, M_bir); lathepot(4.9, 1.9, 1.1)
 for i in range(8): rbox('LR_pg', (.16, .05, .85), (-6.4 + i * .30, .1, .42), M_pth, None, .02)
 rbox('LR_ph', (2.3, .04, .08), (-5.35, .13, .60), M_pth, None, .01)
 for x in (-7.5, -1.5, 4.5, 10.5): cyl('LR_tg', (x, 7.1, 0), .07, 5.4, M_btn, seg=12); rbox('LR_tgp', (.9, .06, .06), (x, 7.1, 5.1), M_kyt, None, .01)
@@ -97,13 +97,13 @@ KIL = sphere('KIL', (0, -.06, 0), .20, WRN['kunyit'][0], sy=.4, seg=28, parent=B
 bs = bsdf_of(M_bt2)
 for nm_ in ('Base Color', 'Emission Color'): kin(bs.inputs[nm_], [(0, (.95, .93, .86, 1)), (T_MR - .05, (.95, .93, .86, 1)), (T_MR + .15, (.95, .03, .06, 1)), (T_TMB - .02, (.95, .03, .06, 1)), (T_TMB, (.95, .93, .86, 1)), (T_BR - .05, (.95, .93, .86, 1)), (T_BR + .15, (.05, .22, .95, 1)), (S['S11'] - .02, (.05, .22, .95, 1)), (S['S11'], (.95, .03, .06, 1))])
 def toples(x, nama, c, a, b):
-    g = empty('TPL', (x, -.27, .65), TB); m = new_mat('bubuk' + nama, c, .8, emit=.12); lathe('TP_a', [(.001, 0), (.105, 0), (.110, .02), (.110, .20), (.001, .20)], m, g, seg=32); lathe('TP_b', [(.095, .20), (.112, .21), (.112, .26), (.001, .26)], M_kay, g, seg=32); rbox('TP_c', (.215, .012, .075), (0, -.112, .10), M_pth, g, .004); tx(nama, .040, M_ink2, g, (0, -.120, .098)); popin(g, a, b)
-toples(-.45, 'STRONSIUM', (.90, .05, .08), T_STR + .02, T_TMB); toples(.43, 'TEMBAGA', (.05, .25, .90), T_TMB + .02, S['S11'])
+    g = empty('TPL', (x, -.27, .65), TB); m = new_mat('bubuk' + nama, c, .8, emit=.12); lathe('TP_a', [(.001, 0), (.105, 0), (.110, .02), (.110, .20), (.001, .20)], m, g, seg=32); lathe('TP_b', [(.095, .20), (.112, .21), (.112, .26), (.001, .26)], M_kay, g, seg=32); rbox('TP_c', (.172, .012, .062), (0, -.112, .10), M_pth, g, .004); tx(nama, .030, M_ink2, g, (0, -.120, .098)); popin(g, a, b)
+toples(-.42, 'STRONSIUM', (.90, .05, .08), T_STR + .02, T_TMB); toples(.43, 'TEMBAGA', (.05, .25, .90), T_TMB + .02, S['S11'])
 # sumbu tunda (S12)
-SMB = empty('SMB', (0, 0, 0), BO); SP_ = [(.04 * math.sin(k * .9), -.05, -.52 + k * .045) for k in range(10)]; tube('SM_a', SP_, .022, M_hjn if 0 else M_kun, SMB); spans(SMB, [(S['S12'], T_NIK)]); API = sphere('API', SP_[0], .050, M_brs, seg=18, parent=BO); APH = sphere('APH', SP_[0], .10, WRN['emas'][1], seg=18, parent=BO)
+SMB = empty('SMB', (0, 0, 0), BO); SP_ = [(.04 * math.sin(k * .9), -.05, -.52 + k * .045) for k in range(10)]; tube('SM_a', SP_, .013, M_hjn if 0 else M_kun, SMB); spans(SMB, [(S['S12'], T_NIK)]); API = sphere('API', SP_[0], .036, M_brs, seg=18, parent=BO); APH = sphere('APH', SP_[0], .10, WRN['emas'][1], seg=18, parent=BO)
 for q in (API, APH): [key(q, 'location', T_SBU - .25 + k * (T_NIK - .15 - T_SBU + .25) / 9, p, ip='LINEAR') for k, p in enumerate(SP_)]; spans(q, [(T_SBU - .25, T_NIK)])
 # butir tunggal di tangan (S05)
-BTT = empty('BTT', (.03, -.96, 1.02)); BT1 = sphere('BT1', (0, 0, 0), .080, M_btr, seg=28, parent=BTT); spans(BT1, [(S['S05'], T_NTI)]); q = sphere('BT2', (0, 0, 0), .080, WRN['putih'][0], seg=28, parent=BTT); spans(q, [(T_NTI, T_TTK)]); q = sphere('BT3', (0, 0, 0), .115, WRN['putih'][1], seg=28, parent=BTT); popin(q, T_NTI, T_TTK)
+BTT = empty('BTT', (.06, -.96, 1.02)); BT1 = sphere('BT1', (0, 0, 0), .080, M_btr, seg=28, parent=BTT); spans(BT1, [(S['S05'], T_NTI)]); q = sphere('BT2', (0, 0, 0), .080, WRN['putih'][0], seg=28, parent=BTT); spans(q, [(T_NTI, T_TTK)]); q = sphere('BT3', (0, 0, 0), .098, WRN['putih'][1], seg=28, parent=BTT); popin(q, T_NTI, T_TTK)
 # piring hati (S15)
 PRG = empty('PIRING', (.27, -.72, 1.12)); PRP = empty('PIRINGP', (0, 0, 0), PRG); cylY('PI_a', (0, 0, 0), .40, .022, M_kay, PRP, 56); [sphere('PI_h', (v.x * .29, s_ * .022, v.z * .29), .030, WRN['merah'][0], seg=16, parent=PRP) for v in HT for s_ in (-1, 1)]; cyl('PI_t', (0, 0, -1.11), .022, .73, M_kay, seg=12, parent=PRG); cyl('PI_d', (0, 0, -1.12), .15, .03, M_kyt, seg=28, parent=PRG); mv(PRP, 'rotation_euler', [(0, (0, 0, 0)), (T_GPG - .1, (0, 0, R(-8))), (T_KBT - .25, (0, 0, R(90))), (S['S16'], (0, 0, R(90)))]); spans(PRG, [(S['S15'], S['S16'])])
 # angka hitung mundur
@@ -120,14 +120,14 @@ def _bintang(r_=.19):
 KB = {}
 for k, (a, b) in WRN.items(): m = _bintang(); m.materials.append(a); m.materials.append(b); m.materials.append(EKR[k]); KB[k] = m
 SKY = []
-def ledak(t0, C, pts, R_, w, life=1.7, g=1.3, s=1.0, v=4.2):
+def ledak(t0, C, pts, R_, w, life=1.7, g=1.3, s=1.0, v=4.2, ek=6):
     C = Vector(C); us = [0, .05, .11, .19, .3, .45, .65, .9, 1.2]; us = [u for u in us if u < life * .7] + [life * .74, life * .88, life]
     for p in pts:
         o = bpy.data.objects.new('KB', KB[w]); col.objects.link(o); o.visible_shadow = False; SKY.append(o); L_ = p.length
         if L_ > 1e-4: o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = p.to_track_quat('Z', 'Y')
         ts = [max(0, t0 - F1)] + [t0 + u for u in us]; f = lambda u: 1 - math.exp(-v * u)
         ls = [tuple(C)] + [tuple(C + p * R_ * f(u) - Vector((0, 0, g * u * u))) for u in us]; ss = [(0, 0, 0)]
-        for u in us: q = s * (1.25 if u < .2 else 1.0) * (1 if u < life * .74 else max(0, (life - u) / (life * .26))); e_ = 1 + 6 * math.exp(-5 * u) * min(1, L_ * 1.2); ss.append((q, q, q * e_))
+        for u in us: q = s * (1.25 if u < .2 else 1.0) * (1 if u < life * .74 else max(0, (life - u) / (life * .26))); e_ = (1 if ek > 2 else .65) + ek * math.exp(-5 * u) * min(1, L_ * 1.2); ss.append((q, q, q * e_))
         if t0 < F1: ts[0] = -F1
         bake(o, 'location', ts, ls); bake(o, 'scale', ts, ss)
 def acak3(n, r0=.2, r1=1, sd=1): rr = random.Random(sd); out = []; [out.append(Vector((rr.gauss(0, 1), rr.gauss(0, 1), rr.gauss(0, 1))).normalized() * rr.uniform(r0, r1)) for _ in range(n)]; return out
@@ -169,7 +169,7 @@ kilat(T_BIR + .1, (1, .55, .6), 420, 1.4)
 ledak(T_DUR, CT, HR, 9.2, 'merah', T_E18 - T_DUR + .4, .10, 1.55, 3.4); ledak(T_DUR + .05, CT, rata(hati(200), 26), 5.6, 'merah', T_E18 - T_DUR + .3, .08, 1.2, 3.4); kilat(T_DUR, (1, .22, .28), 760, 3.4); ledak(T_E18 + .05, (0, 30, 15), HR, 6.0, 'merah', S['S19'] - T_E18, .2, 1.2, 5); kilat(T_E18, (1, .28, .36), 460, 2.4)
 # S20: peci
 PCI = [Vector((x, 0, z)) for x, z in [(-.95 + 1.9 * k / 11, -.45) for k in range(12)] + [(-.80 + 1.6 * k / 10, .55) for k in range(11)] + [(-.95 + .15 * k / 5, -.45 + k * .2) for k in range(1, 5)] + [(.95 - .15 * k / 5, -.45 + k * .2) for k in range(1, 5)] + [(-.92 + 1.84 * k / 10, -.22) for k in range(11)]]
-ledak(T_BSA + .05, (0, 30, 19), PCI, 6.4, 'hijau', S['S21'] - T_BSA + .1, .2, 1.15, 6); kilat(T_BSA + .05, (.35, 1, .45), 420, 1.0)
+ledak(T_BSA + .05, (0, 30, 19), PCI, 6.4, 'hijau', S['S21'] - T_BSA + .1, .2, 1.25, 6, .6); kilat(T_BSA + .05, (.35, 1, .45), 420, 1.0)
 # S21-S22: pesta
 BTN = rata([Vector((q_ * math.sin(a), 0, q_ * math.cos(a))) for k in range(10) for a, q_ in ((math.pi * k / 5, 1.05 if k % 2 == 0 else .45),)], 30)
 SNY = [Vector((math.sin(a), 0, math.cos(a))) for a in (2 * math.pi * k / 24 for k in range(24))] + [Vector((s_ * .36, 0, .32)) for s_ in (-1, 1)] + [Vector((.58 * math.sin(a), 0, -.58 * math.cos(a))) for a in (math.pi * (-.33 + .66 * k / 8) for k in range(9))]
@@ -260,7 +260,7 @@ for s_ in (-1, 1):
 # S19
 pergi(e_, S['S19']); w_(S['S19'], 0, 'stop', (.0, -.45), 0, 0, 'buka'); w_(T_INI, 0, 'tunjuk', (1.55, 1.55), 30, 0, 'buka')
 # S20
-w_(S['S20'], 0, 'heran', (-.38, -.40), 6, 0, 'buka'); r_(S['S20'], 0, 'diri', (.34, -.42), -14, 0, 'buka', 'senyum'); RT.go(W('S20', 'nyolek'), 'senggol', .18); headk([(W('S20', 'nyolek') + .1, (0, 0, 0)), (W('S20', 'nyolek') + .35, (0, 0, 24)), (T_BSA - .1, (0, 0, 24)), (T_BSA, (0, 0, 0))]); omong(RT, T_KLU + .1, E['S20']); RT.go(T_KLU + .2, 'jelasin', .25); w_(T_BSA, 0, 'heran', (-.80, -.35), 160, 0, 'kaget'); e_(T_BSA, 0, 'pinggang', (.05, -.30), 180, 0, 'kaget', 'o'); r_(T_BSA, 0, 'pamer', (.86, -.30), -12, 0, 'senang', 'lebar')
+w_(S['S20'], 0, 'heran', (-.38, -.40), 6, 0, 'buka'); r_(S['S20'], 0, 'diri', (.27, -.42), -12, 0, 'buka', 'senyum'); RT.go(W('S20', 'nyolek'), 'senggol', .18); headk([(W('S20', 'nyolek') + .1, (0, 0, 0)), (W('S20', 'nyolek') + .35, (0, 0, 24)), (T_BSA - .1, (0, 0, 24)), (T_BSA, (0, 0, 0))]); omong(RT, T_KLU + .1, E['S20']); RT.go(T_KLU + .2, 'jelasin', .25); w_(T_BSA, 0, 'heran', (-.80, -.35), 160, 0, 'kaget'); e_(T_BSA, 0, 'pinggang', (.05, -.30), 180, 0, 'kaget', 'o'); r_(T_BSA, 0, 'pamer', (.86, -.30), -12, 0, 'senang', 'lebar')
 # S21-S22
 for t in (S['S21'],): w_(t, 0, 'sorak', (-.80, -.35), 12, 0, 'senang'); e_(t, 0, 'jogetA', (.05, -.30), 0, 0, 'senang', 'lebar'); r_(t, 0, 'sorak', (.86, -.30), -14, 0, 'senang', 'lebar')
 bolak(EM.raw, S['S21'] + .1, T_SKR - .05, 'jogetA', 'jogetB', .28); EM.l = 'jogetA'; w_(T_SKR, 0, 'jelasin', (-.42, -.45), 6, 0, 'senang'); e_(T_SKR, 0, 'leleh', (.40, -.36), -10, 0, 'senang', 'senyum'); pergi(r_, T_SKR)
@@ -281,7 +281,7 @@ def LGT(t0, t1, c=(0, -6.6, 1.0), u=15, c2=None, u2=None):               # lebar
     c2 = c2 or (c[0], c[1] + .35, c[2]); u2 = u if u2 is None else u2; g = lambda c_, a: (0, c_[1] + 10 * math.cos(R(a)), c_[2] + 10 * math.sin(R(a))); SH(t0, t1, c, g(c, u), c2, g(c2, u2))
 LGT(0, T_TRS, (0, -6.6, 1.0), 14.5); SH(T_TRS, T_MLU, (0, -2, 3), (0, 30, 17.4), (0, 0, 3.4), (0, 30, 17.8)); SH(T_MLU, S['S02'], (.03, -2.95, 1.25), (.02, -.35, 1.0), (.03, -2.7, 1.25), (.02, -.35, 1.02), 5.6)
 SH(S['S02'], T_EMN, (.0, -2.5, 1.15), (.0, -.4, 1.0), (.0, -2.3, 1.15), (.0, -.4, 1.02), 5.6); SH(T_EMN, S['S03'], (.0, -2.1, 1.25), (.0, -.4, 1.08), (.0, -1.9, 1.25), (.0, -.4, 1.10), 5.6)
-SH(S['S03'], T_BLH, (.05, -2.9, 1.25), (-.30, -.4, 1.04), (.0, -2.7, 1.25), (-.28, -.4, 1.05), 8); SH(T_BLH, S['S04'], (.0, -4.5, 1.45), (.0, -.4, 1.0), (.0, -4.2, 1.45), (.0, -.4, 1.06), 8)
+SH(S['S03'], T_BLH, (.05, -2.9, 1.25), (-.30, -.4, 1.04), (.0, -2.7, 1.25), (-.28, -.4, 1.05), 8); SH(T_BLH, S['S04'], (.0, -5.0, 1.45), (.0, -.4, 1.0), (.0, -4.75, 1.45), (.0, -.4, 1.06), 8)
 SH(S['S04'], T_NMA, (.05, -2.0, 1.22), (.0, -.5, 1.08), (.03, -1.75, 1.18), (.0, -.5, 1.09), 11); SH(T_NMA, S['S05'], (-.12, -1.30, 1.16), (-.10, -.5, 1.12), (-.10, -1.22, 1.15), (-.09, -.5, 1.12), 11)
 SH(S['S05'], T_TTK, (.0, -2.55, 1.18), (-.10, -.6, 1.02), (.0, -2.3, 1.18), (-.08, -.6, 1.04), 5.6); LGT(T_TTK, S['S06'], (0, -6.4, 1.0), 15)
 SH(S['S06'], T_PS6, (.0, -2.25, 1.25), (.0, -.5, 1.07), (.0, -1.95, 1.22), (.0, -.5, 1.07), 11); LGT(T_PS6, S['S07'], (0, -6.6, 1.0), 15)
