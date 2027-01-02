@@ -23,7 +23,8 @@
     "toilet pesawat",
     "lift",
     "rumah ngapung (amfibi)",
-    "kembang api bentuk hati"
+    "kembang api bentuk hati",
+    "kolam ombak"
   ],
   "ditolak": [
     "kaca",
@@ -80,6 +81,16 @@
       "view": 331000,
       "umur_hari": 3,
       "catatan": "dicatat 28 Des 2026, bukti baru 1 video; belum dinilai"
+    },
+    {
+      "topik": "rel kereta kok dikasih batu",
+      "nilai": 70,
+      "catatan": "2 Jan 2027, bukti view belum ada"
+    },
+    {
+      "topik": "AC kok bisa dingin",
+      "nilai": 66,
+      "catatan": "2 Jan 2027, bukti view belum ada"
     }
   ],
   "lemah": [

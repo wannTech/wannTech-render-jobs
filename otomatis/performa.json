@@ -60,6 +60,16 @@
    "pertanyaan": "pengalaman (semalem rame apa sepi)",
    "uji": "topik musiman (Tahun Baru)",
    "view": []
+  },
+  {
+   "slug": "kolam-ombak",
+   "selesai": "2027-01-02",
+   "tayang": null,
+   "judul_cover": "Ombak kok bisa dimatiin?",
+   "pola": "coba-gagal + tujuan Emak (main ombak) + Pak RT kena batunya",
+   "pertanyaan": "pilih kubu (kolam ombak / seluncuran)",
+   "uji": "benda wisata yang lagi rame dikunjungi (libur Nataru)",
+   "view": []
   }
  ]
 }
