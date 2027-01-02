@@ -37,3 +37,16 @@ Umur video beda-beda dan tanggal tayangnya nggak kelihatan, jadi perbandingan in
 - Asisten kreator Facebook: topik Home & Garden biasanya 55% lebih banyak view dari topik lain di akun ini.
 - Pengikut baru 0 di keempat video, termasuk yang 2,3 jt: perlu dicek Wann.
 - Batas: cuma 4 video, umur beda, angka grafik dibaca kira-kira.
+
+## Bedah naskah dan gambar 4 video (2 Jan 2027)
+| | Buah naga | Durian | Lele | Toilet |
+|---|---|---|---|---|
+| Kata per detik | 2,37 | 2,56 | 2,28 | 2,37 |
+| Ganti gambar per menit | 37 | 42 | 35 | 38 |
+| Kejutan pertama | dtk 9 (ternyata kaktus) | dtk 44 (serbuk sari malam) | dtk 24 (napas tambahan) | dtk 55 (kotoran ikut terbang) |
+| Gambar | berubah total tiap 5-10 dtk, siang-malam 4x | pohon mirip dtk 7-37 | kolam sama, sudut mirip dtk 16-52 | ruang sama, Wann berdiri, 30 dtk pertama |
+
+- Tempo dan jumlah potongan hampir sama: BUKAN pembeda.
+- Buah naga: satu benda yang terus berubah (potong, rebah, tiang, ambruk, air mancur, bunga malam, buah merah, kebun lampu). Puncak paling cantik (Banyuwangi) ada di dtk 65-74, tepat sebelum penutup.
+- Detik pertama buah naga: tangan lagi motong. Toilet: Wann berdiri di sebelah kloset.
+- Kolam ombak (2 Jan) kena kelemahan yang sama: satu kolam, sudut mirip, banyak gambar jauh, kejutan dikit.

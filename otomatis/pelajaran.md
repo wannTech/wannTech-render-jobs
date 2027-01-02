@@ -17,7 +17,7 @@ Terakhir diperbarui: 2 Jan 2027. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada 
 | DUGAAN | Judul cover belum kelihatan nambah view | FB 2 Jan 2027: 3 video berjudul 3-6 rb, 3 video tanpa judul sebelumnya 6-7 rb. Video berjudul lebih baru, jadi belum adil |
 | DUGAAN | Yang bikin Facebook nyebarin: ditonton sampai 1 menit, disukai, dibagikan. Bukan jumlah komentar | 4 video sendiri: buah naga/durian/lele/toilet nonton 1 menit 39/33/29/16%, tanggapan 3,5/2,0/1,1/0,6%; komentar malah kebalik 0,03/0,07/0,11/0,16% |
 | DUGAAN | Penonton pergi pas "Selamat, kamu udah bikin...". Penutup + pertanyaan maksimal sekitar 5 detik | Retensi buah naga, durian, lele jatuh mulai detik 75an, padahal masih sisa 8-10 detik |
-| DUGAAN | Tiap 8-10 detik butuh fakta "hah, serius?"; bagian yang gampang ditebak bikin orang pergi | Lele turun di detik 5-11, durian di 21-29; buah naga (kaktus, mekar malam, lampu) paling rata |
+| DUGAAN | Tiap 8-10 detik butuh fakta "hah, serius?"; bagian yang gampang ditebak bikin orang pergi. Benda utamanya juga harus kelihatan berubah tiap 5-10 detik, jangan sudut dan latar yang sama terus (bedah di evaluasi.md) | Lele turun di detik 5-11, durian di 21-29; buah naga (kaktus, mekar malam, lampu) paling rata |
 
 ## Keputusan Wann
 - Jangan tanaman terus.
