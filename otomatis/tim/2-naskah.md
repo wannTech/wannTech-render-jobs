@@ -2,7 +2,7 @@
 **Nerima:** `riset.md`
 **Nyerahin:** `antrian/<slug>/draf.txt` + `judul.txt`
 
-Ikuti skill 3d-engineering-video bagian 1C (Narasi pro). Format tiap baris `S01|kalimat`, angka ditulis huruf, 180-230 kata.
+Baca `resep.md` dulu, itu yang menang. Lalu ikuti skill 3d-engineering-video bagian 1C (Narasi pro). Format tiap baris `S01|kalimat`, angka ditulis huruf, 180-230 kata.
 - Buka: "Kalau kamu ..., kamu udah punya ...". Lanjut 5-7 putaran "Tapi ..." lalu "Jadi, kamu ...".
 - Bahasa sehari-hari, satu ide per kalimat, maks sekitar 12 kata. Istilah baru disebut setelah dijelasin.
 - Masalah pertama harus kerasa di badan (capek, basah, rugi, malu), bukan cuma info.
@@ -16,4 +16,5 @@ Ikuti skill 3d-engineering-video bagian 1C (Narasi pro). Format tiap baris `S01|
 - Suara dibuat mesin: hindari singkatan, kata asing, dan kata yang susah diucapin.
 `judul.txt` = judul cover, tepat 2 baris, total 3-6 kata, diakhiri tanda tanya. Baris 2 = kata paling bikin penasaran (warna kuning). Jawabannya harus ada di naskah, tapi jangan dibocorin di judul.
 Jalankan `python3 otomatis/cek.py naskah <folder_job>` sampai LOLOS.
+Di `riset.md` tulis tabel `Kejutan:` nomor baris, perkiraan detik, dan faktanya. Jaraknya maks 10 detik, minimal 4.
 Simpan sebagai `draf.txt`, JANGAN `script.txt`. Yang boleh bikin `script.txt` cuma tim fakta.

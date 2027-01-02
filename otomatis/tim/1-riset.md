@@ -31,6 +31,9 @@ Tulis juga di `riset.md`:
 - `Pola:` coba-gagal (default) atau duel.
 - `Uji:` satu hal yang dites di video ini, beda dari video sebelumnya.
 
+Kalau `topik.json` punya `berikutnya` yang nggak kosong: pakai topik pertamanya, lewati pencarian kandidat, tetap cari fakta dan sumber. Setelah videonya jadi, hapus topik itu dari `berikutnya`. Topik di situ sudah disetujui Wann, jadi aturan variasi di bawah nggak berlaku.
+Kandidat lain dicek dulu: ada minimal 4 fakta "hah, serius?" yang ada sumbernya, dan bendanya bisa kelihatan berubah terus (lihat `resep.md`).
+
 Variasi: jangan ambil kategori yang sama dua kali berturut-turut (tanaman, hewan, bangunan, kendaraan, alat rumah, makanan, tubuh). Tanaman maks 1 dari 4 video.
 
 ## Channel yang dipantau

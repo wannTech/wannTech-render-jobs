@@ -9,6 +9,10 @@ Sampel: `render.json` = `{"mode":"sampel","detik":[1,5,9]}` (maks 24) lalu push.
 Mulai dari `bash otomatis/siapkan.sh <folder_job>` (menyalin kit + scene contoh). Scene contoh cuma buat dilihat cara nulisnya: ganti lokasi, benda, dan aksi sesuai topik.
 Sebelum push jalankan `python3 otomatis/cek.py scene <folder_job>` sampai LOLOS.
 
+## Rencana gambar (sebelum nulis scene)
+Ikuti `resep.md`. Tulis di `riset.md` tabel `Gambar:` tiap 5 detik: benda utamanya lagi kayak apa, latar, siang/malam, jauh/dekat. Dua baris berurutan yang kelihatan sama = ganti.
+Cek lagi pakai lembar pratinjau 1 gambar tiap 3 detik sebelum bayar sampel.
+
 ## Cover (setelah render penuh, gratis)
 Cover = gambar sampul terpisah. Jangan tempel judul di awal video: 2 detik pertama tetap hook.
 1. Unduh `<slug>-polos.mp4` (tanpa caption) dari Release `video-<slug>`. Jangan commit videonya.

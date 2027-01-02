@@ -15,6 +15,10 @@ if m == 'naskah':
     elif len(q[-1].split()) > 14: E.append('pertanyaan pemancing kepanjangan, maks 14 kata')
     if 'mau kita bongkar apa' in akhir: E.append('jangan pakai penutup lama')
     if sum(t.startswith('Tapi') for t in T) < 4: E.append('putaran "Tapi" kurang dari 4')
+    i = A.rfind('Selamat'); tu = len(A[i:].split()) if i >= 0 else 0
+    if i < 0: E.append('penutup "Selamat, kamu udah bikin ..." nggak ada')
+    elif tu > 14: E.append(f'penutup {tu} kata, maks 14 (sekitar 5 detik, lihat resep.md)')
+    if len(re.findall(r'\b(ternyata|soalnya|padahal|justru)\b', A, re.I)) < 3: W.append('kata ternyata/soalnya/padahal/justru kurang dari 3: cek kejutannya cukup (resep.md)')
     W += [f'{l[:3]} panjang ({len(t.split())} kata)' for l, t in zip(L, T) if len(t.split()) > 17]
     try: D = [x.strip() for x in open(J + '/judul.txt', encoding='utf8') if x.strip()]
     except FileNotFoundError: D = []

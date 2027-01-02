@@ -19,7 +19,7 @@ Sebelum mulai, cek `antrian/` paling baru: kalau ada job belum selesai, lanjutka
 Kalau satu tim gagal 2x: STOP dan lapor ke Wann tim mana, kenapa, dan butuh apa.
 
 ## Wajib tiap bikin video
-1. Baca `pelajaran.md` dan skill `3d-engineering-video` (kalau ada di sesi) sebelum mulai.
+1. Baca `pelajaran.md`, `resep.md`, dan skill `3d-engineering-video` (kalau ada di sesi) sebelum mulai.
 2. 1 video = 1 suara, lihat `tim/4-suara.md`.
 3. Render penuh cuma boleh jalan setelah sampelnya LOLOS di `qc.md`.
 4. Render gagal 2x: berhenti dan lapor ke Wann. Jangan coba ketiga kalinya tanpa izin.

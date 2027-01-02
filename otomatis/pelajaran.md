@@ -20,7 +20,8 @@ Terakhir diperbarui: 2 Jan 2027. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada 
 | DUGAAN | Tiap 8-10 detik butuh fakta "hah, serius?"; bagian yang gampang ditebak bikin orang pergi. Benda utamanya juga harus kelihatan berubah tiap 5-10 detik, jangan sudut dan latar yang sama terus (bedah di evaluasi.md) | Lele turun di detik 5-11, durian di 21-29; buah naga (kaktus, mekar malam, lampu) paling rata |
 
 ## Keputusan Wann
-- Jangan tanaman terus.
+- Jangan tanaman terus. Kecuali topik di `berikutnya` pada `topik.json`: kebun vanili disetujui 2 Jan 2027.
+- Resep di `resep.md` dipakai di semua video (2 Jan 2027).
 - Cover wajib ada di tiap video.
 - Alur dan narasi video sawah (AnatomiBenda) dan pompa air (HOWCOME) dia suka. Yang diambil polanya, bukan kalimat, tokoh, atau topiknya.
 

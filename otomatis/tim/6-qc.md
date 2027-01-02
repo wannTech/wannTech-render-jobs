@@ -3,6 +3,7 @@
 **Nyerahin:** `qc.md`: LOLOS atau TOLAK + alasan
 
 Tolak kalau: muka/badan rusak, objek tembus atau melayang, tulisan salah, lokasi nggak kebaca, klaim tanpa sumber, gambar nggak cocok sama kalimat.
+Tolak juga kalau melanggar `resep.md`: 3 detik pertama Wann cuma berdiri, latar atau sudut mirip lebih dari 10 detik, kejutan kurang dari 4 atau jaraknya lebih dari sekitar 10 detik, penutup lebih dari 5 detik. Ini dicek dari naskah dan pratinjau gratis, SEBELUM sampel berbayar.
 Maks 1 putaran perbaikan. Masih jelek = STOP, jangan render penuh, laporkan alasannya.
 `"tahap"` di `mode.json`: `cek_wann` = kirim sampel ke Wann dan tunggu oke; `otomatis` = lanjut sendiri.
 Sekarang `otomatis` (diputuskan Wann 26 Des 2026): Wann cuma nerima video jadi, jadi QC harus galak. Ragu = TOLAK.
