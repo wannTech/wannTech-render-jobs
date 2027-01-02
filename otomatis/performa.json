@@ -9,7 +9,17 @@
    "pola": "coba-gagal",
    "pertanyaan": "pilih kubu",
    "uji": null,
-   "view": []
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 5775,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
   },
   {
    "slug": "rumah-gempa",
@@ -19,7 +29,17 @@
    "pola": "coba-gagal + tokoh pembanding (Pak RT)",
    "pertanyaan": "pengalaman",
    "uji": "judul cover pertanyaan aneh + candaan sandal yang balik di penutup",
-   "view": []
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 6428,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
   },
   {
    "slug": "toilet-pesawat",
@@ -29,7 +49,17 @@
    "pola": "coba-gagal + tokoh bereaksi (Mbak pramugari)",
    "pertanyaan": "pilih kubu",
    "uji": "topik jijik-lucu + plesetan madu di penutup",
-   "view": []
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 3184,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
   },
   {
    "slug": "lift",
@@ -39,7 +69,17 @@
    "pola": "coba-gagal + tokoh bereaksi (Emak)",
    "pertanyaan": "pengalaman (berapa lama)",
    "uji": "judul dari rasa takut yang dijawab menenangkan",
-   "view": []
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 5375,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
   },
   {
    "slug": "rumah-ngapung",
@@ -70,6 +110,106 @@
    "pertanyaan": "pilih kubu (kolam ombak / seluncuran)",
    "uji": "benda wisata yang lagi rame dikunjungi (libur Nataru)",
    "view": []
+  },
+  {
+   "slug": "walet",
+   "selesai": null,
+   "tayang": null,
+   "judul_cover": null,
+   "pola": null,
+   "pertanyaan": null,
+   "uji": null,
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 6720,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
+  },
+  {
+   "slug": "lele",
+   "selesai": null,
+   "tayang": null,
+   "judul_cover": null,
+   "pola": null,
+   "pertanyaan": null,
+   "uji": null,
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 6965,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
+  },
+  {
+   "slug": "durian",
+   "selesai": null,
+   "tayang": null,
+   "judul_cover": null,
+   "pola": null,
+   "pertanyaan": null,
+   "uji": null,
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 30907,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
+  },
+  {
+   "slug": "buah-naga",
+   "selesai": null,
+   "tayang": null,
+   "judul_cover": null,
+   "pola": null,
+   "pertanyaan": null,
+   "uji": null,
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 2300000,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann (tampil 2,3jt)"
+    }
+   ]
+  },
+  {
+   "slug": "mie-instan",
+   "selesai": null,
+   "tayang": null,
+   "judul_cover": null,
+   "pola": null,
+   "pertanyaan": null,
+   "uji": null,
+   "view": [
+    {
+     "tanggal": "2027-01-02",
+     "platform": "facebook",
+     "view": 3323,
+     "komentar": null,
+     "share": null,
+     "umur_hari": null,
+     "sumber": "screenshot Wann"
+    }
+   ]
   }
  ]
 }

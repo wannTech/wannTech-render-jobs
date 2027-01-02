@@ -1,5 +1,5 @@
 # Pelajaran (dibaca semua tim sebelum kerja)
-Terakhir diperbarui: 31 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada di tim/8-evaluasi.md).
+Terakhir diperbarui: 2 Jan 2027. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada di tim/8-evaluasi.md).
 
 | Status | Pelajaran | Bukti |
 |---|---|---|
@@ -13,6 +13,8 @@ Terakhir diperbarui: 31 Des 2026. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada
 | DUGAAN | Ukuran atau batas yang nggak masuk akal di judul bikin penasaran | AnatomiBenda "Tanah cuma 1 meter, bisa jadi rumah 3 lantai?" 4,9 jt (35x biasanya) dan "Tanah seukuran parkiran" 1,2 jt dalam 1 hari; HOWCOME kamar kos 2x3 meter 7 jt. Yang membantah: belum ada |
 | DUGAAN | Formula judul "Pemuda ini ..., hasilnya begini" nggak stabil | AnatomiBenda: sawah retak 2,1 jt, tapi cabai ke ayam 217 rb, kepala ikan 15 rb, tendang pepaya 15 rb |
 | DUGAAN | Coba, gagal, benerin, muncul masalah baru: 4-6 putaran, ditutup contoh nyata atau candaan | Hasil bedah: HOWCOME keran 35 jt, gedung pantai 27 jt, rumah lubang tanah 21 jt; AnatomiBenda udang 1 jt |
+| DUGAAN | Tanaman yang bisa ditanam sendiri paling kuat di Facebook wann.jelasin | FB 2 Jan 2027: buah naga 2,3 jt, durian 31 rb; 7 video lain (mesin, bangunan, hewan, makanan) 3-7 rb. Baru 2 video tanaman, umur video beda |
+| DUGAAN | Judul cover belum kelihatan nambah view | FB 2 Jan 2027: 3 video berjudul 3-6 rb, 3 video tanpa judul sebelumnya 6-7 rb. Video berjudul lebih baru, jadi belum adil |
 
 ## Keputusan Wann
 - Jangan tanaman terus.
