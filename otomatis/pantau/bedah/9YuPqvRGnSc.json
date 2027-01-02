@@ -1,0 +1,97 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/9YuPqvRGnSc",
+ "dibedah": "2027-01-02",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "9YuPqvRGnSc",
+  "judul": "Kamar Kos 2x3 Meter Jadi Kamar Impian #shorts",
+  "tayang": "2026-12-30",
+  "umur_hari": 3,
+  "view": 13791842,
+  "view_per_hari": 4597280,
+  "dicatat": "2027-01-02",
+  "kali_median": 6.3
+ },
+ "hasil": {
+  "durasi_detik": 106,
+  "topik": "Desain kreatif kamar kos sempit tanpa merusak dinding",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Karakter pria menggelar kasur di ruang 2x3 meter hingga menghalangi pintu.",
+   "isi_ucapan": "Tantangan menata kamar kos sempit yang pintu masuknya terhalang kasur."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:07",
+    "fungsi": "masalah",
+    "isi": "Kasur menghalangi akses masuk pintu kamar."
+   },
+   {
+    "detik": "00:07-00:14",
+    "fungsi": "percobaan",
+    "isi": "Ingin memanfaatkan area atas tetapi terbentur larangan ngebor dinding."
+   },
+   {
+    "detik": "00:14-00:30",
+    "fungsi": "solusi",
+    "isi": "Merakit struktur rangka besi independen agar kasur berada di posisi atas."
+   },
+   {
+    "detik": "00:30-00:43",
+    "fungsi": "solusi",
+    "isi": "Menambahkan tangga berbentuk laci penyimpanan serta ruang kerja di area bawah."
+   },
+   {
+    "detik": "00:43-00:58",
+    "fungsi": "masalah",
+    "isi": "Hawa panas di atas diatasi dengan pemasangan kipas pembuang udara."
+   },
+   {
+    "detik": "00:58-01:11",
+    "fungsi": "solusi",
+    "isi": "Melapisi lantai dan dinding dengan material yang mudah dilepas serta perabot estetis."
+   },
+   {
+    "detik": "01:11-01:30",
+    "fungsi": "kejutan",
+    "isi": "Listrik padam karena korsleting, ibu kos datang lalu memfoto kamar untuk iklan sewa."
+   },
+   {
+    "detik": "01:30-01:46",
+    "fungsi": "penutup",
+    "isi": "Seluruh rangka modular dibongkar dan dipindahkan ke ruang terbuka."
+   }
+  ],
+  "tempo": {
+   "kesan": "cepat",
+   "perkiraan_kata_per_detik": 3,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Pria berkaos biru dan pemilih kos berpakaian daster",
+   "lokasi": "Interior kamar kos 2x3 meter, lorong kos, dan area terbuka",
+   "kamera": "Sudut pandang potong bangunan 3D (isometric cutaway view)",
+   "belahan_atau_potongan": "Potongan melintang dinding depan kamar kos",
+   "teks_layar": "Teks subtitel narasi dan papan penanda"
+  },
+  "penutup": "Pria bersantai di atas ranjang modular yang telah dipindahkan ke lapangan rumput.",
+  "pancingan_komentar": "Pertanyaan diajukan di akhir tentang objek yang ingin dibongkar selanjutnya.",
+  "kenapa_ditonton": [
+   "Visual perakitan furnitur efisien di ruang terbatas (detik 0:16)",
+   "Transformasi dekorasi kamar yang memanjakan mata (detik 1:08)",
+   "Humor tak terduga saat ibu kos memanfaatkan desain kamar (detik 1:30)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Penggunaan visual animasi 3D potong dinding untuk memperlihatkan ruang",
+   "Penyampaian masalah sehari-hari yang diselesaikan secara bertahap",
+   "Penambahan elemen humor atau plot twist di akhir proses",
+   "Pertanyaan interaktif di penutup untuk menaikkan komentar"
+  ],
+  "jangan_ditiru": [
+   "Gaya visual animasi karakter dan identitas merek HOWCOME"
+  ],
+  "kurang_yakin": null
+ }
+}

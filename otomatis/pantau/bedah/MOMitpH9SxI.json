@@ -1,0 +1,92 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/MOMitpH9SxI",
+ "dibedah": "2027-01-02",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "MOMitpH9SxI",
+  "judul": "Hutan Mini di Belakang Rumah? #shorts",
+  "tayang": "2026-12-25",
+  "umur_hari": 8,
+  "view": 15246758,
+  "view_per_hari": 1905844,
+  "dicatat": "2027-01-02",
+  "kali_median": 7.0
+ },
+ "hasil": {
+  "durasi_detik": 122,
+  "topik": "Panduan animasi 3D mengubah halaman gersang menjadi hutan mini dan ekosistem kolam.",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Pria menanam bibit lalu mencoba berteduh, namun peneduhnya tidak cukup.",
+   "isi_ucapan": "Menjelaskan bahwa menanam satu pohon tidak cukup untuk berteduh."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:08",
+    "fungsi": "hook",
+    "isi": "Menunjukkan satu pohon tidak cukup untuk membuat area teduh."
+   },
+   {
+    "detik": "00:09-00:24",
+    "fungsi": "masalah",
+    "isi": "Bibit layu di tanah keras, diatasi dengan gembur tanah dan kompos."
+   },
+   {
+    "detik": "00:25-00:42",
+    "fungsi": "solusi",
+    "isi": "Tanaman tumbuh lebat menjadi hutan mini lengkap dengan jalan batu."
+   },
+   {
+    "detik": "00:43-01:04",
+    "fungsi": "kejutan",
+    "isi": "Genangan hujan diolah menjadi kolam dan air terjun buatan."
+   },
+   {
+    "detik": "01:05-01:28",
+    "fungsi": "percobaan",
+    "isi": "Memperbaiki sungai berbelok dan melapisinya dengan terpal agar tak bocor."
+   },
+   {
+    "detik": "01:29-01:45",
+    "fungsi": "solusi",
+    "isi": "Filter air alami dengan tanaman, penebaran ikan, dan kebun buah."
+   },
+   {
+    "detik": "01:46-02:02",
+    "fungsi": "penutup",
+    "isi": "Hasil akhir halaman saat malam dan kurir tertidur di hammock."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2,
+   "gambar_ganti_tiap_detik": 3
+  },
+  "visual": {
+   "tokoh": "Karakter pria 3D, kurir berjaket oranye, dan sosok ibu.",
+   "lokasi": "Halaman belakang rumah dari gersang hingga rimbun.",
+   "kamera": "Sudut pandang atas (high angle) dan potongan melintang tanah.",
+   "belahan_atau_potongan": "Potongan melintang memperlihatkan akar, lapisan terpal, dan pipa.",
+   "teks_layar": "Subtitle per kata sesuai narasi."
+  },
+  "penutup": "Karakter bersantai di hammock pada malam hari.",
+  "pancingan_komentar": "Habis ini mau kita bongkar apa?",
+  "kenapa_ditonton": [
+   "Visual transformasi lahan gersang jadi hijau yang memuaskan (detik 00:30)",
+   "Penjelasan grafis lapisan bawah tanah yang informatif (detik 01:18)",
+   "Humor kurir paket tertidur di hammock (detik 01:50)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Penyampaian alur problem-solution beruntun.",
+   "Visualisasi potongan melintang 3D untuk proses teknis.",
+   "Penyisipan elemen humor di tengah materi edukasi.",
+   "Penggunaan pertanyaan di akhir untuk memicu interaksi."
+  ],
+  "jangan_ditiru": "Desain gaya karakter 3D kayu dan ciri khas suara narator.",
+  "kurang_yakin": [
+   "Jenis tanaman air dan pohon spesifik yang digunakan."
+  ]
+ }
+}

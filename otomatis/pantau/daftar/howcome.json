@@ -1,107 +1,157 @@
 {
  "channel": "https://www.youtube.com/@howcomeidyt",
- "dicatat": "2026-12-31",
- "median_view": 2242659,
+ "dicatat": "2027-01-02",
+ "median_view": 2176826,
  "video": [
+  {
+   "id": "wFqHIlQKLH8",
+   "judul": "Kamar 3x3 Jelek Jadi Kamar Gaming Estetik #shorts",
+   "tayang": "2027-01-02",
+   "umur_hari": 1,
+   "view": 2094147,
+   "view_per_hari": 2094147,
+   "dicatat": "2027-01-02",
+   "kali_median": 1.0
+  },
+  {
+   "id": "wNpTCxTCb5E",
+   "judul": "Kaya Tanpa Kerja, Modal Gagak Sama Kacang #shorts",
+   "tayang": "2027-01-01",
+   "umur_hari": 1,
+   "view": 2101283,
+   "view_per_hari": 2101283,
+   "dicatat": "2027-01-02",
+   "kali_median": 1.0
+  },
+  {
+   "id": "-8ay254m3uE",
+   "judul": "Dapur Sempit 1,5 Meter Jadi Dapur Impian #shorts",
+   "tayang": "2026-12-31",
+   "umur_hari": 2,
+   "view": 1164952,
+   "view_per_hari": 582476,
+   "dicatat": "2027-01-02",
+   "kali_median": 0.5
+  },
+  {
+   "id": "RFk7ntZfNGo",
+   "judul": "Pisang Nggak Ada Bijinya, Terus Nanemnya Gimana? #shorts",
+   "tayang": "2026-12-31",
+   "umur_hari": 2,
+   "view": 1462569,
+   "view_per_hari": 731284,
+   "dicatat": "2027-01-02",
+   "kali_median": 0.7
+  },
+  {
+   "id": "DZY8ZpobshA",
+   "judul": "Tanah 6x12 Bisa 3 Kamar, Garasi, Sama Kolam? #shorts",
+   "tayang": "2026-12-31",
+   "umur_hari": 2,
+   "view": 5954935,
+   "view_per_hari": 2977467,
+   "dicatat": "2027-01-02",
+   "kali_median": 2.7
+  },
   {
    "id": "9YuPqvRGnSc",
    "judul": "Kamar Kos 2x3 Meter Jadi Kamar Impian #shorts",
    "tayang": "2026-12-30",
-   "umur_hari": 1,
-   "view": 7074129,
-   "view_per_hari": 7074129,
-   "dicatat": "2026-12-31",
-   "kali_median": 3.2
+   "umur_hari": 3,
+   "view": 13791842,
+   "view_per_hari": 4597280,
+   "dicatat": "2027-01-02",
+   "kali_median": 6.3
   },
   {
    "id": "AiYCRcoEo68",
    "judul": "Satu Pohon 3 Macem Mangga? #shorts",
    "tayang": "2026-12-29",
-   "umur_hari": 2,
-   "view": 8579497,
-   "view_per_hari": 4289748,
-   "dicatat": "2026-12-31",
-   "kali_median": 3.8
+   "umur_hari": 4,
+   "view": 12925813,
+   "view_per_hari": 3231453,
+   "dicatat": "2027-01-02",
+   "kali_median": 5.9
   },
   {
    "id": "iWbMfqvqyAw",
    "judul": "Bunker Nuklir di Belakang Rumah #shorts",
    "tayang": "2026-12-28",
-   "umur_hari": 3,
-   "view": 971256,
-   "view_per_hari": 323752,
-   "dicatat": "2026-12-31",
-   "kali_median": 0.4
+   "umur_hari": 5,
+   "view": 1200062,
+   "view_per_hari": 240012,
+   "dicatat": "2027-01-02",
+   "kali_median": 0.6
   },
   {
    "id": "XRyDzeUO6s0",
    "judul": "Pompa Air Tanpa Listrik #shorts",
    "tayang": "2026-12-28",
-   "umur_hari": 3,
-   "view": 2138447,
-   "view_per_hari": 712815,
-   "dicatat": "2026-12-31",
-   "kali_median": 1.0
+   "umur_hari": 5,
+   "view": 3121749,
+   "view_per_hari": 624349,
+   "dicatat": "2027-01-02",
+   "kali_median": 1.4
   },
   {
    "id": "ZY_5-xxkVGs",
    "judul": "Kampung Anti Zombie #shorts",
    "tayang": "2026-12-27",
-   "umur_hari": 4,
-   "view": 15851468,
-   "view_per_hari": 3962867,
-   "dicatat": "2026-12-31",
-   "kali_median": 7.1
+   "umur_hari": 6,
+   "view": 18450877,
+   "view_per_hari": 3075146,
+   "dicatat": "2027-01-02",
+   "kali_median": 8.5
   },
   {
    "id": "jTanxBwYmTQ",
    "judul": "Kenapa Marah di Jalan Bisa Bikin Kamu Nabrak? #shorts",
    "tayang": "2026-12-26",
-   "umur_hari": 5,
-   "view": 2531597,
-   "view_per_hari": 506319,
-   "dicatat": "2026-12-31",
-   "kali_median": 1.1
+   "umur_hari": 7,
+   "view": 2939832,
+   "view_per_hari": 419976,
+   "dicatat": "2027-01-02",
+   "kali_median": 1.4
   },
   {
    "id": "MOMitpH9SxI",
    "judul": "Hutan Mini di Belakang Rumah? #shorts",
    "tayang": "2026-12-25",
-   "umur_hari": 6,
-   "view": 14112677,
-   "view_per_hari": 2352112,
-   "dicatat": "2026-12-31",
-   "kali_median": 6.3
+   "umur_hari": 8,
+   "view": 15246758,
+   "view_per_hari": 1905844,
+   "dicatat": "2027-01-02",
+   "kali_median": 7.0
   },
   {
    "id": "yRSQfYmolpU",
    "judul": "Kolam Renang Sedalam 20 Meter #shorts",
    "tayang": "2026-12-24",
-   "umur_hari": 7,
-   "view": 18968967,
-   "view_per_hari": 2709852,
-   "dicatat": "2026-12-31",
-   "kali_median": 8.5
+   "umur_hari": 9,
+   "view": 19498132,
+   "view_per_hari": 2166459,
+   "dicatat": "2027-01-02",
+   "kali_median": 9.0
   },
   {
    "id": "lqKvFltllMg",
    "judul": "Bikin Pemandian Air Panas Di Gunung? #shorts",
    "tayang": "2026-12-23",
-   "umur_hari": 8,
-   "view": 9617730,
-   "view_per_hari": 1202216,
-   "dicatat": "2026-12-31",
-   "kali_median": 4.3
+   "umur_hari": 10,
+   "view": 9771061,
+   "view_per_hari": 977106,
+   "dicatat": "2027-01-02",
+   "kali_median": 4.5
   },
   {
    "id": "PJuGRLqIEr0",
    "judul": "Kenapa Jagung Keluar Masih Utuh? #shorts",
    "tayang": "2026-12-22",
-   "umur_hari": 9,
-   "view": 290149,
-   "view_per_hari": 32238,
-   "dicatat": "2026-12-31",
-   "kali_median": 0.1
+   "umur_hari": 11,
+   "view": 327926,
+   "view_per_hari": 29811,
+   "dicatat": "2027-01-02",
+   "kali_median": 0.2
   },
   {
    "id": "XmspqeBChDg",
@@ -121,7 +171,7 @@
    "view": 2110994,
    "view_per_hari": 191908,
    "dicatat": "2026-12-31",
-   "kali_median": 0.9
+   "kali_median": 1.0
   },
   {
    "id": "uqLwzR1AmEk",

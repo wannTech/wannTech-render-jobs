@@ -1,0 +1,98 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/cVW0yN6gK8I",
+ "dibedah": "2027-01-02",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "cVW0yN6gK8I",
+  "judul": "Tanah Seukuran Parkiran, Bisa Jadi Rumah 3 Lantai? 🚗🏠 #shorts",
+  "tayang": "2026-12-30",
+  "umur_hari": 3,
+  "view": 1860909,
+  "view_per_hari": 620303,
+  "dicatat": "2027-01-02",
+  "kali_median": 12.2
+ },
+ "hasil": {
+  "durasi_detik": 93,
+  "topik": "Desain rumah mikro 3 lantai di lahan sempit",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Karakter mengukur lahan 2,5 x 5 meter di pinggir jalan",
+   "isi_ucapan": "Penjelasan potensi membuat rumah di tanah seluas 2,5 x 5 meter."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:09",
+    "fungsi": "hook",
+    "isi": "Pengenalan lahan sempit yang hanya muat garasi dan membuat orang terjebak."
+   },
+   {
+    "detik": "00:09-00:15",
+    "fungsi": "masalah",
+    "isi": "Ejekan tokoh berkumis bahwa lahan hanya cukup untuk kandang ayam."
+   },
+   {
+    "detik": "00:15-00:26",
+    "fungsi": "percobaan",
+    "isi": "Menggeser mobil agar ada akses jalan, namun lahan habis untuk garasi."
+   },
+   {
+    "detik": "00:26-00:41",
+    "fungsi": "solusi",
+    "isi": "Membangun 3 lantai ke atas dan memanfaatkan sisa lahan belakang untuk tangga putar."
+   },
+   {
+    "detik": "00:41-00:56",
+    "fungsi": "masalah",
+    "isi": "Asap knalpot naik ke kamar, diselesaikan dengan pintu rapat dan dinding roster."
+   },
+   {
+    "detik": "00:56-01:13",
+    "fungsi": "kejutan",
+    "isi": "Kasur lipat memakan tempat; saat dilipat, tokoh berkumis ikut terperangkap."
+   },
+   {
+    "detik": "01:13-01:27",
+    "fungsi": "solusi",
+    "isi": "Pemanfaatan atap menjadi area santai hijau serta rangkuman total fasilitas rumah."
+   },
+   {
+    "detik": "01:27-01:33",
+    "fungsi": "penutup",
+    "isi": "Tokoh berkumis berubah pikiran dan ingin menumpang tidur."
+   }
+  ],
+  "tempo": {
+   "kesan": "cepat",
+   "perkiraan_kata_per_detik": 3,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Pria cilik bertopi merah dan pria paruh baya berkumis bertopi koboi",
+   "lokasi": "Pemukiman padat dan interior rumah mikro 3 lantai",
+   "kamera": "Sudut pandang isometrik dan potongan melintang (cutaway)",
+   "belahan_atau_potongan": "Potongan melintang bangunan dari samping untuk memperlihatkan tiap lantai",
+   "teks_layar": "Logo Anatomi Benda, ukuran dimensi meter, dan judul di akhir"
+  },
+  "penutup": "Tokoh berkumis yang tadinya mengejek malah berminat menginap di rumah tersebut.",
+  "pancingan_komentar": null,
+  "kenapa_ditonton": [
+   "Ide tata ruang kreatif di lahan sangat sempit (00:27)",
+   "Humor fisik saat karakter terjepit di kasur lipat (01:08)",
+   "Visualiasi animasi 3D potongan bangunan yang rapi (01:24)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Menyajikan masalah keterbatasan nyata lalu memberikan solusinya bertahap",
+   "Menggunakan tampilan visual 3D potong lintang untuk memperjelas interior",
+   "Menyelipkan humor singkat di tengah penataan ruang",
+   "Menampilkan transformasi dari lahan kosong hingga bangunan jadi"
+  ],
+  "jangan_ditiru": [
+   "Desain karakter visual khas channel Anatomi Benda",
+   "Gaya dan nada pengisi suara spesifik milik channel tersebut"
+  ],
+  "kurang_yakin": []
+ }
+}

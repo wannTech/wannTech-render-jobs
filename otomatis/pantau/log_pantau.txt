@@ -1,13 +1,17 @@
-howcome 15 video
-anatomibenda 15 video
-yRSQfYmolpU percobaan 1 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
-jadi yRSQfYmolpU
-86NxwimJ_ts percobaan 1 TimeoutError
-jadi 86NxwimJ_ts
-ZY_5-xxkVGs percobaan 1 HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 10h44m39s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-jadi ZY_5-xxkVGs
-smmOUA5sGLs percobaan 1 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
-jadi smmOUA5sGLs
-D6EzaZXI4Co percobaan 1 HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per day on Free Tier). Please retry in 10h41m29s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
-jadi D6EzaZXI4Co
-dibedah 5 dari 5, gagal: nggak ada
+howcome 20 video
+anatomibenda 17 video
+MOMitpH9SxI percobaan 1 TimeoutError
+jadi MOMitpH9SxI
+cVW0yN6gK8I percobaan 1 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+cVW0yN6gK8I percobaan 2 HTTP 503 {"error":{"message":"gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+cVW0yN6gK8I percobaan 3 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+jadi cVW0yN6gK8I
+9YuPqvRGnSc percobaan 1 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+9YuPqvRGnSc percobaan 2 HTTP 503 {"error":{"message":"gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+9YuPqvRGnSc percobaan 3 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+jadi 9YuPqvRGnSc
+aVnW5i0bZs4 percobaan 1 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+aVnW5i0bZs4 percobaan 2 HTTP 503 {"error":{"message":"gemini-3.6-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+aVnW5i0bZs4 percobaan 3 HTTP 503 {"error":{"message":"gemini-3.8-flash is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.","code":"service_unavailable"}}
+jadi aVnW5i0bZs4
+dibedah 4 dari 4, gagal: nggak ada

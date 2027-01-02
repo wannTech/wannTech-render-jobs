@@ -1,0 +1,97 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/aVnW5i0bZs4",
+ "dibedah": "2027-01-02",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "aVnW5i0bZs4",
+  "judul": "Kenapa duri ikan yang nyangkut di tenggorokan nggak turun-turun, padahal udah telan nasi sekepal? 🐟",
+  "tayang": "2026-12-20",
+  "umur_hari": 13,
+  "view": 953108,
+  "view_per_hari": 73316,
+  "dicatat": "2027-01-02",
+  "kali_median": 6.3
+ },
+ "hasil": {
+  "durasi_detik": 88,
+  "topik": "Cara mengatasi duri ikan tersangkut di tenggorokan",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Anak animasi makan ikan bandeng lalu ketulangan.",
+   "isi_ucapan": "Penjelasan bahaya duri tersangkut saat makan."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:04",
+    "fungsi": "hook",
+    "isi": "Masalah duri ikan tersangkut di tenggorokan."
+   },
+   {
+    "detik": "00:04-00:12",
+    "fungsi": "percobaan",
+    "isi": "Menelan gumpalan nasi tetapi duri tidak turun."
+   },
+   {
+    "detik": "00:13-00:33",
+    "fungsi": "masalah",
+    "isi": "Penjelasan medis duri tancap di amandel dan bahaya dorongan nasi."
+   },
+   {
+    "detik": "00:34-00:42",
+    "fungsi": "gagal",
+    "isi": "Mitos minum cuka yang justru membuat tenggorokan perih."
+   },
+   {
+    "detik": "00:43-00:58",
+    "fungsi": "solusi",
+    "isi": "Cara tepat: batuk pelan dan minum air sedikit-sedikit."
+   },
+   {
+    "detik": "00:59-01:17",
+    "fungsi": "solusi",
+    "isi": "Pemeriksaan dan pengambilan duri oleh dokter THT."
+   },
+   {
+    "detik": "01:18-01:23",
+    "fungsi": "kejutan",
+    "isi": "Tanda bahaya berdarah atau sesak yang harus ke IGD."
+   },
+   {
+    "detik": "01:24-01:28",
+    "fungsi": "penutup",
+    "isi": "Pesan penutup dan pancingan komentar penonton."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Anak bertopi merah dan dokter THT",
+   "lokasi": "Gazebo saung makan, klinik THT, dan luar gedung IGD",
+   "kamera": "Sudut pandang medium dan potongan melintang anatomi 3D",
+   "belahan_atau_potongan": "Potongan melintang area mulut, amandel, dan paru-paru",
+   "teks_layar": "Teks penjelasan dan subtitel di tengah bawah"
+  },
+  "penutup": "Edukasi selesai, mengajak penonton berbagi pengalaman.",
+  "pancingan_komentar": "Di rumah kamu, kalau ketulangan disuruh ngapain?",
+  "kenapa_ditonton": [
+   "Visualisasi 3D anatomi tenggorokan sangat jelas (detik 00:02)",
+   "Meluruskan mitos menelan nasi yang sering dilakukan orang (detik 00:27)",
+   "Penjelasan langkah pertolongan pertama yang praktis (detik 00:45)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Animasi 3D potongan organ untuk menjelaskan masalah medis",
+   "Membahas mitos salah lalu memberikan fakta ilmiah",
+   "Menjelaskan tingkatan solusi dari mandiri hingga ke fasilitas medis",
+   "Pertanyaan terbuka di akhir untuk meningkatkan interaksi"
+  ],
+  "jangan_ditiru": "Gaya desain karakter anak bertopi merah dan watermark 'Anatomi Benda'",
+  "kurang_yakin": [
+   "Merk botol cuka yang ditampilkan"
+  ]
+ }
+}
