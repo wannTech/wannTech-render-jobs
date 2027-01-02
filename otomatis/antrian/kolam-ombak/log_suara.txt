@@ -1,0 +1,5 @@
+dur 98.77 words 220 interpolated 17 snapped 68 pauses>=0.10: 78 min word dur 0.04
+diff: [['kalau', 'kalo'], ['byur', 'biur'], ['kayak', 'kaya'], ['pakai', 'pake'], ['pak rt', 'pairnya'], ['encok', 'oncok'], ['encok', 'oncok'], ['dalemnya', 'dalamnya'], ['dalem', 'dalam'], ['jungkir', 'junkir'], ['emak', 'emang'], ['tiupannya', 'tiupanya'], ['pak rt', 'prt'], ['pelanpelan', 'pelan pelan'], ['seratus', '']]
+words that span a pause >= 0.12 s (should be none): [('ombak', 3.62), ('airnya', 48.94), ('Kolamnya', 51.81), ('kamu', 90.66), ('ombak', 96.18)]
+sentences: [('S01', 0.0, 4.16), ('S02', 4.65, 8.65), ('S03', 9.15, 12.01), ('S04', 12.54, 17.48), ('S05', 17.82, 21.85), ('S06', 22.42, 24.65), ('S07', 25.18, 28.52), ('S08', 29.32, 33.79), ('S09', 34.35, 37.08), ('S10', 37.58, 41.59), ('S11', 42.29, 44.64), ('S12', 45.2, 47.84), ('S13', 48.54, 53.27), ('S14', 53.68, 57.14), ('S15', 57.72, 61.52), ('S16', 62.04, 67.08), ('S17', 67.78, 69.68), ('S18', 70.14, 73.73), ('S19', 74.05, 77.76), ('S20', 78.15, 81.73), ('S21', 82.03, 84.25), ('S22', 85.1, 89.48), ('S23', 90.15, 94.75), ('S24', 95.45, 98.74)]
+cocok 92%, kata lebih -1, durasi 98.77 dtk, tempo 2.23 kata/dtk
