@@ -1,6 +1,6 @@
-01:43:08 mulai penuh kolam-ombak
-NVIDIA RTX A4000
-01:47:16 siap
-01:52:17 macet di 0/3039, ulang
-01:57:23 macet di 0/3039, ulang
-01:57:26 GAGAL cuma 0/3039 frame
+01:58:59 mulai penuh kolam-ombak
+NVIDIA GeForce RTX 3090
+02:03:22 siap
+03:06:25 render beres 3039 frame
+FINAL 3039 frame, harusnya 3039
+03:07:39 SELESAI penuh
