@@ -1,10 +1,10 @@
 {
  "cara_pakai": "Tambah channel di 'channel' (nama huruf kecil + link YouTube). Mau bedah video tertentu: isi ID-nya di 'bedah'. Ganti 'diminta' ke tanggal hari ini lalu push: GitHub Actions jalan sendiri.",
- "diminta": "2027-01-02",
+ "diminta": "2027-01-03",
  "model": ["gemini-3.8-flash", "gemini-3.6-flash"],
- "maks_bedah_per_jalan": 8,
+ "maks_bedah_per_jalan": 2,
  "channel": [
-  {"nama": "howcome", "link": "https://www.youtube.com/@howcomeidyt", "bedah": ["yQIh0CJBdf8", "2dny6dGsIB4", "e-TQCqNSG2Y", "PJuGRLqIEr0"]},
-  {"nama": "anatomibenda", "link": "https://www.youtube.com/@anatomibenda_id", "channel_id": "UCRs6sBKU6bytfraKbjZNA9A", "bedah": ["86NxwimJ_ts", "rmCV9lMV_0o", "0MpiLAnmgm0", "smmOUA5sGLs"]}
+  {"nama": "howcome", "link": "https://www.youtube.com/@howcomeidyt", "bedah": ["AiYCRcoEo68", "yQIh0CJBdf8", "2dny6dGsIB4", "e-TQCqNSG2Y", "PJuGRLqIEr0"]},
+  {"nama": "anatomibenda", "link": "https://www.youtube.com/@anatomibenda_id", "channel_id": "UCRs6sBKU6bytfraKbjZNA9A", "bedah": ["kCQSpm1I668", "86NxwimJ_ts", "rmCV9lMV_0o", "0MpiLAnmgm0", "smmOUA5sGLs"]}
  ]
 }
