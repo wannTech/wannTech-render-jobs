@@ -22,3 +22,4 @@ S1-S3, S5-S6, S23-S24: cerita, lelucon, atau pertanyaan; nggak ada klaim teknis 
 | S22 Mesin ombak Jerman, seratus tahun lebih, masih nyala | BENAR | Undosa, Bilzbad Radebeul: dibeli 1911, "still in operation thanks to a general overhaul in 1998": https://www.radebeul.de/en/bilzbad ; "It still operates": https://en.wikipedia.org/wiki/Wave_pool . Pernah dirombak 1998 |
 
 Putusan manajer: S09, S14, S18 diganti sesuai temuan tim fakta (sumber tambahan S18: wavepoolmag.com, "makin besar tekanan yang dilepas, makin banyak air yang kedorong"). Sisanya lolos. Kandidat kalimat resonansi dan pantulan DIBUANG karena nggak ketemu sumbernya.
+Papan "SEJAK 1912" di gambar: BENAR, kolam ombaknya dibangun 1912. Sumber: https://www.radebeul.de/en/City-life/City-portrait/City-encyclopaedia/Bilz-bath , https://www.visit-dresden-elbland.de/en/poi/bilz-bath/ . Bentuk bangunan dan mesin di gambar cuma ilustrasi.

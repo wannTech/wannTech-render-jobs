@@ -2,3 +2,4 @@
 - Naskah: cek.py LOLOS (220 kata, 98,8 detik, 2,23 kata/detik). Fakta: agen terpisah, S09/S14/S18 diganti.
 - Suara: take 1 dipakai. Mesin sempat nggak nangkep "seratus" (1:27), dicek ulang pakai model kedua: kedengeran "umurnya seratus tahun lebih".
 - Perlu didengar ulang: "encok" 0:24 dan 0:27, "byur" 0:01, "Pak RT" 0:19 dan 1:16, "jungkir" 1:05, "tiupannya" 1:11.
+- Sampel 1 (2 Jan 2027, $0,029): TOLAK oleh agen terpisah. 3 wajib: kaki Pak RT putus di air (79,4), pil "Katup" nempel di kipas (48), Wann senyum pas encok (24,6). Semua dibenerin plus 9 catatan kecil, dicek di pratinjau gratis.

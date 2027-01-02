@@ -54,7 +54,7 @@ def draw(im, t):
         if a <= t < b:
             o = pill(x); k = min(1.0, (t - a) / .16); k = 1 - (1 - k) ** 3; k = .6 + .4 * k
             if k < 1: o = o.resize((int(o.width * k), int(o.height * k)), Image.LANCZOS)
-            im.paste(o, ((W - o.width) // 2, int(H * LY) - o.height // 2), o)
+            im.paste(o, ((W - o.width) // 2, int(H * (.335 if x.startswith('Katup') else LY)) - o.height // 2), o)
     if t >= T0:
         k = min(1, (t - T0) / .4); o = endcard(); im = Image.blend(im, Image.new('RGB', im.size), .30 * k); o2 = o.copy(); o2.putalpha(o.getchannel('A').point(lambda v: int(v * k))); im.paste(o2, (0, 0), o2)
     return im
