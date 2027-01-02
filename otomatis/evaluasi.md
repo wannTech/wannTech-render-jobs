@@ -50,3 +50,8 @@ Umur video beda-beda dan tanggal tayangnya nggak kelihatan, jadi perbandingan in
 - Buah naga: satu benda yang terus berubah (potong, rebah, tiang, ambruk, air mancur, bunga malam, buah merah, kebun lampu). Puncak paling cantik (Banyuwangi) ada di dtk 65-74, tepat sebelum penutup.
 - Detik pertama buah naga: tangan lagi motong. Toilet: Wann berdiri di sebelah kloset.
 - Kolam ombak (2 Jan) kena kelemahan yang sama: satu kolam, sudut mirip, banyak gambar jauh, kejutan dikit.
+
+## Channel contoh, data YouTube 2 Jan 2027
+- Tanaman TIDAK otomatis rame. HOWCOME: hutan mini 15,2 jt, mangga 3 macem 12,9 jt, tapi pisang tanpa biji 1,5 jt (0,7x biasanya, 2 hari). AnatomiBenda: sawah diretakin 3 jt, tapi pepaya 143 rb dan 22 rb, bawang 60 rb, kentang 9 rb.
+- Yang rame: perubahan besar yang kelihatan (lahan kosong jadi hutan, satu pohon tiga macam) atau aksi yang kelihatan salah (sawah sengaja dikeringin). Yang sepi: pertanyaan "Kenapa ...?" soal pertanian.
+- Ini YouTube, sedangkan data Wann dari Facebook. Jangan disamain angkanya.
