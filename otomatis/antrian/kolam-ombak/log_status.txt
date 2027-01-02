@@ -1,4 +1,6 @@
-01:35:47 mulai sampel kolam-ombak
-NVIDIA GeForce RTX 4080 SUPER
-01:39:45 siap
-01:41:14 SELESAI sampel
+01:43:08 mulai penuh kolam-ombak
+NVIDIA RTX A4000
+01:47:16 siap
+01:52:17 macet di 0/3039, ulang
+01:57:23 macet di 0/3039, ulang
+01:57:26 GAGAL cuma 0/3039 frame

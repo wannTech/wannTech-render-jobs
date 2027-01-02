@@ -5,43 +5,44 @@ explainer_kit.py:346: DeprecationWarning: 'World.use_nodes' is expected to be re
   try: w.use_nodes = True
 explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
   try: m.use_nodes = True
-01:39:47 | INFO: Data are loaded, start creating Blender stuff
-01:39:47 | INFO: Blender create Mesh node tree.023
-01:39:47 | INFO: glTF import finished in 0.09s
-01:39:47 | INFO: Data are loaded, start creating Blender stuff
-01:39:47 | INFO: Blender create Mesh node tree.025
-01:39:47 | INFO: glTF import finished in 0.04s
-01:39:47 | INFO: Data are loaded, start creating Blender stuff
-01:39:47 | INFO: Blender create Mesh node tree.027
-01:39:48 | INFO: glTF import finished in 0.04s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node tree.024
-01:39:48 | INFO: glTF import finished in 0.05s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node tree.008
-01:39:48 | INFO: glTF import finished in 0.03s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node tree.009
-01:39:48 | INFO: glTF import finished in 0.03s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node Plane.021
-01:39:48 | INFO: glTF import finished in 0.03s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node Cylinder.018
-01:39:48 | INFO: glTF import finished in 0.02s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node Plane.014
-01:39:48 | INFO: glTF import finished in 0.02s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node tree.028
-01:39:48 | INFO: glTF import finished in 0.06s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node tree.029
-01:39:48 | INFO: glTF import finished in 0.06s
-01:39:48 | INFO: Data are loaded, start creating Blender stuff
-01:39:48 | INFO: Blender create Mesh node tree.030
-01:39:48 | INFO: glTF import finished in 0.06s
-00:07.543  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+01:47:21 | INFO: Data are loaded, start creating Blender stuff
+01:47:21 | INFO: Blender create Mesh node tree.023
+01:47:21 | INFO: glTF import finished in 0.19s
+01:47:21 | INFO: Data are loaded, start creating Blender stuff
+01:47:21 | INFO: Blender create Mesh node tree.025
+01:47:21 | INFO: glTF import finished in 0.09s
+01:47:21 | INFO: Data are loaded, start creating Blender stuff
+01:47:21 | INFO: Blender create Mesh node tree.027
+01:47:21 | INFO: glTF import finished in 0.10s
+01:47:21 | INFO: Data are loaded, start creating Blender stuff
+01:47:21 | INFO: Blender create Mesh node tree.024
+01:47:21 | INFO: glTF import finished in 0.10s
+01:47:21 | INFO: Data are loaded, start creating Blender stuff
+01:47:21 | INFO: Blender create Mesh node tree.008
+01:47:21 | INFO: glTF import finished in 0.08s
+01:47:21 | INFO: Data are loaded, start creating Blender stuff
+01:47:21 | INFO: Blender create Mesh node tree.009
+01:47:21 | INFO: glTF import finished in 0.07s
+01:47:22 | INFO: Data are loaded, start creating Blender stuff
+01:47:22 | INFO: Blender create Mesh node Plane.021
+01:47:22 | INFO: glTF import finished in 0.07s
+01:47:22 | INFO: Data are loaded, start creating Blender stuff
+01:47:22 | INFO: Blender create Mesh node Cylinder.018
+01:47:22 | INFO: glTF import finished in 0.10s
+01:47:22 | INFO: Data are loaded, start creating Blender stuff
+01:47:22 | INFO: Blender create Mesh node Plane.014
+01:47:22 | INFO: glTF import finished in 0.10s
+01:47:22 | INFO: Data are loaded, start creating Blender stuff
+01:47:22 | INFO: Blender create Mesh node tree.028
+01:47:23 | INFO: glTF import finished in 0.12s
+01:47:23 | INFO: Data are loaded, start creating Blender stuff
+01:47:23 | INFO: Blender create Mesh node tree.029
+01:47:23 | INFO: glTF import finished in 0.13s
+01:47:23 | INFO: Data are loaded, start creating Blender stuff
+01:47:23 | INFO: Blender create Mesh node tree.030
+01:47:23 | INFO: glTF import finished in 0.14s
+00:17.484  cycles           | WARNING OptiX initialization failed with error code 7804
+00:17.484  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
 explainer_kit.py:457: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
   nt = bpy.data.node_groups.new('WJ_comp', 'CompositorNodeTree'); sc.compositing_node_group = nt   # glow halus (percikan, kumparan)
 genggam2 L sisa 0.001 jarak tangan 0.0 [-43, 10, -63, 19]
@@ -55,45 +56,87 @@ genggam2 R sisa 0.025 jarak tangan 0.018 [-60, -60, -33, 80]
 genggam2 L sisa 0.13 jarak tangan 0.051 [-17, 12, 0, -63]
 genggam2 R sisa 0.006 jarak tangan 0.0 [-45, -39, -65, 78]
 cut 68 per menit 40.3 urut True terpendek 0.81 objek 1250
-GPU device: OPTIX ['NVIDIA GeForce RTX 4080 SUPER']
+GPU device: CUDA ['NVIDIA RTX A4000']
 ENGINE EEVEE samples 32
 scene built: 1250 objects, 3039 frames, device=GPU
-Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
-00:27.518  render           | Saved: '/workspace/job/stills/t_00205.png'
-STILL t=2.05s 20.0s
-00:32.917  render           | Saved: '/workspace/job/stills/t_02460.png'
-STILL t=24.60s 5.4s
-00:36.308  render           | Saved: '/workspace/job/stills/t_03700.png'
-STILL t=37.00s 3.4s
-00:39.679  render           | Saved: '/workspace/job/stills/t_04790.png'
-STILL t=47.90s 3.4s
-00:43.017  render           | Saved: '/workspace/job/stills/t_04850.png'
-STILL t=48.50s 3.3s
-00:46.376  render           | Saved: '/workspace/job/stills/t_05090.png'
-STILL t=50.90s 3.4s
-00:49.709  render           | Saved: '/workspace/job/stills/t_06450.png'
-STILL t=64.50s 3.3s
-00:53.013  render           | Saved: '/workspace/job/stills/t_06590.png'
-STILL t=65.90s 3.3s
-00:56.335  render           | Saved: '/workspace/job/stills/t_07710.png'
-STILL t=77.10s 3.3s
-00:59.705  render           | Saved: '/workspace/job/stills/t_07730.png'
-STILL t=77.30s 3.4s
-01:03.093  render           | Saved: '/workspace/job/stills/t_07750.png'
-STILL t=77.50s 3.4s
-01:06.364  render           | Saved: '/workspace/job/stills/t_07840.png'
-STILL t=78.40s 3.3s
-01:09.714  render           | Saved: '/workspace/job/stills/t_07910.png'
-STILL t=79.10s 3.4s
-01:13.121  render           | Saved: '/workspace/job/stills/t_07940.png'
-STILL t=79.40s 3.4s
-01:16.388  render           | Saved: '/workspace/job/stills/t_08010.png'
-STILL t=80.10s 3.3s
-01:19.732  render           | Saved: '/workspace/job/stills/t_09450.png'
-STILL t=94.50s 3.3s
-01:22.942  render           | Saved: '/workspace/job/stills/t_09760.png'
-STILL t=97.60s 3.2s
-01:26.314  render           | Saved: '/workspace/job/stills/t_09980.png'
-STILL t=99.80s 3.4s
+00:17.881  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
+libEGL warning: failed to open /dev/dri/renderD129: Permission denied
 
-Blender quit
+libEGL warning: failed to open /dev/dri/renderD129: Permission denied
+
+libEGL warning: failed to open /dev/dri/card2: Permission denied
+
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+3D text font: /workspace/job/Inter-Bold.otf
+explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  try: m.use_nodes = True
+explainer_kit.py:346: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  try: w.use_nodes = True
+explainer_kit.py:91: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  try: m.use_nodes = True
+01:52:23 | INFO: Data are loaded, start creating Blender stuff
+01:52:23 | INFO: Blender create Mesh node tree.023
+01:52:23 | INFO: glTF import finished in 0.18s
+01:52:23 | INFO: Data are loaded, start creating Blender stuff
+01:52:23 | INFO: Blender create Mesh node tree.025
+01:52:23 | INFO: glTF import finished in 0.08s
+01:52:23 | INFO: Data are loaded, start creating Blender stuff
+01:52:23 | INFO: Blender create Mesh node tree.027
+01:52:23 | INFO: glTF import finished in 0.08s
+01:52:23 | INFO: Data are loaded, start creating Blender stuff
+01:52:23 | INFO: Blender create Mesh node tree.024
+01:52:23 | INFO: glTF import finished in 0.10s
+01:52:24 | INFO: Data are loaded, start creating Blender stuff
+01:52:24 | INFO: Blender create Mesh node tree.008
+01:52:24 | INFO: glTF import finished in 0.06s
+01:52:24 | INFO: Data are loaded, start creating Blender stuff
+01:52:24 | INFO: Blender create Mesh node tree.009
+01:52:24 | INFO: glTF import finished in 0.06s
+01:52:24 | INFO: Data are loaded, start creating Blender stuff
+01:52:24 | INFO: Blender create Mesh node Plane.021
+01:52:24 | INFO: glTF import finished in 0.07s
+01:52:24 | INFO: Data are loaded, start creating Blender stuff
+01:52:24 | INFO: Blender create Mesh node Cylinder.018
+01:52:24 | INFO: glTF import finished in 0.07s
+01:52:24 | INFO: Data are loaded, start creating Blender stuff
+01:52:24 | INFO: Blender create Mesh node Plane.014
+01:52:24 | INFO: glTF import finished in 0.08s
+01:52:25 | INFO: Data are loaded, start creating Blender stuff
+01:52:25 | INFO: Blender create Mesh node tree.028
+01:52:25 | INFO: glTF import finished in 0.15s
+01:52:25 | INFO: Data are loaded, start creating Blender stuff
+01:52:25 | INFO: Blender create Mesh node tree.029
+01:52:25 | INFO: glTF import finished in 0.16s
+01:52:25 | INFO: Data are loaded, start creating Blender stuff
+01:52:25 | INFO: Blender create Mesh node tree.030
+01:52:25 | INFO: glTF import finished in 0.13s
+00:15.192  cycles           | WARNING OptiX initialization failed with error code 7804
+00:15.193  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+explainer_kit.py:457: DeprecationWarning: 'Scene.compositing_node_group' is expected to be removed in Blender 6.0
+  nt = bpy.data.node_groups.new('WJ_comp', 'CompositorNodeTree'); sc.compositing_node_group = nt   # glow halus (percikan, kumparan)
+genggam2 L sisa 0.001 jarak tangan 0.0 [-43, 10, -63, 19]
+genggam2 R sisa 0.011 jarak tangan 0.0 [-20, -2, -90, 15]
+genggam2 L sisa 0.107 jarak tangan 0.103 [-109, -5, -19, 80]
+genggam2 R sisa 0.041 jarak tangan 0.04 [-114, 36, 0, 0]
+genggam2 L sisa 0.139 jarak tangan 0.059 [-15, 13, 0, 0]
+genggam2 R sisa 0.079 jarak tangan 0.077 [-138, 36, -13, 0]
+genggam2 L sisa 0.136 jarak tangan 0.057 [-15, 13, 0, 2]
+genggam2 R sisa 0.025 jarak tangan 0.018 [-60, -60, -33, 80]
+genggam2 L sisa 0.13 jarak tangan 0.051 [-17, 12, 0, -63]
+genggam2 R sisa 0.006 jarak tangan 0.0 [-45, -39, -65, 78]
+cut 68 per menit 40.3 urut True terpendek 0.81 objek 1250
+GPU device: CUDA ['NVIDIA RTX A4000']
+ENGINE EEVEE samples 32
+scene built: 1250 objects, 3039 frames, device=GPU
+00:15.536  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
+libEGL warning: failed to open /dev/dri/renderD129: Permission denied
+
+libEGL warning: failed to open /dev/dri/renderD129: Permission denied
+
+libEGL warning: failed to open /dev/dri/card2: Permission denied
+
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
