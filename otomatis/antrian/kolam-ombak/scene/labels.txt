@@ -1,0 +1,3 @@
+S09 blower|Blower: kipas raksasa
+S12 katup|Katup: pintu angin
+S22 jerman|Radebeul, Jerman
