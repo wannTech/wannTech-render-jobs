@@ -1,0 +1,102 @@
+{
+ "channel": "anatomibenda",
+ "link": "https://www.youtube.com/shorts/kCQSpm1I668",
+ "dibedah": "2027-01-03",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "kCQSpm1I668",
+  "judul": "1 Kebun 3 Panen, Tapi Jangan Ditanam Barengan! 🌽 #shorts",
+  "tayang": "2026-12-24",
+  "umur_hari": 10,
+  "view": 152764,
+  "view_per_hari": 15276,
+  "dicatat": "2027-01-03",
+  "kali_median": 1.0
+ },
+ "hasil": {
+  "durasi_detik": 64,
+  "topik": "Teknik penanaman tumpang sari jagung, kacang panjang, dan labu",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "lainnya",
+   "yang_terlihat": "Menanam tiga biji berbeda ke dalam satu lubang tanah.",
+   "isi_ucapan": "Mengandaikan hasil kebun tiga lantai jika menanam jagung, kacang panjang, dan labu sekaligus."
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:06",
+    "fungsi": "hook",
+    "isi": "Pengenalan konsep menanam tiga jenis tanaman bersamaan."
+   },
+   {
+    "detik": "00:06-00:17",
+    "fungsi": "masalah",
+    "isi": "Kegagalan akibat menanam serentak yang membuat jagung roboh dililit kacang."
+   },
+   {
+    "detik": "00:18-00:27",
+    "fungsi": "solusi",
+    "isi": "Cara penanaman bertahap diawali jagung, kacang, lalu labu."
+   },
+   {
+    "detik": "00:28-00:52",
+    "fungsi": "solusi",
+    "isi": "Penjelasan manfaat saling menguntungkan dari ketiga tanaman tersebut."
+   },
+   {
+    "detik": "00:53-01:04",
+    "fungsi": "penutup",
+    "isi": "Hasil panen tumpang sari dan pertanyaan interaktif untuk penonton."
+   }
+  ],
+  "tempo": {
+   "kesan": "sedang",
+   "perkiraan_kata_per_detik": 2.5,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Karakter animasi 3D anak laki-laki bertopi merah ke belakang.",
+   "lokasi": "Area perkebunan 3D.",
+   "kamera": "Sudut pandang bervariasi dari medium shot hingga penampang bawah tanah.",
+   "belahan_atau_potongan": "Potongan melintang tanah memperlihatkan akar dan penyerapan nitrogen.",
+   "teks_layar": "Teks subtitle ucapan dan label informasi seperti TUMPANG SARI."
+  },
+  "suara": {
+   "narator": "Suara pria muda yang ramah dan bernada edukatif.",
+   "emosi": "Nada penekanan sedikit kaget saat menjelaskan kegagalan di detik 00:07.",
+   "jeda": "Jeda singkat yang teratur di setiap akhir kalimat.",
+   "gaya_bahasa": "Informal dan akrab menggunakan sapaan 'kamu'.",
+   "suara_tokoh_lain": null,
+   "efek_suara": [
+    {
+     "detik": "00:00",
+     "bunyi": "Tancapan kayu ke tanah"
+    },
+    {
+     "detik": "00:08",
+     "bunyi": "Tanaman roboh"
+    },
+    {
+     "detik": "00:54",
+     "bunyi": "Teks muncul"
+    }
+   ],
+   "musik": "Musik latar instrumental santai ber volume rendah sepanjang video."
+  },
+  "penutup": "Menunjukkan keberhasilan panen tiga jenis tanaman secara bersamaan.",
+  "pancingan_komentar": "Menanyakan tanaman tambahan apa yang ingin ditanam penonton.",
+  "kenapa_ditonton": [
+   "Visual penampang bawah tanah yang jelas (00:35)",
+   "Solusi praktis dari masalah menanam yang diperlihatkan (00:18)",
+   "Alur penjelasan sains sederhana yang mudah dipahami (00:38)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Mengangkat kegagalan umum terlebih dahulu sebelum memberi solusi.",
+   "Menggunakan animasi potongan tanah untuk memperlihatkan proses tersembunyi.",
+   "Memberikan penjelasan bertahap yang sistematis.",
+   "Mengakhiri video dengan pertanyaan terbuka untuk memicu interaksi."
+  ],
+  "jangan_ditiru": "Karakter 3D anak bertopi merah dan watermark identitas channel.",
+  "kurang_yakin": []
+ }
+}

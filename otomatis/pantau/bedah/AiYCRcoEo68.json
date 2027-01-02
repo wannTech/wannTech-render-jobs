@@ -1,0 +1,142 @@
+{
+ "channel": "howcome",
+ "link": "https://www.youtube.com/shorts/AiYCRcoEo68",
+ "dibedah": "2027-01-03",
+ "oleh": "gemini-3.6-flash",
+ "data": {
+  "id": "AiYCRcoEo68",
+  "judul": "Satu Pohon 3 Macem Mangga? #shorts",
+  "tayang": "2026-12-29",
+  "umur_hari": 5,
+  "view": 13359909,
+  "view_per_hari": 2671981,
+  "dicatat": "2027-01-03",
+  "kali_median": 5.1
+ },
+ "hasil": {
+  "durasi_detik": 121,
+  "topik": "Alasan hasil tanam biji mangga bisa asam dan cara menyambung batang agar buahnya manis",
+  "hook": {
+   "detik": "0-3",
+   "jenis": "masalah",
+   "yang_terlihat": "Karakter pria memakan mangga manis lalu menanam bijinya di tanah",
+   "isi_ucapan": "Menjelaskan bahwa menanam biji mangga manis tidak langsung menghasilkan buah manis"
+  },
+  "alur": [
+   {
+    "detik": "00:00-00:23",
+    "fungsi": "masalah",
+    "isi": "Menanam biji mangga manis butuh waktu lama dan hasilnya justru asam"
+   },
+   {
+    "detik": "00:23-00:33",
+    "fungsi": "solusi",
+    "isi": "Penjelasan ilmiah serbuksari dan lalat yang membuat genetik biji berubah"
+   },
+   {
+    "detik": "00:33-00:53",
+    "fungsi": "percobaan",
+    "isi": "Teknik memotong batang pohon asam dan menyisipkan ranting mangga manis"
+   },
+   {
+    "detik": "00:53-01:12",
+    "fungsi": "gagal",
+    "isi": "Ranting layu dan tunas pohon lama tumbuh berebut nutrisi"
+   },
+   {
+    "detik": "01:12-01:56",
+    "fungsi": "solusi",
+    "isi": "Membungkus plastik, memangkas tunas lama, hingga panen pelbagai varietas mangga manis"
+   },
+   {
+    "detik": "01:56-02:01",
+    "fungsi": "penutup",
+    "isi": "Anak-anak memanjat pohon mangga dan ajakan memilih topik selanjutnya"
+   }
+  ],
+  "tempo": {
+   "kesan": "cepat",
+   "perkiraan_kata_per_detik": 3,
+   "gambar_ganti_tiap_detik": 2
+  },
+  "visual": {
+   "tokoh": "Karakter pria 3D berkaos biru bertuliskan HOWCOME",
+   "lokasi": "Halaman rumah berumput dan pagar bambu",
+   "kamera": "Berganti cepat antara medium shot, close-up, dan sudut pandang mikro",
+   "belahan_atau_potongan": "Potongan melintang biji mangga, kulit batang pohon, serta lapisan dalam akar",
+   "teks_layar": "Subtitle singkat Bahasa Indonesia berwarna putih"
+  },
+  "suara": {
+   "narator": "Pria dewasa, santai, dan komunikatif",
+   "emosi": "Kaget/kecewa di detik 00:19, penjelasan fokus 00:46, gembira di detik 01:45",
+   "jeda": "Sangat singkat antar kalimat",
+   "gaya_bahasa": "Bahasa percakapan sehari-hari menggunakan kata sapaan 'kamu'",
+   "suara_tokoh_lain": null,
+   "efek_suara": [
+    {
+     "detik": "00:01",
+     "bunyi": "Kunyah makanan"
+    },
+    {
+     "detik": "00:04",
+     "bunyi": "Menanam tanah"
+    },
+    {
+     "detik": "00:06",
+     "bunyi": "Tumbuhan tumbuh cepat"
+    },
+    {
+     "detik": "00:18",
+     "bunyi": "Gigitan buah crunchy"
+    },
+    {
+     "detik": "00:34",
+     "bunyi": "Tebangan kapak"
+    },
+    {
+     "detik": "00:42",
+     "bunyi": "Tusukan pisau"
+    },
+    {
+     "detik": "00:57",
+     "bunyi": "Kibasan plastik"
+    },
+    {
+     "detik": "01:08",
+     "bunyi": "Gunting tanaman"
+    },
+    {
+     "detik": "01:23",
+     "bunyi": "Bunga berguguran"
+    },
+    {
+     "detik": "01:34",
+     "bunyi": "Larva bergerak"
+    }
+   ],
+   "musik": "Musik latar instrumen ceria bertempo sedang sepanjang video"
+  },
+  "penutup": "Menanyakan ide topik yang ingin dibongkar pada video berikutnya",
+  "pancingan_komentar": "Habis ini mau kita bongkar apa?",
+  "kenapa_ditonton": [
+   "Visualisasi 3D potongan dalam batang sangat jelas (detik 00:46)",
+   "Penjelasan masalah dan solusi praktis langsung ke sasaran (detik 00:37)",
+   "Penyampaian informasi edukatif dibawakan secara ringan dan menghibur (detik 01:48)"
+  ],
+  "pola_yang_bisa_ditiru": [
+   "Memulai video dari mitos atau masalah umum di masyarakat",
+   "Menggunakan animasi potongan melintang untuk menjelaskan proses internal yang tak terlihat",
+   "Menyelipkan humor visual pendek di sela-sela penjelajahan materi",
+   "Mengakhiri dengan pertanyaan terbuka untuk meningkatkan interaksi komentar"
+  ],
+  "jangan_ditiru": [
+   "Gaya desain karakter 3D khas channel HOWCOME",
+   "Penggunaan identitas merek / tulisan HOWCOME pada pakaian karakter",
+   "Format slogan penutup 'Habis ini mau kita bongkar apa'"
+  ],
+  "kurang_yakin": [
+   "Jenis pasti lalat buah yang digambarkan secara spesifik",
+   "Nama varietas mangga tetangga yang dimintai ranting"
+  ]
+ }
+}
