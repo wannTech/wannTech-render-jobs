@@ -1,0 +1,4 @@
+01:20:21 mulai sampel kolam-ombak
+NVIDIA GeForce RTX 4080 SUPER
+01:24:18 siap
+01:26:12 SELESAI sampel
