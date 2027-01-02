@@ -55,3 +55,9 @@ Umur video beda-beda dan tanggal tayangnya nggak kelihatan, jadi perbandingan in
 - Tanaman TIDAK otomatis rame. HOWCOME: hutan mini 15,2 jt, mangga 3 macem 12,9 jt, tapi pisang tanpa biji 1,5 jt (0,7x biasanya, 2 hari). AnatomiBenda: sawah diretakin 3 jt, tapi pepaya 143 rb dan 22 rb, bawang 60 rb, kentang 9 rb.
 - Yang rame: perubahan besar yang kelihatan (lahan kosong jadi hutan, satu pohon tiga macam) atau aksi yang kelihatan salah (sawah sengaja dikeringin). Yang sepi: pertanyaan "Kenapa ...?" soal pertanian.
 - Ini YouTube, sedangkan data Wann dari Facebook. Jangan disamain angkanya.
+
+## Channel contoh di FACEBOOK (screenshot Wann, 3 Jan 2027; data di pantau/facebook-2027-01-03.json)
+- AnatomiBenda, 26 video: tanaman 12 video median 532 rb, paling sepi 93 rb, 3 tembus 2 jt ke atas (tiga benih 11 jt, bawang 3,4 jt, vanili 2,1 jt). Rumah 7 video median 253 rb, 3 di antaranya cuma 22-24 rb. Hewan 7 video median 109 rb.
+- HOWCOME, 27 video: tanaman 3 video 196 rb - 6,9 jt. Benda kecil (stapler, ubin, benjolan kabel, gerbang toko) paling lemah: median 75 rb.
+- Facebook beda dari YouTube: bawang 3,4 jt vs 60 rb; tiga benih 11 jt vs 152 rb; kampung anti zombie 373 rb vs 18,5 jt; kolam 20 meter 574 rb vs 19,5 jt. Buat Facebook pakai data Facebook.
+- Kesimpulan "tanaman nggak otomatis rame" dari YouTube TIDAK berlaku di Facebook AnatomiBenda.
