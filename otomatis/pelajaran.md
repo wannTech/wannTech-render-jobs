@@ -15,6 +15,9 @@ Terakhir diperbarui: 2 Jan 2027. Status: DUGAAN / TERBUKTI / GUGUR (artinya ada 
 | DUGAAN | Coba, gagal, benerin, muncul masalah baru: 4-6 putaran, ditutup contoh nyata atau candaan | Hasil bedah: HOWCOME keran 35 jt, gedung pantai 27 jt, rumah lubang tanah 21 jt; AnatomiBenda udang 1 jt |
 | DUGAAN | Tanaman yang bisa ditanam sendiri paling kuat di Facebook wann.jelasin | FB 2 Jan 2027: buah naga 2,3 jt, durian 31 rb; 7 video lain (mesin, bangunan, hewan, makanan) 3-7 rb. Baru 2 video tanaman, umur video beda |
 | DUGAAN | Judul cover belum kelihatan nambah view | FB 2 Jan 2027: 3 video berjudul 3-6 rb, 3 video tanpa judul sebelumnya 6-7 rb. Video berjudul lebih baru, jadi belum adil |
+| DUGAAN | Yang bikin Facebook nyebarin: ditonton sampai 1 menit, disukai, dibagikan. Bukan jumlah komentar | 4 video sendiri: buah naga/durian/lele/toilet nonton 1 menit 39/33/29/16%, tanggapan 3,5/2,0/1,1/0,6%; komentar malah kebalik 0,03/0,07/0,11/0,16% |
+| DUGAAN | Penonton pergi pas "Selamat, kamu udah bikin...". Penutup + pertanyaan maksimal sekitar 5 detik | Retensi buah naga, durian, lele jatuh mulai detik 75an, padahal masih sisa 8-10 detik |
+| DUGAAN | Tiap 8-10 detik butuh fakta "hah, serius?"; bagian yang gampang ditebak bikin orang pergi | Lele turun di detik 5-11, durian di 21-29; buah naga (kaktus, mekar malam, lampu) paling rata |
 
 ## Keputusan Wann
 - Jangan tanaman terus.

@@ -44,7 +44,7 @@
   {
    "slug": "toilet-pesawat",
    "selesai": "2026-12-29",
-   "tayang": null,
+   "tayang": "2026-12-30",
    "judul_cover": "BAB di pesawat jatuh ke mana?",
    "pola": "coba-gagal + tokoh bereaksi (Mbak pramugari)",
    "pertanyaan": "pilih kubu",
@@ -54,10 +54,15 @@
      "tanggal": "2027-01-02",
      "platform": "facebook",
      "view": 3184,
-     "komentar": null,
-     "share": null,
-     "umur_hari": null,
-     "sumber": "screenshot Wann"
+     "komentar": 5,
+     "share": 0,
+     "umur_hari": 3,
+     "sumber": "screenshot insight Wann",
+     "view_3dtk": 1676,
+     "view_1mnt": 500,
+     "tanggapan": 20,
+     "pengikut_persen": 11.3,
+     "pengikut_baru": 0
     }
    ]
   },
@@ -134,7 +139,7 @@
   {
    "slug": "lele",
    "selesai": null,
-   "tayang": null,
+   "tayang": "2026-12-26",
    "judul_cover": null,
    "pola": null,
    "pertanyaan": null,
@@ -144,17 +149,22 @@
      "tanggal": "2027-01-02",
      "platform": "facebook",
      "view": 6965,
-     "komentar": null,
-     "share": null,
-     "umur_hari": null,
-     "sumber": "screenshot Wann"
+     "komentar": 8,
+     "share": 2,
+     "umur_hari": 7,
+     "sumber": "screenshot insight Wann",
+     "view_3dtk": 4483,
+     "view_1mnt": 2011,
+     "tanggapan": 79,
+     "pengikut_persen": 7.5,
+     "pengikut_baru": 0
     }
    ]
   },
   {
    "slug": "durian",
    "selesai": null,
-   "tayang": null,
+   "tayang": "2026-12-25",
    "judul_cover": null,
    "pola": null,
    "pertanyaan": null,
@@ -164,17 +174,22 @@
      "tanggal": "2027-01-02",
      "platform": "facebook",
      "view": 30907,
-     "komentar": null,
-     "share": null,
-     "umur_hari": null,
-     "sumber": "screenshot Wann"
+     "komentar": 21,
+     "share": 38,
+     "umur_hari": 8,
+     "sumber": "screenshot insight Wann",
+     "view_3dtk": 19940,
+     "view_1mnt": 10083,
+     "tanggapan": 606,
+     "pengikut_persen": 3.4,
+     "pengikut_baru": 0
     }
    ]
   },
   {
    "slug": "buah-naga",
    "selesai": null,
-   "tayang": null,
+   "tayang": "2026-12-23",
    "judul_cover": null,
    "pola": null,
    "pertanyaan": null,
@@ -184,10 +199,15 @@
      "tanggal": "2027-01-02",
      "platform": "facebook",
      "view": 2300000,
-     "komentar": null,
-     "share": null,
-     "umur_hari": null,
-     "sumber": "screenshot Wann (tampil 2,3jt)"
+     "komentar": 744,
+     "share": 3800,
+     "umur_hari": 10,
+     "sumber": "screenshot insight Wann",
+     "view_3dtk": 1500000,
+     "view_1mnt": 914824,
+     "tanggapan": 81891,
+     "pengikut_persen": 0.5,
+     "pengikut_baru": 0
     }
    ]
   },
